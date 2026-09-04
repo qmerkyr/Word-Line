@@ -1,0 +1,10 @@
+[
+  { "key": "level_label", "value": "Niveau {0}" },
+  { "key": "progress_label", "value": "{0}/{1}" },
+  { "key": "no_more_levels_title", "value": "Tu as terminé tous les niveaux !" },
+  { "key": "hint_button", "value": "Indice" },
+  { "key": "next_level_button", "value": "Suivant" },
+  { "key": "rule", "value": "Regroupe les mots ayant un thème commun sur une même ligne" },
+  { "key": "win", "value": "<color=#7FB685>Félicitations !</color>\nNiveau terminé" },
+  { "key": "restart_button", "value": "Recommencer" }
+]

@@ -110,7 +110,7 @@ public class WordBlock : MonoBehaviour, IPointerClickHandler, IBeginDragHandler,
 
     public void OnBeginDrag(PointerEventData eventData)
     {
-        
+        if (GameManager.Instance.GetIsMove()) return;
         
         backgroundImage.gameObject.SetActive(false);
         IsDragging = true;
@@ -119,6 +119,7 @@ public class WordBlock : MonoBehaviour, IPointerClickHandler, IBeginDragHandler,
 
     public void OnDrag(PointerEventData eventData)
     {
+        if (GameManager.Instance.GetIsMove() && !IsDragging) return;
         var canvas = GetComponentInParent<Canvas>().rootCanvas;
         RectTransformUtility.ScreenPointToLocalPointInRectangle(
             canvas.GetComponent<RectTransform>(), // корневой Canvas
@@ -132,6 +133,7 @@ public class WordBlock : MonoBehaviour, IPointerClickHandler, IBeginDragHandler,
     
     public void OnEndDrag(PointerEventData eventData)
     {
+        if (GameManager.Instance.GetIsMove() && !IsDragging) return;
         List<RaycastResult> result = new();
         
         result.Clear(); 

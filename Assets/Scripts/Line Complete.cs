@@ -40,8 +40,6 @@ public class LineComplete : MonoBehaviour
                 wordsText.text = words;
                 
                 themeText.DOFade(1f, animationDuration);
-                wordsText.DOFade(1f, animationDuration);
-                
             }); 
     }
 }

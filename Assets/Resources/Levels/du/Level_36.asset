@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_36
+  m_EditorClassIdentifier: 
+  levelID: 36
+  themeGroup:
+  - themeName: Sinfonische Streichinstrumente
+    words:
+    - Geige
+    - Cello
+    - Bratsche
+    - Kontrabass
+    themeIcon: {fileID: 0}
+  - themeName: "Volkst\xFCmliche Saiteninstrumente"
+    words:
+    - Balalaika
+    - Domra
+    - Gusli
+    - Bandura
+    themeIcon: {fileID: 0}
+  - themeName: Kleidungsdetails
+    words:
+    - Kragen
+    - Manschette
+    - Kapuze
+    - Tasche
+    themeIcon: {fileID: 0}
+  - themeName: Pferderassegruppen
+    words:
+    - Mustang
+    - Traber
+    - Pony
+    - "Kaltbl\xFCter"
+    themeIcon: {fileID: 0}
+  - themeName: "Haushaltsheizger\xE4te"
+    words:
+    - Tauchsieder
+    - Wasserkocher
+    - Toaster
+    - "R\xF6ster"
+    themeIcon: {fileID: 0}

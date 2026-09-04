@@ -1,23 +1,29 @@
+using System;
 using UnityEngine;
 
 public class PlayerPrefsSave : ISaveSystem
 {
-    public void  SaveData(PlayerData data)
+    public void SaveData(PlayerData data, Action<bool> onComplete = null)
     {
         string json = JsonUtility.ToJson(data);
         PlayerPrefs.SetString("saveWord", json);
-        
+        onComplete?.Invoke(true);
     }
-
-    public PlayerData LoadData()
+ 
+    public void LoadData(Action<PlayerData> onComplete)
     {
-        string json = PlayerPrefs.GetString("saveWord");
-        PlayerData myClass = JsonUtility.FromJson<PlayerData>(json);
-        if (myClass == null)
+        string json = PlayerPrefs.GetString("saveWord", "");
+ 
+        PlayerData data;
+        if (string.IsNullOrEmpty(json))
         {
-            myClass = new PlayerData();
+            data = new PlayerData();
         }
-        
-        return myClass;
+        else
+        {
+            data = JsonUtility.FromJson<PlayerData>(json) ?? new PlayerData();
+        }
+ 
+        onComplete?.Invoke(data);
     }
 }

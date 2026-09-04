@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_52
+  m_EditorClassIdentifier: 
+  levelID: 52
+  themeGroup:
+  - themeName: Groupes de races de grands chiens
+    words:
+    - Terre-Neuve
+    - Mastiff
+    - Dogue
+    - "L\xE9vrier irlandais"
+    themeIcon: {fileID: 0}
+  - themeName: Groupes de races de chiens de chasse
+    words:
+    - "\xC9pagneul"
+    - Labrador
+    - "Barzo\xEF"
+    - "Chien d'arr\xEAt"
+    themeIcon: {fileID: 0}
+  - themeName: Armes blanches (d'estoc)
+    words:
+    - Fleuret
+    - "\xC9p\xE9e"
+    - Stylet
+    - Konchar
+    themeIcon: {fileID: 0}
+  - themeName: Armes blanches (de taille)
+    words:
+    - Sabre
+    - Sabre cosaque
+    - Yatagan
+    - Pallache
+    themeIcon: {fileID: 0}
+  - themeName: Branches de la linguistique
+    words:
+    - "Phon\xE9tique"
+    - Syntaxe
+    - Morphologie
+    - Lexicologie
+    themeIcon: {fileID: 0}

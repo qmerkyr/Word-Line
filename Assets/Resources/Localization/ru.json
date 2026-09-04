@@ -1,0 +1,10 @@
+[
+  { "key": "level_label", "value": "Уровень {0}" },
+  { "key": "progress_label", "value": "{0}/{1}" },
+  { "key": "no_more_levels_title", "value": "Ты прошёл все уровни!" },
+  { "key": "hint_button", "value": "Подсказка" },
+  { "key": "next_level_button", "value": "Далее" },
+  { "key": "rule", "value": "Сгруппируй слова с общей темой в одну строку" },
+  { "key": "win", "value": "<color=#7FB685>Поздравляю!</color>\nУровень пройден" },
+  { "key": "restart_button", "value": "Заново" }
+]

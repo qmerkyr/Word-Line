@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_72
+  m_EditorClassIdentifier: 
+  levelID: 72
+  themeGroup:
+  - themeName: "C\xE9r\xE9ales et produits \xE0 base de bl\xE9"
+    words:
+    - Semoule
+    - Boulgour
+    - Couscous
+    - "\xC9peautre"
+    themeIcon: {fileID: 0}
+  - themeName: "C\xE9r\xE9ales et produits d'orge et de millet"
+    words:
+    - "Orge perl\xE9"
+    - Millet
+    - Gruau d'orge
+    - Tlokno
+    themeIcon: {fileID: 0}
+  - themeName: "Instruments de musique \xE0 cordes frott\xE9es"
+    words:
+    - Violon
+    - Violoncelle
+    - Alto
+    - Contrebasse
+    themeIcon: {fileID: 0}
+  - themeName: "Instruments de musique \xE0 cordes pinc\xE9es"
+    words:
+    - Bandoura
+    - "Balala\xEFka"
+    - Gousli
+    - Mandoline
+    themeIcon: {fileID: 0}
+  - themeName: Types de combustibles fossiles
+    words:
+    - Tourbe
+    - Anthracite
+    - Schiste
+    - Mazout
+    themeIcon: {fileID: 0}

@@ -1,0 +1,6002 @@
+[
+  {
+    "levelID": 1,
+    "themeGroup": [
+      {
+        "themeName": "Kitchen Utensils",
+        "words": [
+          "Pot",
+          "Frying Pan",
+          "Colander",
+          "Ladle"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena",
+        "words": [
+          "Thunderstorm",
+          "Snowfall",
+          "Fog",
+          "Rainbow"
+        ]
+      },
+      {
+        "themeName": "Types of Sports",
+        "words": [
+          "Soccer",
+          "Swimming",
+          "Biathlon",
+          "Fencing"
+        ]
+      },
+      {
+        "themeName": "Office Supplies",
+        "words": [
+          "Eraser",
+          "Stapler",
+          "Hole Punch",
+          "Ruler"
+        ]
+      },
+      {
+        "themeName": "Musical Instruments",
+        "words": [
+          "Violin",
+          "Flute",
+          "Drum",
+          "Accordion"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 2,
+    "themeGroup": [
+      {
+        "themeName": "Space Objects",
+        "words": [
+          "Comet",
+          "Asteroid",
+          "Galaxy",
+          "Nebula"
+        ]
+      },
+      {
+        "themeName": "Fruits",
+        "words": [
+          "Apple",
+          "Banana",
+          "Orange",
+          "Peach"
+        ]
+      },
+      {
+        "themeName": "Furniture Items",
+        "words": [
+          "Sofa",
+          "Wardrobe",
+          "Bed",
+          "Stool"
+        ]
+      },
+      {
+        "themeName": "Professions",
+        "words": [
+          "Doctor",
+          "Firefighter",
+          "Architect",
+          "Plumber"
+        ]
+      },
+      {
+        "themeName": "Geometric Shapes",
+        "words": [
+          "Square",
+          "Triangle",
+          "Circle",
+          "Trapezoid"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 3,
+    "themeGroup": [
+      {
+        "themeName": "Wild Animals",
+        "words": [
+          "Lion",
+          "Rhinoceros",
+          "Giraffe",
+          "Kangaroo"
+        ]
+      },
+      {
+        "themeName": "Vegetables",
+        "words": [
+          "Carrot",
+          "Cucumber",
+          "Eggplant",
+          "Radish"
+        ]
+      },
+      {
+        "themeName": "Household Appliances",
+        "words": [
+          "Refrigerator",
+          "Vacuum Cleaner",
+          "Television",
+          "Iron"
+        ]
+      },
+      {
+        "themeName": "Famous Rivers",
+        "words": [
+          "Volga",
+          "Amazon",
+          "Nile",
+          "Danube"
+        ]
+      },
+      {
+        "themeName": "Clothing Items",
+        "words": [
+          "Coat",
+          "Shirt",
+          "Sweater",
+          "Skirt"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 4,
+    "themeGroup": [
+      {
+        "themeName": "Berries",
+        "words": [
+          "Strawberry",
+          "Raspberry",
+          "Blueberry",
+          "Gooseberry"
+        ]
+      },
+      {
+        "themeName": "Accessories",
+        "words": [
+          "Necktie",
+          "Belt",
+          "Scarf",
+          "Gloves"
+        ]
+      },
+      {
+        "themeName": "Types of Transport",
+        "words": [
+          "Tram",
+          "Helicopter",
+          "Motor Ship",
+          "Bicycle"
+        ]
+      },
+      {
+        "themeName": "Flowers",
+        "words": [
+          "Rose",
+          "Tulip",
+          "Chamomile",
+          "Dandelion"
+        ]
+      },
+      {
+        "themeName": "Construction Tools",
+        "words": [
+          "Hammer",
+          "Screwdriver",
+          "Pliers",
+          "Saw"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 5,
+    "themeGroup": [
+      {
+        "themeName": "Trees",
+        "words": [
+          "Oak",
+          "Birch",
+          "Pine",
+          "Poplar"
+        ]
+      },
+      {
+        "themeName": "Birds",
+        "words": [
+          "Eagle",
+          "Penguin",
+          "Flamingo",
+          "Owl"
+        ]
+      },
+      {
+        "themeName": "World Currencies",
+        "words": [
+          "Ruble",
+          "Dollar",
+          "Euro",
+          "Yen"
+        ]
+      },
+      {
+        "themeName": "Precious Gemstones",
+        "words": [
+          "Diamond",
+          "Emerald",
+          "Ruby",
+          "Sapphire"
+        ]
+      },
+      {
+        "themeName": "Literary Genres",
+        "words": [
+          "Comedy",
+          "Detective Story",
+          "Science Fiction",
+          "Tragedy"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 6,
+    "themeGroup": [
+      {
+        "themeName": "Stone Fruits",
+        "words": [
+          "Peach",
+          "Apricot",
+          "Plum",
+          "Cherry"
+        ]
+      },
+      {
+        "themeName": "Citrus Fruits",
+        "words": [
+          "Orange",
+          "Lemon",
+          "Grapefruit",
+          "Tangerine"
+        ]
+      },
+      {
+        "themeName": "Dog Breed Groups",
+        "words": [
+          "Dachshund",
+          "Poodle",
+          "Shepherd Dog",
+          "Bolognese"
+        ]
+      },
+      {
+        "themeName": "Physical Quantities",
+        "words": [
+          "Mass",
+          "Speed",
+          "Pressure",
+          "Density"
+        ]
+      },
+      {
+        "themeName": "Musical Registers and Voice Types",
+        "words": [
+          "Soprano",
+          "Tenor",
+          "Baritone",
+          "Bass"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 7,
+    "themeGroup": [
+      {
+        "themeName": "Bowed String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Double Bass",
+          "Viola"
+        ]
+      },
+      {
+        "themeName": "Plucked String Instruments",
+        "words": [
+          "Balalaika",
+          "Harp",
+          "Gusli",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Conifers",
+        "words": [
+          "Pine",
+          "Spruce",
+          "Larch",
+          "Fir"
+        ]
+      },
+      {
+        "themeName": "Cutlery",
+        "words": [
+          "Fork",
+          "Spoon",
+          "Knife",
+          "Ladle"
+        ]
+      },
+      {
+        "themeName": "Landforms",
+        "words": [
+          "Volcano",
+          "Plain",
+          "Gorge",
+          "Plateau"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 8,
+    "themeGroup": [
+      {
+        "themeName": "Chess Pieces",
+        "words": [
+          "Queen",
+          "Rook",
+          "Bishop",
+          "Knight"
+        ]
+      },
+      {
+        "themeName": "Card Suits",
+        "words": [
+          "Spades",
+          "Hearts",
+          "Diamonds",
+          "Clubs"
+        ]
+      },
+      {
+        "themeName": "Types of Precipitation",
+        "words": [
+          "Rain",
+          "Hail",
+          "Snow",
+          "Drizzle"
+        ]
+      },
+      {
+        "themeName": "Branches of Linguistics",
+        "words": [
+          "Phonetics",
+          "Syntax",
+          "Morphology",
+          "Lexicology"
+        ]
+      },
+      {
+        "themeName": "Bed Linen Items",
+        "words": [
+          "Bedsheet",
+          "Duvet Cover",
+          "Pillowcase",
+          "Mattress Protector"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 9,
+    "themeGroup": [
+      {
+        "themeName": "Saltwater Fish",
+        "words": [
+          "Tuna",
+          "Mackerel",
+          "Herring",
+          "Flounder"
+        ]
+      },
+      {
+        "themeName": "Lake Fish",
+        "words": [
+          "Crucian Carp",
+          "Pike",
+          "Perch",
+          "Roach"
+        ]
+      },
+      {
+        "themeName": "Hollywood Actors",
+        "words": [
+          "Pitt",
+          "Cruise",
+          "Hanks",
+          "Smith"
+        ]
+      },
+      {
+        "themeName": "World Pop Stars",
+        "words": [
+          "Madonna",
+          "Jackson",
+          "Beyoncé",
+          "Rihanna"
+        ]
+      },
+      {
+        "themeName": "Types of Transport",
+        "words": [
+          "Tram",
+          "Trolleybus",
+          "Subway",
+          "Commuter Train"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 10,
+    "themeGroup": [
+      {
+        "themeName": "School Supplies",
+        "words": [
+          "Notebook",
+          "Pencil Case",
+          "Compass",
+          "Sharpener"
+        ]
+      },
+      {
+        "themeName": "Sea Creatures",
+        "words": [
+          "Dolphin",
+          "Octopus",
+          "Squid",
+          "Jellyfish"
+        ]
+      },
+      {
+        "themeName": "Optics and Instruments",
+        "words": [
+          "Microscope",
+          "Binoculars",
+          "Telescope",
+          "Magnifying Glass"
+        ]
+      },
+      {
+        "themeName": "Confectionery",
+        "words": [
+          "Éclair",
+          "Donut",
+          "Fruit Jelly",
+          "Marshmallow"
+        ]
+      },
+      {
+        "themeName": "Types of Fuel",
+        "words": [
+          "Gasoline",
+          "Peat",
+          "Coal",
+          "Kerosene"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 11,
+    "themeGroup": [
+      {
+        "themeName": "Bread and Bakery Products",
+        "words": [
+          "Loaf",
+          "Baguette",
+          "Kalach",
+          "Lavash"
+        ]
+      },
+      {
+        "themeName": "Spices and Seasonings",
+        "words": [
+          "Cinnamon",
+          "Clove",
+          "Vanilla",
+          "Saffron"
+        ]
+      },
+      {
+        "themeName": "Leisure and Hobbies",
+        "words": [
+          "Knitting",
+          "Origami",
+          "Metal Chasing",
+          "Embroidery"
+        ]
+      },
+      {
+        "themeName": "Autumn and Nature",
+        "words": [
+          "Leaf Fall",
+          "Frost",
+          "Harvest",
+          "Slush"
+        ]
+      },
+      {
+        "themeName": "Plumbing Fixtures",
+        "words": [
+          "Faucet",
+          "Sink",
+          "Siphon",
+          "Washstand"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 12,
+    "themeGroup": [
+      {
+        "themeName": "Clothing Elements",
+        "words": [
+          "Collar",
+          "Cuff",
+          "Pocket",
+          "Hood"
+        ]
+      },
+      {
+        "themeName": "Amphibians and Reptiles",
+        "words": [
+          "Newt",
+          "Iguana",
+          "Chameleon",
+          "Alligator"
+        ]
+      },
+      {
+        "themeName": "Dairy Products",
+        "words": [
+          "Kefir",
+          "Ryazhenka",
+          "Tvorog",
+          "Sour Cream"
+        ]
+      },
+      {
+        "themeName": "Garden Tools",
+        "words": [
+          "Shovel",
+          "Rake",
+          "Pruning Shears",
+          "Watering Can"
+        ]
+      },
+      {
+        "themeName": "Natural Minerals",
+        "words": [
+          "Granite",
+          "Marble",
+          "Quartz",
+          "Basalt"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 13,
+    "themeGroup": [
+      {
+        "themeName": "Shrub Berries",
+        "words": [
+          "Currant",
+          "Gooseberry",
+          "Raspberry",
+          "Blackberry"
+        ]
+      },
+      {
+        "themeName": "Wild Forest Berries",
+        "words": [
+          "Lingonberry",
+          "Blueberry",
+          "Cranberry",
+          "Cloudberry"
+        ]
+      },
+      {
+        "themeName": "Types of Headwear",
+        "words": [
+          "Beret",
+          "Panama Hat",
+          "Peaked Cap",
+          "Sombrero"
+        ]
+      },
+      {
+        "themeName": "Carpentry Tools",
+        "words": [
+          "Hand Plane",
+          "Chisel",
+          "Mortise Chisel",
+          "Pliers"
+        ]
+      },
+      {
+        "themeName": "Astronomical Instruments",
+        "words": [
+          "Telescope",
+          "Sextant",
+          "Astrolabe",
+          "Chronograph"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 14,
+    "themeGroup": [
+      {
+        "themeName": "Freshwater Fish",
+        "words": [
+          "Zander",
+          "Pike",
+          "Crucian Carp",
+          "Bream"
+        ]
+      },
+      {
+        "themeName": "Saltwater Fish",
+        "words": [
+          "Herring",
+          "Tarpon",
+          "Mackerel",
+          "Flounder"
+        ]
+      },
+      {
+        "themeName": "Office Supplies",
+        "words": [
+          "Stapler",
+          "Hole Punch",
+          "Eraser",
+          "Correction Fluid"
+        ]
+      },
+      {
+        "themeName": "Spices in the Form of Seeds or Fruits",
+        "words": [
+          "Coriander",
+          "Cardamom",
+          "Cumin",
+          "Clove"
+        ]
+      },
+      {
+        "themeName": "Types of Celestial Bodies",
+        "words": [
+          "Comet",
+          "Asteroid",
+          "Meteorite",
+          "Pulsar"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 15,
+    "themeGroup": [
+      {
+        "themeName": "Types of Heeled Shoes",
+        "words": [
+          "Stilettos",
+          "Clogs",
+          "Ankle Boots",
+          "Mules"
+        ]
+      },
+      {
+        "themeName": "Flat-Soled Shoes",
+        "words": [
+          "Moccasins",
+          "Ballet Flats",
+          "Espadrilles",
+          "Top-Siders"
+        ]
+      },
+      {
+        "themeName": "Kitchen Furniture Elements",
+        "words": [
+          "Countertop",
+          "Stool",
+          "China Cabinet",
+          "Sideboard"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena with Precipitation",
+        "words": [
+          "Snowfall",
+          "Downpour",
+          "Drizzle",
+          "Hail"
+        ]
+      },
+      {
+        "themeName": "Sports Apparatus",
+        "words": [
+          "Parallel Bars",
+          "Dumbbell",
+          "Horizontal Bar",
+          "Trampoline"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 16,
+    "themeGroup": [
+      {
+        "themeName": "Woodwind Instruments",
+        "words": [
+          "Flute",
+          "Clarinet",
+          "Oboe",
+          "Bassoon"
+        ]
+      },
+      {
+        "themeName": "Brass Instruments",
+        "words": [
+          "Trombone",
+          "Tuba",
+          "French Horn",
+          "Trumpet"
+        ]
+      },
+      {
+        "themeName": "Citrus Fruits",
+        "words": [
+          "Pomelo",
+          "Lime",
+          "Grapefruit",
+          "Kumquat"
+        ]
+      },
+      {
+        "themeName": "Heating Appliances",
+        "words": [
+          "Radiator",
+          "Convector",
+          "Fireplace",
+          "Fan Heater"
+        ]
+      },
+      {
+        "themeName": "Ground Public Transport",
+        "words": [
+          "Tram",
+          "Trolleybus",
+          "Bus",
+          "Funicular"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 17,
+    "themeGroup": [
+      {
+        "themeName": "Deciduous Trees",
+        "words": [
+          "Oak",
+          "Birch",
+          "Ash Tree",
+          "Linden"
+        ]
+      },
+      {
+        "themeName": "Conifers",
+        "words": [
+          "Pine",
+          "Spruce",
+          "Larch",
+          "Fir"
+        ]
+      },
+      {
+        "themeName": "Types of Kitchen Appliances",
+        "words": [
+          "Mixer",
+          "Blender",
+          "Toaster",
+          "Multicooker"
+        ]
+      },
+      {
+        "themeName": "Bread and Bakery Products",
+        "words": [
+          "Baguette",
+          "Kalach",
+          "Sweet Bun",
+          "Croissant"
+        ]
+      },
+      {
+        "themeName": "Ball Sports",
+        "words": [
+          "Volleyball",
+          "Basketball",
+          "Rugby",
+          "Handball"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 18,
+    "themeGroup": [
+      {
+        "themeName": "Drawing Tools",
+        "words": [
+          "Brush",
+          "Palette Knife",
+          "Easel",
+          "Palette"
+        ]
+      },
+      {
+        "themeName": "Predatory Mammals",
+        "words": [
+          "Cheetah",
+          "Panther",
+          "Jaguar",
+          "Puma"
+        ]
+      },
+      {
+        "themeName": "Bed Linen Elements",
+        "words": [
+          "Bedsheet",
+          "Duvet Cover",
+          "Pillowcase",
+          "Mattress Protector"
+        ]
+      },
+      {
+        "themeName": "Types of Maps",
+        "words": [
+          "Outline Map",
+          "Physical Map",
+          "Topographic Map",
+          "Political Map"
+        ]
+      },
+      {
+        "themeName": "Dairy Products",
+        "words": [
+          "Kefir",
+          "Tvorog",
+          "Ryazhenka",
+          "Sour Cream"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 19,
+    "themeGroup": [
+      {
+        "themeName": "Optical Instruments",
+        "words": [
+          "Binoculars",
+          "Microscope",
+          "Telescope",
+          "Periscope"
+        ]
+      },
+      {
+        "themeName": "Confectionery",
+        "words": [
+          "Éclair",
+          "Donut",
+          "Fruit Jelly",
+          "Marshmallow"
+        ]
+      },
+      {
+        "themeName": "Outerwear Elements",
+        "words": [
+          "Hood",
+          "Collar",
+          "Cuff",
+          "Pocket"
+        ]
+      },
+      {
+        "themeName": "Construction Mixes",
+        "words": [
+          "Cement",
+          "Plaster",
+          "Putty",
+          "Alabaster"
+        ]
+      },
+      {
+        "themeName": "Sea Creatures",
+        "words": [
+          "Octopus",
+          "Squid",
+          "Dolphin",
+          "Jellyfish"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 20,
+    "themeGroup": [
+      {
+        "themeName": "Garden Tools",
+        "words": [
+          "Pruning Shears",
+          "Rake",
+          "Shovel",
+          "Watering Can"
+        ]
+      },
+      {
+        "themeName": "Precious Metals",
+        "words": [
+          "Gold",
+          "Silver",
+          "Platinum",
+          "Palladium"
+        ]
+      },
+      {
+        "themeName": "Fiction Genres",
+        "words": [
+          "Detective Story",
+          "Novel",
+          "Novella",
+          "Fable"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances",
+        "words": [
+          "Toaster",
+          "Blender",
+          "Mixer",
+          "Steamer"
+        ]
+      },
+      {
+        "themeName": "Atmospheric Phenomena",
+        "words": [
+          "Rainbow",
+          "Glow",
+          "Blizzard",
+          "Frost"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 21,
+    "themeGroup": [
+      {
+        "themeName": "Berries Growing on Trees or Tall Shrubs",
+        "words": [
+          "Rowan",
+          "Sea Buckthorn",
+          "Bird Cherry",
+          "Viburnum"
+        ]
+      },
+      {
+        "themeName": "Berries Growing Low on Herbaceous Plants",
+        "words": [
+          "Cranberry",
+          "Lingonberry",
+          "Wild Strawberry",
+          "Cloudberry"
+        ]
+      },
+      {
+        "themeName": "Bowed String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Plucked String Instruments",
+        "words": [
+          "Balalaika",
+          "Harp",
+          "Gusli",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Plumbing Fixture Elements",
+        "words": [
+          "Faucet",
+          "Siphon",
+          "Sink",
+          "Washstand"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 22,
+    "themeGroup": [
+      {
+        "themeName": "Tropical Fruits with One Large Pit",
+        "words": [
+          "Mango",
+          "Avocado",
+          "Lychee",
+          "Rambutan"
+        ]
+      },
+      {
+        "themeName": "Tropical Fruits with Many Small Seeds",
+        "words": [
+          "Passion Fruit",
+          "Dragon Fruit",
+          "Guava",
+          "Fig"
+        ]
+      },
+      {
+        "themeName": "Membrane Percussion Instruments",
+        "words": [
+          "Timpani",
+          "Djembe",
+          "Tambourine",
+          "Bongo"
+        ]
+      },
+      {
+        "themeName": "Percussion Instruments Without a Membrane (Idiophones)",
+        "words": [
+          "Xylophone",
+          "Maracas",
+          "Ratchet",
+          "Triangle"
+        ]
+      },
+      {
+        "themeName": "Chess Pieces",
+        "words": [
+          "Queen",
+          "Rook",
+          "Pawn",
+          "Knight"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 23,
+    "themeGroup": [
+      {
+        "themeName": "Mammals That Hibernate",
+        "words": [
+          "Bear",
+          "Marmot",
+          "Hedgehog",
+          "Chipmunk"
+        ]
+      },
+      {
+        "themeName": "Mammals That Store Food Without Hibernating",
+        "words": [
+          "Squirrel",
+          "Hare",
+          "Pika",
+          "Wolf"
+        ]
+      },
+      {
+        "themeName": "Furniture for One Person to Sit On",
+        "words": [
+          "Stool",
+          "Armchair",
+          "Pouf",
+          "Chair"
+        ]
+      },
+      {
+        "themeName": "Furniture for Several People to Sit or Lie On",
+        "words": [
+          "Sofa",
+          "Couch",
+          "Ottoman",
+          "Divan"
+        ]
+      },
+      {
+        "themeName": "School Writing Supplies",
+        "words": [
+          "Notebook",
+          "Pencil Case",
+          "Compass",
+          "Sharpener"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 24,
+    "themeGroup": [
+      {
+        "themeName": "Evergreen Conifers",
+        "words": [
+          "Pine",
+          "Spruce",
+          "Fir",
+          "Cedar"
+        ]
+      },
+      {
+        "themeName": "Deciduous Conifers and Shrubs",
+        "words": [
+          "Larch",
+          "Dawn Redwood",
+          "Bald Cypress",
+          "Golden Larch"
+        ]
+      },
+      {
+        "themeName": "Units of Length and Distance",
+        "words": [
+          "Mile",
+          "Yard",
+          "Inch",
+          "Sazhen"
+        ]
+      },
+      {
+        "themeName": "Units of Mass and Weight",
+        "words": [
+          "Ounce",
+          "Pound",
+          "Carat",
+          "Pood"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena with Electrical Discharges",
+        "words": [
+          "Thunderstorm",
+          "Lightning",
+          "Heat Lightning",
+          "Sheet Lightning"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 25,
+    "themeGroup": [
+      {
+        "themeName": "Birds of Prey That Hunt by Day",
+        "words": [
+          "Falcon",
+          "Hawk",
+          "Golden Eagle",
+          "Kestrel"
+        ]
+      },
+      {
+        "themeName": "Birds of Prey That Hunt by Night",
+        "words": [
+          "Eagle Owl",
+          "Barn Owl",
+          "Little Owl",
+          "Tawny Owl"
+        ]
+      },
+      {
+        "themeName": "Spices from Dried Fruits or Seeds",
+        "words": [
+          "Coriander",
+          "Cumin",
+          "Cardamom",
+          "Anise"
+        ]
+      },
+      {
+        "themeName": "Spices from Dried Bark or Roots",
+        "words": [
+          "Cinnamon",
+          "Ginger",
+          "Turmeric",
+          "Horseradish"
+        ]
+      },
+      {
+        "themeName": "Cookware for Frying",
+        "words": [
+          "Frying Pan",
+          "Wok",
+          "Saute Pan",
+          "Roasting Pan"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 26,
+    "themeGroup": [
+      {
+        "themeName": "Kitchen Utensils",
+        "words": [
+          "Ladle",
+          "Colander",
+          "Frying Pan",
+          "Pot"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena",
+        "words": [
+          "Snowfall",
+          "Frost",
+          "Rainbow",
+          "Drizzle"
+        ]
+      },
+      {
+        "themeName": "Types of Sports",
+        "words": [
+          "Biathlon",
+          "Fencing",
+          "Swimming",
+          "Basketball"
+        ]
+      },
+      {
+        "themeName": "Office Supplies",
+        "words": [
+          "Stapler",
+          "Hole Punch",
+          "Sharpener",
+          "Eraser"
+        ]
+      },
+      {
+        "themeName": "Musical Instruments",
+        "words": [
+          "Accordion",
+          "Flute",
+          "Drum",
+          "Violin"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 27,
+    "themeGroup": [
+      {
+        "themeName": "Sea Creatures",
+        "words": [
+          "Octopus",
+          "Dolphin",
+          "Squid",
+          "Jellyfish"
+        ]
+      },
+      {
+        "themeName": "Furniture Items",
+        "words": [
+          "Stool",
+          "China Cabinet",
+          "Bed",
+          "Wardrobe"
+        ]
+      },
+      {
+        "themeName": "Precious Metals",
+        "words": [
+          "Gold",
+          "Platinum",
+          "Silver",
+          "Palladium"
+        ]
+      },
+      {
+        "themeName": "Construction Tools",
+        "words": [
+          "Hammer",
+          "Pliers",
+          "Hand Plane",
+          "Chisel"
+        ]
+      },
+      {
+        "themeName": "Confectionery",
+        "words": [
+          "Donut",
+          "Fruit Jelly",
+          "Marshmallow",
+          "Éclair"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 28,
+    "themeGroup": [
+      {
+        "themeName": "Berries Growing on Shrubs and Trees",
+        "words": [
+          "Rowan",
+          "Sea Buckthorn",
+          "Bird Cherry",
+          "Viburnum"
+        ]
+      },
+      {
+        "themeName": "Berries Growing Low on Herbaceous Plants",
+        "words": [
+          "Cranberry",
+          "Lingonberry",
+          "Wild Strawberry",
+          "Cloudberry"
+        ]
+      },
+      {
+        "themeName": "Bowed String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Plucked String Instruments",
+        "words": [
+          "Balalaika",
+          "Harp",
+          "Gusli",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Plumbing Fixture Elements",
+        "words": [
+          "Faucet",
+          "Siphon",
+          "Sink",
+          "Washstand"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 29,
+    "themeGroup": [
+      {
+        "themeName": "Mammals That Hibernate",
+        "words": [
+          "Bear",
+          "Marmot",
+          "Hedgehog",
+          "Chipmunk"
+        ]
+      },
+      {
+        "themeName": "Mammals That Store Food Without Hibernating",
+        "words": [
+          "Squirrel",
+          "Hare",
+          "Pika",
+          "Wolf"
+        ]
+      },
+      {
+        "themeName": "Furniture for One Person to Sit On",
+        "words": [
+          "Stool",
+          "Armchair",
+          "Pouf",
+          "Chair"
+        ]
+      },
+      {
+        "themeName": "Furniture for Several People to Relax On",
+        "words": [
+          "Sofa",
+          "Couch",
+          "Ottoman",
+          "Divan"
+        ]
+      },
+      {
+        "themeName": "School Writing Supplies",
+        "words": [
+          "Notebook",
+          "Pencil Case",
+          "Compass",
+          "Sharpener"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 30,
+    "themeGroup": [
+      {
+        "themeName": "Nuts",
+        "words": [
+          "Hazelnut",
+          "Almond",
+          "Cashew",
+          "Pistachio"
+        ]
+      },
+      {
+        "themeName": "Garden Flowers",
+        "words": [
+          "Gladiolus",
+          "Daffodil",
+          "Peony",
+          "Aster"
+        ]
+      },
+      {
+        "themeName": "Bicycle Parts",
+        "words": [
+          "Pedal",
+          "Chain",
+          "Spoke",
+          "Nipple"
+        ]
+      },
+      {
+        "themeName": "Sewing Accessories",
+        "words": [
+          "Thimble",
+          "Thread",
+          "Needle",
+          "Pin"
+        ]
+      },
+      {
+        "themeName": "Types of Croissants and Pastries",
+        "words": [
+          "Sweet Bun",
+          "Vatrushka",
+          "Donut",
+          "Fluffy Donut"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 31,
+    "themeGroup": [
+      {
+        "themeName": "Fabrics and Materials",
+        "words": [
+          "Velvet",
+          "Silk",
+          "Corduroy",
+          "Knitwear"
+        ]
+      },
+      {
+        "themeName": "Naval Vessels",
+        "words": [
+          "Battleship",
+          "Frigate",
+          "Cruiser",
+          "Destroyer"
+        ]
+      },
+      {
+        "themeName": "Green Garden Crops",
+        "words": [
+          "Parsley",
+          "Dill",
+          "Spinach",
+          "Sorrel"
+        ]
+      },
+      {
+        "themeName": "Sports Surfaces and Venues",
+        "words": [
+          "Court",
+          "Tatami",
+          "Ring",
+          "Track"
+        ]
+      },
+      {
+        "themeName": "Ancient Writing Systems and Symbols",
+        "words": [
+          "Hieroglyph",
+          "Rune",
+          "Pictogram",
+          "Cuneiform"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 32,
+    "themeGroup": [
+      {
+        "themeName": "Mushrooms",
+        "words": [
+          "Slippery Jack",
+          "Birch Bolete",
+          "Chanterelle",
+          "Honey Fungus"
+        ]
+      },
+      {
+        "themeName": "Building Structure Elements",
+        "words": [
+          "Foundation",
+          "Roofing",
+          "Façade",
+          "Balcony"
+        ]
+      },
+      {
+        "themeName": "Hygiene Items",
+        "words": [
+          "Bath Sponge",
+          "Comb",
+          "Toothbrush",
+          "Towel"
+        ]
+      },
+      {
+        "themeName": "Board Games",
+        "words": [
+          "Dominoes",
+          "Backgammon",
+          "Checkers",
+          "Lotto"
+        ]
+      },
+      {
+        "themeName": "Stage Lighting Equipment",
+        "words": [
+          "Spotlight",
+          "Border Light",
+          "Strobe Light",
+          "Laser"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 33,
+    "themeGroup": [
+      {
+        "themeName": "Large Bodies of Water",
+        "words": [
+          "Ocean",
+          "Baikal",
+          "Caspian Sea",
+          "Ladoga"
+        ]
+      },
+      {
+        "themeName": "Types of Soups",
+        "words": [
+          "Borscht",
+          "Rassolnik",
+          "Solyanka",
+          "Ukha"
+        ]
+      },
+      {
+        "themeName": "Timekeeping Instruments",
+        "words": [
+          "Stopwatch",
+          "Hourglass",
+          "Alarm Clock",
+          "Timer"
+        ]
+      },
+      {
+        "themeName": "Poultry",
+        "words": [
+          "Chicken",
+          "Turkey",
+          "Duck",
+          "Goose"
+        ]
+      },
+      {
+        "themeName": "Historical Military Armor",
+        "words": [
+          "Helmet",
+          "Chainmail",
+          "Shield",
+          "Armor"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 34,
+    "themeGroup": [
+      {
+        "themeName": "European Capitals",
+        "words": [
+          "Madrid",
+          "Lisbon",
+          "Warsaw",
+          "Budapest"
+        ]
+      },
+      {
+        "themeName": "Asian Capitals",
+        "words": [
+          "Bangkok",
+          "Beijing",
+          "Tokyo",
+          "Hanoi"
+        ]
+      },
+      {
+        "themeName": "Cookware for Boiling",
+        "words": [
+          "Pot",
+          "Kazan Pot",
+          "Saucepan",
+          "Pressure Cooker"
+        ]
+      },
+      {
+        "themeName": "Types of Circus Performers",
+        "words": [
+          "Juggler",
+          "Acrobat",
+          "Magician",
+          "Clown"
+        ]
+      },
+      {
+        "themeName": "Pinnipeds",
+        "words": [
+          "Seal",
+          "Walrus",
+          "Ringed Seal",
+          "Fur Seal"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 35,
+    "themeGroup": [
+      {
+        "themeName": "Cat Breed Groups (Longhaired)",
+        "words": [
+          "Persian",
+          "Maine Coon",
+          "Angora",
+          "Siberian"
+        ]
+      },
+      {
+        "themeName": "Cat Breed Groups (Shorthaired)",
+        "words": [
+          "British Shorthair",
+          "Siamese",
+          "Bengal",
+          "Sphynx"
+        ]
+      },
+      {
+        "themeName": "Optical Observation Instruments",
+        "words": [
+          "Periscope",
+          "Binoculars",
+          "Telescope",
+          "Microscope"
+        ]
+      },
+      {
+        "themeName": "Theatrical Genres",
+        "words": [
+          "Opera",
+          "Ballet",
+          "Operetta",
+          "Musical"
+        ]
+      },
+      {
+        "themeName": "Root Vegetables",
+        "words": [
+          "Beetroot",
+          "Turnip",
+          "Rutabaga",
+          "Radish"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 36,
+    "themeGroup": [
+      {
+        "themeName": "Symphonic String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Folk String Instruments",
+        "words": [
+          "Balalaika",
+          "Domra",
+          "Gusli",
+          "Bandura"
+        ]
+      },
+      {
+        "themeName": "Clothing Details",
+        "words": [
+          "Collar",
+          "Cuff",
+          "Hood",
+          "Pocket"
+        ]
+      },
+      {
+        "themeName": "Horse Breed Groups",
+        "words": [
+          "Mustang",
+          "Trotter",
+          "Pony",
+          "Draft Horse"
+        ]
+      },
+      {
+        "themeName": "Household Heating Appliances",
+        "words": [
+          "Immersion Heater",
+          "Kettle",
+          "Toaster",
+          "Roaster"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 37,
+    "themeGroup": [
+      {
+        "themeName": "Construction Binding Materials",
+        "words": [
+          "Cement",
+          "Gypsum",
+          "Alabaster",
+          "Lime"
+        ]
+      },
+      {
+        "themeName": "Loose Construction Materials",
+        "words": [
+          "Sand",
+          "Gravel",
+          "Crushed Stone",
+          "Expanded Clay"
+        ]
+      },
+      {
+        "themeName": "Large Wild Cats",
+        "words": [
+          "Tiger",
+          "Cheetah",
+          "Panther",
+          "Jaguar"
+        ]
+      },
+      {
+        "themeName": "Types of Winter Footwear",
+        "words": [
+          "Valenki",
+          "Unty",
+          "Puffer Boots",
+          "Uggs"
+        ]
+      },
+      {
+        "themeName": "Confectionery Creams and Glazes",
+        "words": [
+          "Ganache",
+          "Fondant Icing",
+          "Caramel",
+          "Meringue"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 38,
+    "themeGroup": [
+      {
+        "themeName": "Natural Satellites of Planets",
+        "words": [
+          "Titan",
+          "Phobos",
+          "Europa",
+          "Deimos"
+        ]
+      },
+      {
+        "themeName": "Dwarf Planets",
+        "words": [
+          "Pluto",
+          "Eris",
+          "Ceres",
+          "Makemake"
+        ]
+      },
+      {
+        "themeName": "Types of Sporting Weapons",
+        "words": [
+          "Foil",
+          "Épée",
+          "Saber",
+          "Bow"
+        ]
+      },
+      {
+        "themeName": "Kitchen Spices and Herbs",
+        "words": [
+          "Basil",
+          "Oregano",
+          "Marjoram",
+          "Tarragon Soda"
+        ]
+      },
+      {
+        "themeName": "Soft Office Furniture",
+        "words": [
+          "Pouf",
+          "Armchair",
+          "Divan",
+          "Sofa"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 39,
+    "themeGroup": [
+      {
+        "themeName": "Sweet Soft Drinks",
+        "words": [
+          "Lemonade",
+          "Sitro",
+          "Tarragon Soda",
+          "Duchesse"
+        ]
+      },
+      {
+        "themeName": "Traditional Russian Hot Drinks",
+        "words": [
+          "Sbiten",
+          "Uzvar",
+          "Mors (Fruit Drink)",
+          "Kissel"
+        ]
+      },
+      {
+        "themeName": "Types of Geometric Shapes",
+        "words": [
+          "Ellipse",
+          "Parabola",
+          "Rhombus",
+          "Trapezoid"
+        ]
+      },
+      {
+        "themeName": "Agricultural Machines",
+        "words": [
+          "Tractor",
+          "Combine Harvester",
+          "Seeder",
+          "Harrow"
+        ]
+      },
+      {
+        "themeName": "Painting Genres",
+        "words": [
+          "Landscape",
+          "Portrait",
+          "Still Life",
+          "Marine (Seascape)"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 40,
+    "themeGroup": [
+      {
+        "themeName": "Bones of the Human Skull",
+        "words": [
+          "Sphenoid",
+          "Ethmoid",
+          "Parietal",
+          "Occipital"
+        ]
+      },
+      {
+        "themeName": "Endocrine Glands",
+        "words": [
+          "Pituitary Gland",
+          "Pineal Gland",
+          "Thyroid",
+          "Adrenal Glands"
+        ]
+      },
+      {
+        "themeName": "Brain Structures",
+        "words": [
+          "Cerebellum",
+          "Thalamus",
+          "Hypothalamus",
+          "Pons"
+        ]
+      },
+      {
+        "themeName": "Elements of Eye Anatomy",
+        "words": [
+          "Sclera",
+          "Cornea",
+          "Lens",
+          "Retina"
+        ]
+      },
+      {
+        "themeName": "Major Human Arteries",
+        "words": [
+          "Aorta",
+          "Carotid",
+          "Femoral",
+          "Subclavian"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 41,
+    "themeGroup": [
+      {
+        "themeName": "Nuts",
+        "words": [
+          "Hazelnut",
+          "Almond",
+          "Cashew",
+          "Pistachio"
+        ]
+      },
+      {
+        "themeName": "Garden Flowers",
+        "words": [
+          "Gladiolus",
+          "Daffodil",
+          "Peony",
+          "Aster"
+        ]
+      },
+      {
+        "themeName": "Bicycle Parts",
+        "words": [
+          "Pedal",
+          "Chain",
+          "Spoke",
+          "Nipple"
+        ]
+      },
+      {
+        "themeName": "Sewing Accessories",
+        "words": [
+          "Thimble",
+          "Needle",
+          "Pin",
+          "Thread"
+        ]
+      },
+      {
+        "themeName": "Naval Vessels",
+        "words": [
+          "Battleship",
+          "Frigate",
+          "Cruiser",
+          "Destroyer"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 42,
+    "themeGroup": [
+      {
+        "themeName": "Fabrics and Materials",
+        "words": [
+          "Velvet",
+          "Silk",
+          "Corduroy",
+          "Knitwear"
+        ]
+      },
+      {
+        "themeName": "Garden Greens",
+        "words": [
+          "Parsley",
+          "Dill",
+          "Spinach",
+          "Sorrel"
+        ]
+      },
+      {
+        "themeName": "Sports Venues",
+        "words": [
+          "Court",
+          "Tatami",
+          "Ring",
+          "Track"
+        ]
+      },
+      {
+        "themeName": "Ancient Writing Systems",
+        "words": [
+          "Hieroglyph",
+          "Rune",
+          "Pictogram",
+          "Cuneiform"
+        ]
+      },
+      {
+        "themeName": "Mushrooms",
+        "words": [
+          "Slippery Jack",
+          "Birch Bolete",
+          "Chanterelle",
+          "Honey Fungus"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 43,
+    "themeGroup": [
+      {
+        "themeName": "Building Structure Elements",
+        "words": [
+          "Foundation",
+          "Roofing",
+          "Façade",
+          "Balcony"
+        ]
+      },
+      {
+        "themeName": "Hygiene Items",
+        "words": [
+          "Bath Sponge",
+          "Comb",
+          "Toothbrush",
+          "Towel"
+        ]
+      },
+      {
+        "themeName": "Board Games",
+        "words": [
+          "Dominoes",
+          "Backgammon",
+          "Checkers",
+          "Lotto"
+        ]
+      },
+      {
+        "themeName": "Stage Lighting Equipment",
+        "words": [
+          "Spotlight",
+          "Border Light",
+          "Strobe Light",
+          "Laser"
+        ]
+      },
+      {
+        "themeName": "Large Bodies of Water",
+        "words": [
+          "Ocean",
+          "Baikal",
+          "Caspian Sea",
+          "Ladoga"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 44,
+    "themeGroup": [
+      {
+        "themeName": "Types of Soups",
+        "words": [
+          "Borscht",
+          "Rassolnik",
+          "Solyanka",
+          "Ukha"
+        ]
+      },
+      {
+        "themeName": "Timekeeping Instruments",
+        "words": [
+          "Stopwatch",
+          "Hourglass",
+          "Alarm Clock",
+          "Timer"
+        ]
+      },
+      {
+        "themeName": "Poultry",
+        "words": [
+          "Chicken",
+          "Turkey",
+          "Duck",
+          "Goose"
+        ]
+      },
+      {
+        "themeName": "Historical Military Armor",
+        "words": [
+          "Helmet",
+          "Chainmail",
+          "Shield",
+          "Armor"
+        ]
+      },
+      {
+        "themeName": "Circus Professions",
+        "words": [
+          "Juggler",
+          "Acrobat",
+          "Magician",
+          "Clown"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 45,
+    "themeGroup": [
+      {
+        "themeName": "Theatrical Genres",
+        "words": [
+          "Opera",
+          "Ballet",
+          "Operetta",
+          "Musical"
+        ]
+      },
+      {
+        "themeName": "Root Vegetables",
+        "words": [
+          "Beetroot",
+          "Turnip",
+          "Rutabaga",
+          "Radish"
+        ]
+      },
+      {
+        "themeName": "Types of Winter Footwear",
+        "words": [
+          "Valenki",
+          "Unty",
+          "Puffer Boots",
+          "Uggs"
+        ]
+      },
+      {
+        "themeName": "Agricultural Machinery",
+        "words": [
+          "Tractor",
+          "Combine Harvester",
+          "Seeder",
+          "Harrow"
+        ]
+      },
+      {
+        "themeName": "Painting Genres",
+        "words": [
+          "Landscape",
+          "Portrait",
+          "Still Life",
+          "Marine (Seascape)"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 46,
+    "themeGroup": [
+      {
+        "themeName": "River Channel Elements",
+        "words": [
+          "Source",
+          "River Mouth",
+          "Tributary",
+          "Rapids"
+        ]
+      },
+      {
+        "themeName": "Racket Sports",
+        "words": [
+          "Badminton",
+          "Tennis",
+          "Squash",
+          "Pickleball"
+        ]
+      },
+      {
+        "themeName": "Jewelry",
+        "words": [
+          "Bracelet",
+          "Pendant",
+          "Ring",
+          "Brooch"
+        ]
+      },
+      {
+        "themeName": "Heating Appliances",
+        "words": [
+          "Radiator",
+          "Convector",
+          "Fireplace",
+          "Fan Heater"
+        ]
+      },
+      {
+        "themeName": "Types of Confectionery",
+        "words": [
+          "Marshmallow",
+          "Fruit Jelly",
+          "Pastila",
+          "Halva"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 47,
+    "themeGroup": [
+      {
+        "themeName": "Optical Observation Instruments",
+        "words": [
+          "Binoculars",
+          "Microscope",
+          "Telescope",
+          "Periscope"
+        ]
+      },
+      {
+        "themeName": "Types of Sporting Weapons",
+        "words": [
+          "Foil",
+          "Épée",
+          "Saber",
+          "Bow"
+        ]
+      },
+      {
+        "themeName": "Headwear",
+        "words": [
+          "Beret",
+          "Panama Hat",
+          "Peaked Cap",
+          "Sombrero"
+        ]
+      },
+      {
+        "themeName": "Dairy Products",
+        "words": [
+          "Kefir",
+          "Tvorog",
+          "Ryazhenka",
+          "Sour Cream"
+        ]
+      },
+      {
+        "themeName": "Spices and Herbs",
+        "words": [
+          "Cinnamon",
+          "Clove",
+          "Vanilla",
+          "Saffron"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 48,
+    "themeGroup": [
+      {
+        "themeName": "Human Internal Organs (Digestion)",
+        "words": [
+          "Stomach",
+          "Esophagus",
+          "Liver",
+          "Intestine"
+        ]
+      },
+      {
+        "themeName": "Human Internal Organs (Respiration and Circulation)",
+        "words": [
+          "Lungs",
+          "Heart",
+          "Trachea",
+          "Bronchi"
+        ]
+      },
+      {
+        "themeName": "Team Ice Sports",
+        "words": [
+          "Ice Hockey",
+          "Curling",
+          "Bandy",
+          "Icestock"
+        ]
+      },
+      {
+        "themeName": "Team Field Sports",
+        "words": [
+          "Rugby",
+          "Soccer",
+          "Cricket",
+          "Lacrosse"
+        ]
+      },
+      {
+        "themeName": "Woodcarving Tools",
+        "words": [
+          "Chisel",
+          "Mortise Chisel",
+          "Carving Tool",
+          "Graver"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 49,
+    "themeGroup": [
+      {
+        "themeName": "Units of Electricity",
+        "words": [
+          "Volt",
+          "Ampere",
+          "Ohm",
+          "Watt"
+        ]
+      },
+      {
+        "themeName": "Units of Pressure",
+        "words": [
+          "Pascal",
+          "Bar",
+          "Torr",
+          "Atmosphere"
+        ]
+      },
+      {
+        "themeName": "Architectural Façade Elements",
+        "words": [
+          "Cornice",
+          "Column",
+          "Pilaster",
+          "Pediment"
+        ]
+      },
+      {
+        "themeName": "Architectural Roof Elements",
+        "words": [
+          "Ridge",
+          "Dome",
+          "Spire",
+          "Mezzanine"
+        ]
+      },
+      {
+        "themeName": "Types of Citrus Fruits",
+        "words": [
+          "Pomelo",
+          "Lime",
+          "Kumquat",
+          "Grapefruit"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 50,
+    "themeGroup": [
+      {
+        "themeName": "Ink Writing Tools",
+        "words": [
+          "Dip Pen",
+          "Rapidograph",
+          "Marker",
+          "Fineliner"
+        ]
+      },
+      {
+        "themeName": "Text Correction and Marking Supplies",
+        "words": [
+          "Correction Fluid",
+          "Eraser",
+          "Kneadable Eraser",
+          "Ruler"
+        ]
+      },
+      {
+        "themeName": "Ocean Currents (Warm)",
+        "words": [
+          "Gulf Stream",
+          "Kuroshio Current",
+          "Brazil Current",
+          "Agulhas Current"
+        ]
+      },
+      {
+        "themeName": "Ocean Currents (Cold)",
+        "words": [
+          "Labrador Current",
+          "Peru Current",
+          "California Current",
+          "Benguela Current"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances for Chopping",
+        "words": [
+          "Blender",
+          "Meat Grinder",
+          "Grater",
+          "Chopper"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 51,
+    "themeGroup": [
+      {
+        "themeName": "Wheat Groats",
+        "words": [
+          "Semolina",
+          "Bulgur",
+          "Couscous",
+          "Spelt"
+        ]
+      },
+      {
+        "themeName": "Barley and Millet Groats",
+        "words": [
+          "Pearl Barley",
+          "Millet",
+          "Barley Grits",
+          "Tlokno"
+        ]
+      },
+      {
+        "themeName": "Types of Bowed String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Types of Plucked String Instruments",
+        "words": [
+          "Bandura",
+          "Balalaika",
+          "Gusli",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Types of Natural Fuel",
+        "words": [
+          "Peat",
+          "Coal",
+          "Anthracite",
+          "Shale"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 52,
+    "themeGroup": [
+      {
+        "themeName": "Large Dog Breed Groups",
+        "words": [
+          "Newfoundland",
+          "Mastiff",
+          "Great Dane",
+          "Wolfhound"
+        ]
+      },
+      {
+        "themeName": "Hunting Dog Breed Groups",
+        "words": [
+          "Spaniel",
+          "Labrador",
+          "Borzoi",
+          "Pointer"
+        ]
+      },
+      {
+        "themeName": "Bladed Weapons (Thrusting)",
+        "words": [
+          "Foil",
+          "Épée",
+          "Stiletto",
+          "Konchar"
+        ]
+      },
+      {
+        "themeName": "Bladed Weapons (Slashing)",
+        "words": [
+          "Saber",
+          "Cavalry Saber",
+          "Yataghan",
+          "Broadsword"
+        ]
+      },
+      {
+        "themeName": "Branches of Linguistics",
+        "words": [
+          "Phonetics",
+          "Syntax",
+          "Morphology",
+          "Lexicology"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 53,
+    "themeGroup": [
+      {
+        "themeName": "Types of Italian Pasta",
+        "words": [
+          "Penne",
+          "Farfalle",
+          "Rigatoni",
+          "Conchiglie"
+        ]
+      },
+      {
+        "themeName": "Italian Cheeses",
+        "words": [
+          "Parmesan",
+          "Mozzarella",
+          "Ricotta",
+          "Gorgonzola"
+        ]
+      },
+      {
+        "themeName": "Sailing Ship Structure Elements",
+        "words": [
+          "Mast",
+          "Ship's Wheel",
+          "Keel",
+          "Deck"
+        ]
+      },
+      {
+        "themeName": "Alkali and Alkaline Earth Metals",
+        "words": [
+          "Lithium",
+          "Sodium",
+          "Calcium",
+          "Barium"
+        ]
+      },
+      {
+        "themeName": "Sportswear",
+        "words": [
+          "Shorts",
+          "Leggings",
+          "Crop Top",
+          "Tights"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 54,
+    "themeGroup": [
+      {
+        "themeName": "Mammals of Africa",
+        "words": [
+          "Zebra",
+          "Hippopotamus",
+          "Hyena",
+          "Meerkat"
+        ]
+      },
+      {
+        "themeName": "Mammals of Australia",
+        "words": [
+          "Kangaroo",
+          "Koala",
+          "Wombat",
+          "Platypus"
+        ]
+      },
+      {
+        "themeName": "Book Binding Elements",
+        "words": [
+          "Spine",
+          "Endpaper",
+          "Title Page",
+          "Dust Jacket"
+        ]
+      },
+      {
+        "themeName": "Parts of a Bowed String Instrument",
+        "words": [
+          "Bow",
+          "Tuning Peg",
+          "Neck",
+          "Chin Rest"
+        ]
+      },
+      {
+        "themeName": "Types of Individual Desserts",
+        "words": [
+          "Tiramisu",
+          "Cheesecake",
+          "Soufflé",
+          "Mousse"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 55,
+    "themeGroup": [
+      {
+        "themeName": "Oceans of the World",
+        "words": [
+          "Pacific",
+          "Atlantic",
+          "Indian",
+          "Arctic Ocean"
+        ]
+      },
+      {
+        "themeName": "Seas of the Atlantic Basin",
+        "words": [
+          "Black Sea",
+          "Baltic Sea",
+          "Mediterranean Sea",
+          "Sea of Azov"
+        ]
+      },
+      {
+        "themeName": "Classic Shoe Styles",
+        "words": [
+          "Loafers",
+          "Oxfords",
+          "Derby",
+          "Slip-Ons"
+        ]
+      },
+      {
+        "themeName": "3D Geometric Solids",
+        "words": [
+          "Pyramid",
+          "Cylinder",
+          "Cone",
+          "Parallelepiped"
+        ]
+      },
+      {
+        "themeName": "Garden Berries and Shrub Fruits",
+        "words": [
+          "Serviceberry",
+          "Cherry Plum",
+          "Honeysuckle",
+          "Mulberry"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 56,
+    "themeGroup": [
+      {
+        "themeName": "Constellations of the Northern Hemisphere",
+        "words": [
+          "Cassiopeia",
+          "Andromeda",
+          "Pegasus",
+          "Draco"
+        ]
+      },
+      {
+        "themeName": "Zodiac Constellations",
+        "words": [
+          "Taurus",
+          "Scorpio",
+          "Aquarius",
+          "Gemini"
+        ]
+      },
+      {
+        "themeName": "Instruments for Measuring Physical Quantities",
+        "words": [
+          "Voltmeter",
+          "Barometer",
+          "Thermometer",
+          "Hygrometer"
+        ]
+      },
+      {
+        "themeName": "Small Office Supplies",
+        "words": [
+          "Paperclip",
+          "Notebook",
+          "Folder",
+          "Organizer"
+        ]
+      },
+      {
+        "themeName": "Types of Bags and Wearable Accessories",
+        "words": [
+          "Backpack",
+          "Clutch Bag",
+          "Tote Bag",
+          "Reticule"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 57,
+    "themeGroup": [
+      {
+        "themeName": "French Pastries",
+        "words": [
+          "Profiteroles",
+          "Macaron",
+          "Brioche",
+          "Éclair"
+        ]
+      },
+      {
+        "themeName": "American Sweet Pastries",
+        "words": [
+          "Brownie",
+          "Donut",
+          "Muffin",
+          "Pancake"
+        ]
+      },
+      {
+        "themeName": "Types of Nautical Knots",
+        "words": [
+          "Figure-Eight Knot",
+          "Bowline",
+          "Sheet Bend",
+          "Reef Knot"
+        ]
+      },
+      {
+        "themeName": "Anatomical Parts of a Flower",
+        "words": [
+          "Pistil",
+          "Stamen",
+          "Petal",
+          "Sepal"
+        ]
+      },
+      {
+        "themeName": "Award and Officiating Items",
+        "words": [
+          "Whistle",
+          "Trophy",
+          "Medal",
+          "Certificate"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 58,
+    "themeGroup": [
+      {
+        "themeName": "Mountain Ranges of Europe",
+        "words": [
+          "Alps",
+          "Pyrenees",
+          "Carpathians",
+          "Apennines"
+        ]
+      },
+      {
+        "themeName": "Mountain Ranges of Asia",
+        "words": [
+          "Himalayas",
+          "Pamir",
+          "Tian Shan",
+          "Altai"
+        ]
+      },
+      {
+        "themeName": "Household Lighting Fixtures",
+        "words": [
+          "Floor Lamp",
+          "Wall Sconce",
+          "Chandelier",
+          "Lamp"
+        ]
+      },
+      {
+        "themeName": "Computer Case Components",
+        "words": [
+          "Processor",
+          "Graphics Card",
+          "Cooler",
+          "Motherboard"
+        ]
+      },
+      {
+        "themeName": "Main Structural Parts of a Tree",
+        "words": [
+          "Bark",
+          "Root",
+          "Crown",
+          "Trunk"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 59,
+    "themeGroup": [
+      {
+        "themeName": "Russian Folk Dances",
+        "words": [
+          "Kalinka",
+          "Barynya",
+          "Quadrille",
+          "Trepak"
+        ]
+      },
+      {
+        "themeName": "Latin Ballroom Dances",
+        "words": [
+          "Samba",
+          "Rumba",
+          "Cha-Cha-Cha",
+          "Paso Doble"
+        ]
+      },
+      {
+        "themeName": "Types of Winds and Air Currents",
+        "words": [
+          "Breeze",
+          "Monsoon",
+          "Trade Wind",
+          "Squall"
+        ]
+      },
+      {
+        "themeName": "Types of Long Pasta",
+        "words": [
+          "Spaghetti",
+          "Bucatini",
+          "Capellini",
+          "Fettuccine"
+        ]
+      },
+      {
+        "themeName": "Personal Protective Equipment in Construction",
+        "words": [
+          "Hard Hat",
+          "Respirator",
+          "Safety Goggles",
+          "Earplugs"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 93,
+    "themeGroup": [
+      {
+        "themeName": "Types of European Cheeses",
+        "words": [
+          "Maasdam",
+          "Cheddar",
+          "Gorgonzola",
+          "Gouda"
+        ]
+      },
+      {
+        "themeName": "Types of Sausages and Cured Meats",
+        "words": [
+          "Salami",
+          "Prosciutto",
+          "Pepperoni",
+          "Servelat"
+        ]
+      },
+      {
+        "themeName": "Types of Classic Sauces",
+        "words": [
+          "Pesto",
+          "Béchamel",
+          "Mayonnaise",
+          "Tartare Sauce"
+        ]
+      },
+      {
+        "themeName": "Types of Pasta",
+        "words": [
+          "Fettuccine",
+          "Penne",
+          "Farfalle",
+          "Spaghetti"
+        ]
+      },
+      {
+        "themeName": "Types of Bread and Savory Pastries",
+        "words": [
+          "Ciabatta",
+          "Baguette",
+          "Focaccia",
+          "Brioche"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 61,
+    "themeGroup": [
+      {
+        "themeName": "Kitchenware for Frying and Baking",
+        "words": [
+          "Frying Pan",
+          "Baking Tray",
+          "Saute Pan",
+          "Baking Mold"
+        ]
+      },
+      {
+        "themeName": "Ball Sports",
+        "words": [
+          "Volleyball",
+          "Basketball",
+          "Rugby",
+          "Handball"
+        ]
+      },
+      {
+        "themeName": "Bedroom Furniture Items",
+        "words": [
+          "Bed",
+          "Nightstand",
+          "Mattress",
+          "Chest of Drawers"
+        ]
+      },
+      {
+        "themeName": "Pets",
+        "words": [
+          "Hamster",
+          "Canary",
+          "Aquarium Fish",
+          "Guinea Pig"
+        ]
+      },
+      {
+        "themeName": "Phenomena of Outer Space",
+        "words": [
+          "Comet",
+          "Asteroid",
+          "Nebula",
+          "Galaxy"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 62,
+    "themeGroup": [
+      {
+        "themeName": "Components of a Table Setting",
+        "words": [
+          "Fork",
+          "Spoon",
+          "Table Knife",
+          "Ladle"
+        ]
+      },
+      {
+        "themeName": "Types of Headwear",
+        "words": [
+          "Beanie",
+          "Cap",
+          "Hat",
+          "Beret"
+        ]
+      },
+      {
+        "themeName": "Sea Animals",
+        "words": [
+          "Dolphin",
+          "Octopus",
+          "Shark",
+          "Sperm Whale"
+        ]
+      },
+      {
+        "themeName": "Home Lighting Fixtures",
+        "words": [
+          "Chandelier",
+          "Floor Lamp",
+          "Wall Sconce",
+          "Lamp"
+        ]
+      },
+      {
+        "themeName": "Types of Transport",
+        "words": [
+          "Tram",
+          "Trolleybus",
+          "Bus",
+          "Train"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 63,
+    "themeGroup": [
+      {
+        "themeName": "Fruits",
+        "words": [
+          "Apple",
+          "Pear",
+          "Peach",
+          "Apricot"
+        ]
+      },
+      {
+        "themeName": "Construction Materials",
+        "words": [
+          "Brick",
+          "Concrete",
+          "Plywood",
+          "Slate"
+        ]
+      },
+      {
+        "themeName": "Flooring",
+        "words": [
+          "Laminate Flooring",
+          "Parquet",
+          "Linoleum",
+          "Wall-to-Wall Carpet"
+        ]
+      },
+      {
+        "themeName": "Punctuation Marks",
+        "words": [
+          "Comma",
+          "Period",
+          "Colon",
+          "Dash"
+        ]
+      },
+      {
+        "themeName": "Film Genres",
+        "words": [
+          "Comedy",
+          "Detective Story",
+          "Action Film",
+          "Western"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 64,
+    "themeGroup": [
+      {
+        "themeName": "Vegetables",
+        "words": [
+          "Cucumber",
+          "Tomato",
+          "Zucchini",
+          "Eggplant"
+        ]
+      },
+      {
+        "themeName": "Keyboard Instruments",
+        "words": [
+          "Piano",
+          "Organ",
+          "Accordion",
+          "Harpsichord"
+        ]
+      },
+      {
+        "themeName": "Landscape Relief Elements",
+        "words": [
+          "Hill",
+          "Plain",
+          "Ravine",
+          "Gorge"
+        ]
+      },
+      {
+        "themeName": "Office Supplies for Fastening",
+        "words": [
+          "Paperclip",
+          "Stapler",
+          "Glue",
+          "Tape"
+        ]
+      },
+      {
+        "themeName": "Types of Footwear",
+        "words": [
+          "Sneakers",
+          "Boots",
+          "Shoes",
+          "Sandals"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 65,
+    "themeGroup": [
+      {
+        "themeName": "Berries",
+        "words": [
+          "Strawberry",
+          "Raspberry",
+          "Blueberry",
+          "Lingonberry"
+        ]
+      },
+      {
+        "themeName": "Types of Natural Disasters",
+        "words": [
+          "Earthquake",
+          "Tsunami",
+          "Hurricane",
+          "Eruption"
+        ]
+      },
+      {
+        "themeName": "Sports Equipment",
+        "words": [
+          "Jump Rope",
+          "Dumbbell",
+          "Hoop",
+          "Barbell"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances",
+        "words": [
+          "Microwave",
+          "Refrigerator",
+          "Blender",
+          "Toaster"
+        ]
+      },
+      {
+        "themeName": "Geometric Shapes",
+        "words": [
+          "Square",
+          "Triangle",
+          "Circle",
+          "Trapezoid"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 66,
+    "themeGroup": [
+      {
+        "themeName": "Window Elements",
+        "words": [
+          "Windowsill",
+          "Double-Glazed Window",
+          "Frame",
+          "Curtain Rod"
+        ]
+      },
+      {
+        "themeName": "Herbs and Spices",
+        "words": [
+          "Cinnamon",
+          "Clove",
+          "Vanilla",
+          "Pepper"
+        ]
+      },
+      {
+        "themeName": "Wild Forest Animals",
+        "words": [
+          "Wolf",
+          "Bear",
+          "Fox",
+          "Wild Boar"
+        ]
+      },
+      {
+        "themeName": "Percussion Instruments",
+        "words": [
+          "Drum",
+          "Tambourine",
+          "Cymbals",
+          "Xylophone"
+        ]
+      },
+      {
+        "themeName": "Types of Fog and Cloud Cover",
+        "words": [
+          "Fog",
+          "Haze",
+          "Cloud",
+          "Smog"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 67,
+    "themeGroup": [
+      {
+        "themeName": "Houseplants",
+        "words": [
+          "Cactus",
+          "Ficus",
+          "Begonia",
+          "Aloe"
+        ]
+      },
+      {
+        "themeName": "Medical Professions",
+        "words": [
+          "Surgeon",
+          "General Practitioner",
+          "Pediatrician",
+          "Ophthalmologist"
+        ]
+      },
+      {
+        "themeName": "Bicycle Elements",
+        "words": [
+          "Handlebar",
+          "Saddle",
+          "Pedal",
+          "Chain"
+        ]
+      },
+      {
+        "themeName": "Drawing Materials",
+        "words": [
+          "Gouache",
+          "Watercolor",
+          "Coal",
+          "Pastel"
+        ]
+      },
+      {
+        "themeName": "Types of Bed Linens",
+        "words": [
+          "Bedsheet",
+          "Duvet Cover",
+          "Pillowcase",
+          "Bedspread"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 68,
+    "themeGroup": [
+      {
+        "themeName": "Sweets and Desserts",
+        "words": [
+          "Chocolate",
+          "Fruit Jelly",
+          "Marshmallow",
+          "Caramel"
+        ]
+      },
+      {
+        "themeName": "Dog Breed Groups",
+        "words": [
+          "Shepherd Dog",
+          "Poodle",
+          "Dachshund",
+          "Great Dane"
+        ]
+      },
+      {
+        "themeName": "Instruments for Measuring Physical Quantities",
+        "words": [
+          "Thermometer",
+          "Scale",
+          "Ruler",
+          "Barometer"
+        ]
+      },
+      {
+        "themeName": "Types of Plumbing Fixtures",
+        "words": [
+          "Sink",
+          "Faucet",
+          "Toilet",
+          "Bathtub"
+        ]
+      },
+      {
+        "themeName": "Theater Professions",
+        "words": [
+          "Actor",
+          "Director",
+          "Makeup Artist",
+          "Costume Designer"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 69,
+    "themeGroup": [
+      {
+        "themeName": "Milk-Based Drinks",
+        "words": [
+          "Kefir",
+          "Ryazhenka",
+          "Yogurt",
+          "Cocoa"
+        ]
+      },
+      {
+        "themeName": "Types of Winter Sports",
+        "words": [
+          "Biathlon",
+          "Freestyle",
+          "Snowboarding",
+          "Curling"
+        ]
+      },
+      {
+        "themeName": "Upper Body Garments",
+        "words": [
+          "Sweater",
+          "Shirt",
+          "T-Shirt",
+          "Blazer"
+        ]
+      },
+      {
+        "themeName": "Garden Tool Elements",
+        "words": [
+          "Shovel",
+          "Rake",
+          "Watering Can",
+          "Hoe"
+        ]
+      },
+      {
+        "themeName": "Astronomical Objects",
+        "words": [
+          "Planet",
+          "Star",
+          "Satellite",
+          "Meteorite"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 70,
+    "themeGroup": [
+      {
+        "themeName": "Human Internal Organs (Digestion)",
+        "words": [
+          "Stomach",
+          "Esophagus",
+          "Liver",
+          "Intestine"
+        ]
+      },
+      {
+        "themeName": "Human Internal Organs (Respiration and Circulation)",
+        "words": [
+          "Lungs",
+          "Heart",
+          "Trachea",
+          "Bronchi"
+        ]
+      },
+      {
+        "themeName": "Team Ice Sports",
+        "words": [
+          "Ice Hockey",
+          "Curling",
+          "Bandy",
+          "Icestock"
+        ]
+      },
+      {
+        "themeName": "Team Field Sports",
+        "words": [
+          "Rugby",
+          "Soccer",
+          "Cricket",
+          "Lacrosse"
+        ]
+      },
+      {
+        "themeName": "Carpentry Tools",
+        "words": [
+          "Chisel",
+          "Mortise Chisel",
+          "Hand Plane",
+          "Graver"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 71,
+    "themeGroup": [
+      {
+        "themeName": "Ink Writing Tools",
+        "words": [
+          "Rapidograph",
+          "Marker",
+          "Fineliner",
+          "Rollerball Pen"
+        ]
+      },
+      {
+        "themeName": "Office Items for Correcting and Marking",
+        "words": [
+          "Correction Fluid",
+          "Eraser",
+          "Kneadable Eraser",
+          "Ruler"
+        ]
+      },
+      {
+        "themeName": "Warm Ocean Currents",
+        "words": [
+          "Gulf Stream",
+          "Kuroshio Current",
+          "Brazil Current",
+          "Agulhas Current"
+        ]
+      },
+      {
+        "themeName": "Cold Ocean Currents",
+        "words": [
+          "Labrador Current",
+          "Peru Current",
+          "California Current",
+          "Benguela Current"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances for Chopping Food",
+        "words": [
+          "Blender",
+          "Meat Grinder",
+          "Grater",
+          "Chopper"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 72,
+    "themeGroup": [
+      {
+        "themeName": "Wheat Groats and Products",
+        "words": [
+          "Semolina",
+          "Bulgur",
+          "Couscous",
+          "Spelt"
+        ]
+      },
+      {
+        "themeName": "Barley and Millet Groats and Products",
+        "words": [
+          "Pearl Barley",
+          "Millet",
+          "Barley Grits",
+          "Tlokno"
+        ]
+      },
+      {
+        "themeName": "Bowed String Musical Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Plucked String Musical Instruments",
+        "words": [
+          "Bandura",
+          "Balalaika",
+          "Gusli",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Types of Fossil Fuels",
+        "words": [
+          "Peat",
+          "Anthracite",
+          "Shale",
+          "Fuel Oil"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 73,
+    "themeGroup": [
+      {
+        "themeName": "Inner Planets of the Solar System",
+        "words": [
+          "Mercury",
+          "Venus",
+          "Earth",
+          "Mars"
+        ]
+      },
+      {
+        "themeName": "Giant Planets of the Solar System",
+        "words": [
+          "Jupiter",
+          "Saturn",
+          "Uranus",
+          "Neptune"
+        ]
+      },
+      {
+        "themeName": "Car Chassis Elements",
+        "words": [
+          "Shock Absorber",
+          "Spring",
+          "Bushing",
+          "Hub"
+        ]
+      },
+      {
+        "themeName": "Conifers",
+        "words": [
+          "Pine",
+          "Spruce",
+          "Fir",
+          "Cedar"
+        ]
+      },
+      {
+        "themeName": "Classical Voice Types",
+        "words": [
+          "Soprano",
+          "Tenor",
+          "Baritone",
+          "Bass"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 74,
+    "themeGroup": [
+      {
+        "themeName": "Freshwater Fish",
+        "words": [
+          "Zander",
+          "Pike",
+          "Crucian Carp",
+          "Bream"
+        ]
+      },
+      {
+        "themeName": "Saltwater Fish",
+        "words": [
+          "Alaska Pollock",
+          "Mackerel",
+          "Flounder",
+          "Cod"
+        ]
+      },
+      {
+        "themeName": "Office Supplies for Fastening",
+        "words": [
+          "Stapler",
+          "Paperclip",
+          "Glue",
+          "Tape"
+        ]
+      },
+      {
+        "themeName": "Timekeeping Instruments",
+        "words": [
+          "Chronometer",
+          "Stopwatch",
+          "Timer",
+          "Alarm Clock"
+        ]
+      },
+      {
+        "themeName": "Types of Headwear",
+        "words": [
+          "Beret",
+          "Peaked Cap",
+          "Panama Hat",
+          "Sombrero"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 75,
+    "themeGroup": [
+      {
+        "themeName": "Molds and Types of Chocolate",
+        "words": [
+          "Dark",
+          "Milk",
+          "White",
+          "Aerated"
+        ]
+      },
+      {
+        "themeName": "Types of Caramel and Candy",
+        "words": [
+          "Lollipop",
+          "Toffee",
+          "Truffle",
+          "Nut Brittle"
+        ]
+      },
+      {
+        "themeName": "Sailing Rig Elements",
+        "words": [
+          "Ship's Wheel",
+          "Mast",
+          "Yard",
+          "Bowsprit"
+        ]
+      },
+      {
+        "themeName": "Measuring Tools",
+        "words": [
+          "Tape Measure",
+          "Caliper",
+          "Micrometer",
+          "Level"
+        ]
+      },
+      {
+        "themeName": "Stage Lighting Equipment",
+        "words": [
+          "Border Light",
+          "Spotlight",
+          "Strobe Light",
+          "Laser"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 76,
+    "themeGroup": [
+      {
+        "themeName": "Track and Field Events (Jumping)",
+        "words": [
+          "High Jump",
+          "Long Jump",
+          "Pole Vault",
+          "Triple Jump"
+        ]
+      },
+      {
+        "themeName": "Track and Field Events (Throwing)",
+        "words": [
+          "Javelin",
+          "Hammer",
+          "Discus",
+          "Shot Put"
+        ]
+      },
+      {
+        "themeName": "Tea Brewing and Serving Ware",
+        "words": [
+          "Teapot",
+          "Piala",
+          "Creamer",
+          "Sugar Bowl"
+        ]
+      },
+      {
+        "themeName": "Root Vegetables",
+        "words": [
+          "Carrot",
+          "Beetroot",
+          "Turnip",
+          "Radish"
+        ]
+      },
+      {
+        "themeName": "Types of Natural Disasters",
+        "words": [
+          "Tsunami",
+          "Hurricane",
+          "Earthquake",
+          "Landslide"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 77,
+    "themeGroup": [
+      {
+        "themeName": "Epic Literature Genres",
+        "words": [
+          "Novel",
+          "Novella",
+          "Novelette",
+          "Short Story"
+        ]
+      },
+      {
+        "themeName": "Dramatic Genres",
+        "words": [
+          "Tragedy",
+          "Comedy",
+          "Drama",
+          "Farce"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliance Elements",
+        "words": [
+          "Microwave",
+          "Toaster",
+          "Blender",
+          "Meat Grinder"
+        ]
+      },
+      {
+        "themeName": "Types of Traditional Russian Pastries",
+        "words": [
+          "Kalach",
+          "Rasstegai",
+          "Kulebyaka",
+          "Vatrushka"
+        ]
+      },
+      {
+        "themeName": "Optical Instruments",
+        "words": [
+          "Binoculars",
+          "Microscope",
+          "Telescope",
+          "Periscope"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 78,
+    "themeGroup": [
+      {
+        "themeName": "Russian Folk String Instruments",
+        "words": [
+          "Balalaika",
+          "Domra",
+          "Gusli",
+          "Kobza"
+        ]
+      },
+      {
+        "themeName": "Classical String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Bicycle Components",
+        "words": [
+          "Pedal",
+          "Chain",
+          "Spoke",
+          "Nipple"
+        ]
+      },
+      {
+        "themeName": "3D Geometric Solids",
+        "words": [
+          "Pyramid",
+          "Cylinder",
+          "Cone",
+          "Sphere"
+        ]
+      },
+      {
+        "themeName": "Types of Cold-Weather Footwear",
+        "words": [
+          "Valenki",
+          "Unty",
+          "Puffer Boots",
+          "Uggs"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 79,
+    "themeGroup": [
+      {
+        "themeName": "Volcanoes of the World",
+        "words": [
+          "Vesuvius",
+          "Etna",
+          "Mount Fuji",
+          "Krakatoa"
+        ]
+      },
+      {
+        "themeName": "Mountain Peaks",
+        "words": [
+          "Everest",
+          "Elbrus",
+          "Mont Blanc",
+          "Kilimanjaro"
+        ]
+      },
+      {
+        "themeName": "Traditional Japanese Dishes",
+        "words": [
+          "Ramen",
+          "Sushi",
+          "Tempura",
+          "Takoyaki"
+        ]
+      },
+      {
+        "themeName": "Traditional Mexican Dishes",
+        "words": [
+          "Taco",
+          "Burrito",
+          "Guacamole",
+          "Quesadilla"
+        ]
+      },
+      {
+        "themeName": "Types of Office Sharpeners and Clips",
+        "words": [
+          "Binder",
+          "Paperclip",
+          "Sharpener",
+          "Hole Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 80,
+    "themeGroup": [
+      {
+        "themeName": "Programming Languages",
+        "words": [
+          "Python",
+          "Java",
+          "Kotlin",
+          "Pascal"
+        ]
+      },
+      {
+        "themeName": "Operating Systems",
+        "words": [
+          "Linux",
+          "Windows",
+          "Android",
+          "Solaris"
+        ]
+      },
+      {
+        "themeName": "Types of Coffee Drinks",
+        "words": [
+          "Espresso",
+          "Cappuccino",
+          "Latte",
+          "Raf Coffee"
+        ]
+      },
+      {
+        "themeName": "Types of Tea Drinks and Blends",
+        "words": [
+          "Pu-erh",
+          "Oolong",
+          "Matcha",
+          "Hibiscus Tea"
+        ]
+      },
+      {
+        "themeName": "Bicycle Mechanism Elements",
+        "words": [
+          "Pedal",
+          "Chain",
+          "Hub",
+          "Nipple"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 81,
+    "themeGroup": [
+      {
+        "themeName": "Diurnal Birds of Prey",
+        "words": [
+          "Falcon",
+          "Hawk",
+          "Eagle",
+          "Golden Eagle"
+        ]
+      },
+      {
+        "themeName": "Nocturnal Birds of Prey",
+        "words": [
+          "Owl",
+          "Eagle Owl",
+          "Barn Owl",
+          "Little Owl"
+        ]
+      },
+      {
+        "themeName": "Types of Bowed String Instruments",
+        "words": [
+          "Violin",
+          "Viola",
+          "Cello",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Types of Plucked String Instruments",
+        "words": [
+          "Balalaika",
+          "Gusli",
+          "Domra",
+          "Ukulele"
+        ]
+      },
+      {
+        "themeName": "Types of Plumbing Equipment",
+        "words": [
+          "Faucet",
+          "Sink",
+          "Toilet",
+          "Siphon"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 82,
+    "themeGroup": [
+      {
+        "themeName": "Currencies of European Countries",
+        "words": [
+          "Euro",
+          "Krona",
+          "Franc",
+          "Forint"
+        ]
+      },
+      {
+        "themeName": "Currencies of Asian Countries",
+        "words": [
+          "Yen",
+          "Yuan",
+          "Won",
+          "Rupee"
+        ]
+      },
+      {
+        "themeName": "Car Engine Components",
+        "words": [
+          "Piston",
+          "Crankshaft",
+          "Cylinder",
+          "Valve"
+        ]
+      },
+      {
+        "themeName": "Car Transmission Components",
+        "words": [
+          "Clutch",
+          "Gearbox",
+          "Driveshaft",
+          "Differential"
+        ]
+      },
+      {
+        "themeName": "Types of Garden Berries",
+        "words": [
+          "Strawberry",
+          "Raspberry",
+          "Gooseberry",
+          "Currant"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 83,
+    "themeGroup": [
+      {
+        "themeName": "Ancient Greek Gods",
+        "words": [
+          "Zeus",
+          "Poseidon",
+          "Apollo",
+          "Ares"
+        ]
+      },
+      {
+        "themeName": "Ancient Roman Gods",
+        "words": [
+          "Jupiter",
+          "Neptune",
+          "Mars",
+          "Volcano"
+        ]
+      },
+      {
+        "themeName": "Nightshade Vegetables",
+        "words": [
+          "Tomato",
+          "Eggplant",
+          "Potato",
+          "Pepper"
+        ]
+      },
+      {
+        "themeName": "Cucurbit Vegetables",
+        "words": [
+          "Cucumber",
+          "Zucchini",
+          "Pumpkin",
+          "Pattypan Squash"
+        ]
+      },
+      {
+        "themeName": "Types of Gymnastics Equipment",
+        "words": [
+          "Parallel Bars",
+          "Balance Beam",
+          "Rings",
+          "Horizontal Bar"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 84,
+    "themeGroup": [
+      {
+        "themeName": "Kitchen Utensils",
+        "words": [
+          "Ladle",
+          "Colander",
+          "Whisk",
+          "Rolling Pin"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena",
+        "words": [
+          "Blizzard",
+          "Rainbow",
+          "Drought",
+          "Thaw"
+        ]
+      },
+      {
+        "themeName": "Types of Sports",
+        "words": [
+          "Swimming",
+          "Fencing",
+          "Biathlon",
+          "Basketball"
+        ]
+      },
+      {
+        "themeName": "Office Supplies",
+        "words": [
+          "Notebook",
+          "Felt-Tip Pen",
+          "Pencil",
+          "Paperclip"
+        ]
+      },
+      {
+        "themeName": "Musical Instruments",
+        "words": [
+          "Drum",
+          "Violin",
+          "Trumpet",
+          "Piano"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 85,
+    "themeGroup": [
+      {
+        "themeName": "Fruits",
+        "words": [
+          "Apple",
+          "Pear",
+          "Peach",
+          "Apricot"
+        ]
+      },
+      {
+        "themeName": "Furniture Items",
+        "words": [
+          "Sofa",
+          "Wardrobe",
+          "Bed",
+          "Stool"
+        ]
+      },
+      {
+        "themeName": "Sea Creatures",
+        "words": [
+          "Octopus",
+          "Jellyfish",
+          "Crab",
+          "Squid"
+        ]
+      },
+      {
+        "themeName": "Geometric Shapes",
+        "words": [
+          "Square",
+          "Triangle",
+          "Oval",
+          "Rhombus"
+        ]
+      },
+      {
+        "themeName": "Types of Clothing",
+        "words": [
+          "Sweater",
+          "Jacket",
+          "Coat",
+          "Shirt"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 86,
+    "themeGroup": [
+      {
+        "themeName": "Herbs and Spices",
+        "words": [
+          "Cinnamon",
+          "Clove",
+          "Vanilla",
+          "Saffron"
+        ]
+      },
+      {
+        "themeName": "Construction Tools",
+        "words": [
+          "Hammer",
+          "Screwdriver",
+          "Hand Plane",
+          "Chisel"
+        ]
+      },
+      {
+        "themeName": "Space Objects",
+        "words": [
+          "Planet",
+          "Comet",
+          "Asteroid",
+          "Nebula"
+        ]
+      },
+      {
+        "themeName": "Theater Professions",
+        "words": [
+          "Actor",
+          "Director",
+          "Makeup Artist",
+          "Prompter"
+        ]
+      },
+      {
+        "themeName": "Types of Footwear",
+        "words": [
+          "Sneakers",
+          "Boots",
+          "Sandals",
+          "Shoes"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 87,
+    "themeGroup": [
+      {
+        "themeName": "Types of Italian Pasta",
+        "words": [
+          "Penne",
+          "Farfalle",
+          "Rigatoni",
+          "Conchiglie"
+        ]
+      },
+      {
+        "themeName": "Italian Cheeses",
+        "words": [
+          "Parmesan",
+          "Mozzarella",
+          "Ricotta",
+          "Gorgonzola"
+        ]
+      },
+      {
+        "themeName": "Sailing Ship Structure Elements",
+        "words": [
+          "Mast",
+          "Ship's Wheel",
+          "Keel",
+          "Deck"
+        ]
+      },
+      {
+        "themeName": "Alkali Metals",
+        "words": [
+          "Lithium",
+          "Sodium",
+          "Potassium",
+          "Rubidium"
+        ]
+      },
+      {
+        "themeName": "Sportswear Items",
+        "words": [
+          "Tights",
+          "Leggings",
+          "Shorts",
+          "Crop Top"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 88,
+    "themeGroup": [
+      {
+        "themeName": "Mammals of Africa",
+        "words": [
+          "Zebra",
+          "Hippopotamus",
+          "Hyena",
+          "Giraffe"
+        ]
+      },
+      {
+        "themeName": "Mammals of Australia",
+        "words": [
+          "Kangaroo",
+          "Koala",
+          "Wombat",
+          "Platypus"
+        ]
+      },
+      {
+        "themeName": "Book Binding Elements",
+        "words": [
+          "Endpaper",
+          "Spine",
+          "Title Page",
+          "Ribbon Bookmark"
+        ]
+      },
+      {
+        "themeName": "Parts of a Bowed String Instrument",
+        "words": [
+          "Bow",
+          "Tuning Peg",
+          "Neck",
+          "Chin Rest"
+        ]
+      },
+      {
+        "themeName": "Individual Desserts",
+        "words": [
+          "Tiramisu",
+          "Cheesecake",
+          "Soufflé",
+          "Panna Cotta"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 89,
+    "themeGroup": [
+      {
+        "themeName": "Oceans of the World",
+        "words": [
+          "Pacific",
+          "Atlantic",
+          "Indian",
+          "Arctic Ocean"
+        ]
+      },
+      {
+        "themeName": "Seas of the Atlantic Basin",
+        "words": [
+          "Black Sea",
+          "Baltic Sea",
+          "Mediterranean Sea",
+          "Sea of Azov"
+        ]
+      },
+      {
+        "themeName": "Classic Shoe Styles",
+        "words": [
+          "Loafers",
+          "Oxfords",
+          "Derby",
+          "Monk Strap"
+        ]
+      },
+      {
+        "themeName": "3D Geometric Shapes",
+        "words": [
+          "Pyramid",
+          "Cylinder",
+          "Cone",
+          "Parallelepiped"
+        ]
+      },
+      {
+        "themeName": "Berries and Fruits of Garden Shrubs",
+        "words": [
+          "Serviceberry",
+          "Cherry Plum",
+          "Honeysuckle",
+          "Mulberry"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 92,
+    "themeGroup": [
+      {
+        "themeName": "Chemical Elements Named After Scientists",
+        "words": [
+          "Curium",
+          "Einsteinium",
+          "Mendelevium",
+          "Nobelium"
+        ]
+      },
+      {
+        "themeName": "Chemical Elements Named After Countries or Continents",
+        "words": [
+          "Polonium",
+          "Francium",
+          "Ruthenium",
+          "Americium"
+        ]
+      },
+      {
+        "themeName": "Chemical Elements Named After Cities or Places",
+        "words": [
+          "Berkelium",
+          "Lutetium",
+          "Hafnium",
+          "Dubnium"
+        ]
+      },
+      {
+        "themeName": "Chemical Elements Named After Celestial Bodies or Gods",
+        "words": [
+          "Selenium",
+          "Uranus",
+          "Thorium",
+          "Neptunium"
+        ]
+      },
+      {
+        "themeName": "Noble (Inert) Gases",
+        "words": [
+          "Helium",
+          "Neon",
+          "Argon",
+          "Krypton"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 91,
+    "themeGroup": [
+      {
+        "themeName": "Freshwater Fish",
+        "words": [
+          "Zander",
+          "Pike",
+          "Crucian Carp",
+          "Bream"
+        ]
+      },
+      {
+        "themeName": "Saltwater Fish",
+        "words": [
+          "Alaska Pollock",
+          "Mackerel",
+          "Flounder",
+          "Cod"
+        ]
+      },
+      {
+        "themeName": "Precision Measuring Tools",
+        "words": [
+          "Tape Measure",
+          "Caliper",
+          "Micrometer",
+          "Level"
+        ]
+      },
+      {
+        "themeName": "Timekeeping Instruments",
+        "words": [
+          "Chronometer",
+          "Stopwatch",
+          "Timer",
+          "Alarm Clock"
+        ]
+      },
+      {
+        "themeName": "Types of Headwear",
+        "words": [
+          "Beret",
+          "Peaked Cap",
+          "Panama Hat",
+          "Sombrero"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 60,
+    "themeGroup": [
+      {
+        "themeName": "Track and Field Disciplines (Jumping)",
+        "words": [
+          "High Jump",
+          "Long Jump",
+          "Pole Vault",
+          "Triple Jump"
+        ]
+      },
+      {
+        "themeName": "Track and Field Disciplines (Throwing)",
+        "words": [
+          "Javelin",
+          "Hammer",
+          "Discus",
+          "Shot Put"
+        ]
+      },
+      {
+        "themeName": "Tea Ware and Accessories",
+        "words": [
+          "Teapot",
+          "Piala",
+          "Tea Strainer",
+          "Sugar Bowl"
+        ]
+      },
+      {
+        "themeName": "Root Vegetables",
+        "words": [
+          "Carrot",
+          "Beetroot",
+          "Turnip",
+          "Radish"
+        ]
+      },
+      {
+        "themeName": "Types of Natural Disasters",
+        "words": [
+          "Tsunami",
+          "Hurricane",
+          "Earthquake",
+          "Landslide"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 90,
+    "themeGroup": [
+      {
+        "themeName": "Epic Literature Genres",
+        "words": [
+          "Novel",
+          "Novella",
+          "Novelette",
+          "Short Story"
+        ]
+      },
+      {
+        "themeName": "Dramatic Genres",
+        "words": [
+          "Tragedy",
+          "Comedy",
+          "Drama",
+          "Farce"
+        ]
+      },
+      {
+        "themeName": "Small Kitchen Appliances",
+        "words": [
+          "Microwave",
+          "Toaster",
+          "Blender",
+          "Juicer"
+        ]
+      },
+      {
+        "themeName": "Traditional Russian Pastries",
+        "words": [
+          "Kalach",
+          "Rasstegai",
+          "Kulebyaka",
+          "Vatrushka"
+        ]
+      },
+      {
+        "themeName": "Optical Instruments",
+        "words": [
+          "Binoculars",
+          "Microscope",
+          "Telescope",
+          "Periscope"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 94,
+    "themeGroup": [
+      {
+        "themeName": "Russian Folk String Instruments",
+        "words": [
+          "Balalaika",
+          "Domra",
+          "Gusli",
+          "Kobza"
+        ]
+      },
+      {
+        "themeName": "Classical Bowed String Instruments",
+        "words": [
+          "Violin",
+          "Cello",
+          "Viola",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Bicycle Wheel Parts",
+        "words": [
+          "Spoke",
+          "Rim",
+          "Hub",
+          "Nipple"
+        ]
+      },
+      {
+        "themeName": "3D Geometric Solids",
+        "words": [
+          "Pyramid",
+          "Cylinder",
+          "Cone",
+          "Sphere"
+        ]
+      },
+      {
+        "themeName": "Types of Winter Footwear",
+        "words": [
+          "Valenki",
+          "Unty",
+          "Puffer Boots",
+          "Uggs"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 95,
+    "themeGroup": [
+      {
+        "themeName": "Nightshade Vegetables",
+        "words": [
+          "Tomato",
+          "Eggplant",
+          "Potato",
+          "Pepper"
+        ]
+      },
+      {
+        "themeName": "Cucurbit Vegetables",
+        "words": [
+          "Cucumber",
+          "Zucchini",
+          "Pumpkin",
+          "Pattypan Squash"
+        ]
+      },
+      {
+        "themeName": "Gymnastics Apparatus",
+        "words": [
+          "Parallel Bars",
+          "Balance Beam",
+          "Rings",
+          "Horizontal Bar"
+        ]
+      },
+      {
+        "themeName": "Supreme Ancient Greek Gods",
+        "words": [
+          "Zeus",
+          "Poseidon",
+          "Apollo",
+          "Ares"
+        ]
+      },
+      {
+        "themeName": "Plumbing Equipment Elements",
+        "words": [
+          "Faucet",
+          "Sink",
+          "Toilet",
+          "Siphon"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 96,
+    "themeGroup": [
+      {
+        "themeName": "Diurnal Birds of Prey",
+        "words": [
+          "Falcon",
+          "Hawk",
+          "Eagle",
+          "Golden Eagle"
+        ]
+      },
+      {
+        "themeName": "Nocturnal Birds of Prey",
+        "words": [
+          "Owl",
+          "Eagle Owl",
+          "Barn Owl",
+          "Little Owl"
+        ]
+      },
+      {
+        "themeName": "Currencies of European Countries",
+        "words": [
+          "Euro",
+          "Krona",
+          "Franc",
+          "Forint"
+        ]
+      },
+      {
+        "themeName": "Currencies of Asian Countries",
+        "words": [
+          "Yen",
+          "Yuan",
+          "Won",
+          "Rupee"
+        ]
+      },
+      {
+        "themeName": "Types of Gymnastics Equipment",
+        "words": [
+          "Parallel Bars",
+          "Balance Beam",
+          "Rings",
+          "Horizontal Bar"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 97,
+    "themeGroup": [
+      {
+        "themeName": "High-Level Programming Languages",
+        "words": [
+          "Python",
+          "Java",
+          "Kotlin",
+          "Pascal"
+        ]
+      },
+      {
+        "themeName": "Operating Systems for Computers and Mobile Devices",
+        "words": [
+          "Linux",
+          "Windows",
+          "Android",
+          "Solaris"
+        ]
+      },
+      {
+        "themeName": "Traditional Japanese Dishes",
+        "words": [
+          "Ramen",
+          "Sushi",
+          "Tempura",
+          "Takoyaki"
+        ]
+      },
+      {
+        "themeName": "Traditional Mexican Dishes",
+        "words": [
+          "Taco",
+          "Burrito",
+          "Guacamole",
+          "Quesadilla"
+        ]
+      },
+      {
+        "themeName": "Bicycle Mechanism Elements",
+        "words": [
+          "Pedal",
+          "Chain",
+          "Hub",
+          "Nipple"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 98,
+    "themeGroup": [
+      {
+        "themeName": "Volcanoes of the World",
+        "words": [
+          "Vesuvius",
+          "Etna",
+          "Mount Fuji",
+          "Krakatoa"
+        ]
+      },
+      {
+        "themeName": "Mountain Peaks",
+        "words": [
+          "Everest",
+          "Elbrus",
+          "Mont Blanc",
+          "Kilimanjaro"
+        ]
+      },
+      {
+        "themeName": "Types of Coffee Drinks",
+        "words": [
+          "Espresso",
+          "Cappuccino",
+          "Latte",
+          "Raf Coffee"
+        ]
+      },
+      {
+        "themeName": "Types of Tea Drinks and Blends",
+        "words": [
+          "Pu-erh",
+          "Oolong",
+          "Matcha",
+          "Hibiscus Tea"
+        ]
+      },
+      {
+        "themeName": "Office Items for Fastening and Hole-Punching",
+        "words": [
+          "Binder",
+          "Paperclip",
+          "Sharpener",
+          "Hole Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 99,
+    "themeGroup": [
+      {
+        "themeName": "Car Engine Components",
+        "words": [
+          "Piston",
+          "Crankshaft",
+          "Cylinder",
+          "Valve"
+        ]
+      },
+      {
+        "themeName": "Car Transmission Components",
+        "words": [
+          "Clutch",
+          "Gearbox",
+          "Driveshaft",
+          "Differential"
+        ]
+      },
+      {
+        "themeName": "Ancient Greek Gods",
+        "words": [
+          "Zeus",
+          "Poseidon",
+          "Apollo",
+          "Ares"
+        ]
+      },
+      {
+        "themeName": "Ancient Roman Gods",
+        "words": [
+          "Jupiter",
+          "Neptune",
+          "Mars",
+          "Volcano"
+        ]
+      },
+      {
+        "themeName": "Types of Garden Berries",
+        "words": [
+          "Strawberry",
+          "Raspberry",
+          "Gooseberry",
+          "Currant"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 100,
+    "themeGroup": [
+      {
+        "themeName": "Nightshade Vegetables",
+        "words": [
+          "Tomato",
+          "Eggplant",
+          "Potato",
+          "Pepper"
+        ]
+      },
+      {
+        "themeName": "Cucurbit Vegetables",
+        "words": [
+          "Cucumber",
+          "Zucchini",
+          "Pumpkin",
+          "Pattypan Squash"
+        ]
+      },
+      {
+        "themeName": "Bowed String Musical Instruments",
+        "words": [
+          "Violin",
+          "Viola",
+          "Cello",
+          "Double Bass"
+        ]
+      },
+      {
+        "themeName": "Plucked String Musical Instruments",
+        "words": [
+          "Balalaika",
+          "Gusli",
+          "Domra",
+          "Ukulele"
+        ]
+      },
+      {
+        "themeName": "Types of Plumbing Equipment",
+        "words": [
+          "Faucet",
+          "Sink",
+          "Toilet",
+          "Siphon"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 101,
+    "themeGroup": [
+      {
+        "themeName": "Kitchen Accessories",
+        "words": [
+          "Ladle",
+          "Colander",
+          "Rolling Pin",
+          "Grater"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena",
+        "words": [
+          "Snowfall",
+          "Hail",
+          "Rainbow",
+          "Fog"
+        ]
+      },
+      {
+        "themeName": "Musical Instruments",
+        "words": [
+          "Drum",
+          "Violin",
+          "Flute",
+          "Piano"
+        ]
+      },
+      {
+        "themeName": "Types of Sports",
+        "words": [
+          "Basketball",
+          "Swimming",
+          "Fencing",
+          "Tennis"
+        ]
+      },
+      {
+        "themeName": "Office Supplies",
+        "words": [
+          "Pencil",
+          "Eraser",
+          "Ruler",
+          "Hole Punch"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 102,
+    "themeGroup": [
+      {
+        "themeName": "Domestic Animals",
+        "words": [
+          "Hamster",
+          "Cat",
+          "Dog",
+          "Parrot"
+        ]
+      },
+      {
+        "themeName": "Geometric Shapes",
+        "words": [
+          "Triangle",
+          "Square",
+          "Circle",
+          "Rhombus"
+        ]
+      },
+      {
+        "themeName": "Furniture Items",
+        "words": [
+          "Sofa",
+          "Wardrobe",
+          "Stool",
+          "Bed"
+        ]
+      },
+      {
+        "themeName": "Professions",
+        "words": [
+          "Doctor",
+          "Firefighter",
+          "Teacher",
+          "Architect"
+        ]
+      },
+      {
+        "themeName": "Fruits",
+        "words": [
+          "Banana",
+          "Orange",
+          "Peach",
+          "Pineapple"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 103,
+    "themeGroup": [
+      {
+        "themeName": "Vehicles",
+        "words": [
+          "Bus",
+          "Helicopter",
+          "Steamship",
+          "Tram"
+        ]
+      },
+      {
+        "themeName": "Vegetables",
+        "words": [
+          "Carrot",
+          "Cucumber",
+          "Radish",
+          "Broccoli"
+        ]
+      },
+      {
+        "themeName": "Clothing",
+        "words": [
+          "Jacket",
+          "Coat",
+          "Shirt",
+          "Sweater"
+        ]
+      },
+      {
+        "themeName": "Space Objects",
+        "words": [
+          "Comet",
+          "Asteroid",
+          "Galaxy",
+          "Planet"
+        ]
+      },
+      {
+        "themeName": "Repair Tools",
+        "words": [
+          "Hammer",
+          "Screwdriver",
+          "Pliers",
+          "Saw"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 104,
+    "themeGroup": [
+      {
+        "themeName": "Moons of Jupiter",
+        "words": [
+          "Ganymede",
+          "Callisto",
+          "Io",
+          "Amalthea"
+        ]
+      },
+      {
+        "themeName": "Dwarf Planets",
+        "words": [
+          "Makemake",
+          "Haumea",
+          "Eris",
+          "Ceres"
+        ]
+      },
+      {
+        "themeName": "Stars",
+        "words": [
+          "Sirius",
+          "Betelgeuse",
+          "Aldebaran",
+          "Antares"
+        ]
+      },
+      {
+        "themeName": "Constellations",
+        "words": [
+          "Cassiopeia",
+          "Pegasus",
+          "Cepheus",
+          "Draco"
+        ]
+      },
+      {
+        "themeName": "Space Objects and Emitters",
+        "words": [
+          "Quasar",
+          "Pulsar",
+          "Magnetar",
+          "Blazar"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 105,
+    "themeGroup": [
+      {
+        "themeName": "European Capitals",
+        "words": [
+          "Madrid",
+          "Berlin",
+          "Warsaw",
+          "Lisbon"
+        ]
+      },
+      {
+        "themeName": "Asian Capitals",
+        "words": [
+          "Bangkok",
+          "Manila",
+          "Jakarta",
+          "Tehran"
+        ]
+      },
+      {
+        "themeName": "Types of Pasta",
+        "words": [
+          "Penne",
+          "Farfalle",
+          "Rigatoni",
+          "Linguine"
+        ]
+      },
+      {
+        "themeName": "Film Industry Professions",
+        "words": [
+          "Makeup Artist",
+          "Costume Designer",
+          "Director",
+          "Lighting Technician"
+        ]
+      },
+      {
+        "themeName": "Geometric Solids",
+        "words": [
+          "Pyramid",
+          "Cylinder",
+          "Octahedron",
+          "Cone"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 106,
+    "themeGroup": [
+      {
+        "themeName": "Purebred Dogs",
+        "words": [
+          "Dachshund",
+          "Poodle",
+          "Rottweiler",
+          "Doberman"
+        ]
+      },
+      {
+        "themeName": "Purebred Cats",
+        "words": [
+          "Sphynx",
+          "Maine Coon",
+          "Burmese",
+          "Serval"
+        ]
+      },
+      {
+        "themeName": "Measuring Instruments",
+        "words": [
+          "Barometer",
+          "Thermometer",
+          "Voltmeter",
+          "Anemometer"
+        ]
+      },
+      {
+        "themeName": "Wardrobe Elements",
+        "words": [
+          "Vest",
+          "Blazer",
+          "Jeans",
+          "Cardigan"
+        ]
+      },
+      {
+        "themeName": "Citrus Fruits",
+        "words": [
+          "Grapefruit",
+          "Pomelo",
+          "Kumquat",
+          "Lime"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 107,
+    "themeGroup": [
+      {
+        "themeName": "Conifers",
+        "words": [
+          "Cypress",
+          "Fir",
+          "Larch",
+          "Cedar"
+        ]
+      },
+      {
+        "themeName": "Deciduous Trees",
+        "words": [
+          "Ash Tree",
+          "Poplar",
+          "Chestnut",
+          "Linden"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances",
+        "words": [
+          "Blender",
+          "Microwave",
+          "Toaster",
+          "Multicooker"
+        ]
+      },
+      {
+        "themeName": "Painting Genres",
+        "words": [
+          "Still Life",
+          "Landscape",
+          "Portrait",
+          "Marine (Seascape)"
+        ]
+      },
+      {
+        "themeName": "Racket Sports",
+        "words": [
+          "Badminton",
+          "Squash",
+          "Padel",
+          "Tennis"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 108,
+    "themeGroup": [
+      {
+        "themeName": "Freshwater Fish",
+        "words": [
+          "Zander",
+          "Crucian Carp",
+          "Pike",
+          "Burbot"
+        ]
+      },
+      {
+        "themeName": "Saltwater Fish",
+        "words": [
+          "Flounder",
+          "Mackerel",
+          "Tuna",
+          "Halibut"
+        ]
+      },
+      {
+        "themeName": "School Subjects",
+        "words": [
+          "Algebra",
+          "Geography",
+          "Biology",
+          "History"
+        ]
+      },
+      {
+        "themeName": "Types of Footwear",
+        "words": [
+          "Loafers",
+          "Moccasins",
+          "Boots",
+          "Sandals"
+        ]
+      },
+      {
+        "themeName": "Music Genres",
+        "words": [
+          "Jazz",
+          "Reggae",
+          "Blues",
+          "Chanson"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 109,
+    "themeGroup": [
+      {
+        "themeName": "Bowed Instruments",
+        "words": [
+          "Cello",
+          "Viola",
+          "Double Bass",
+          "Violin"
+        ]
+      },
+      {
+        "themeName": "Plucked Instruments",
+        "words": [
+          "Balalaika",
+          "Gusli",
+          "Ukulele",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Cosmic Phenomena",
+        "words": [
+          "Eclipse",
+          "Supernova",
+          "Meteor Shower",
+          "Aurora"
+        ]
+      },
+      {
+        "themeName": "Dishware Elements",
+        "words": [
+          "Piala",
+          "Salad Bowl",
+          "Saucer",
+          "Jug"
+        ]
+      },
+      {
+        "themeName": "Types of Precipitation",
+        "words": [
+          "Drizzle",
+          "Hail",
+          "Rain",
+          "Downpour"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 110,
+    "themeGroup": [
+      {
+        "themeName": "Repair Tools",
+        "words": [
+          "Hammer",
+          "Screwdriver",
+          "Pliers",
+          "Tape Measure"
+        ]
+      },
+      {
+        "themeName": "Marine Mammals",
+        "words": [
+          "Dolphin",
+          "Sperm Whale",
+          "Seal",
+          "Walrus"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances",
+        "words": [
+          "Mixer",
+          "Toaster",
+          "Blender",
+          "Kettle"
+        ]
+      },
+      {
+        "themeName": "Sports Equipment",
+        "words": [
+          "Dumbbell",
+          "Jump Rope",
+          "Racket",
+          "Ball"
+        ]
+      },
+      {
+        "themeName": "School Supplies",
+        "words": [
+          "Pencil Case",
+          "Notebook",
+          "Compass",
+          "Marker"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 111,
+    "themeGroup": [
+      {
+        "themeName": "Vegetables",
+        "words": [
+          "Zucchini",
+          "Beetroot",
+          "Carrot",
+          "Cucumber"
+        ]
+      },
+      {
+        "themeName": "Musical Instruments",
+        "words": [
+          "Drum",
+          "Flute",
+          "Violin",
+          "Piano"
+        ]
+      },
+      {
+        "themeName": "Types of Outerwear",
+        "words": [
+          "Coat",
+          "Jacket",
+          "Sweater",
+          "Raincoat"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena",
+        "words": [
+          "Rainbow",
+          "Hurricane",
+          "Fog",
+          "Blizzard"
+        ]
+      },
+      {
+        "themeName": "Furniture Items",
+        "words": [
+          "Stool",
+          "Sofa",
+          "Wardrobe",
+          "Bed"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 112,
+    "themeGroup": [
+      {
+        "themeName": "Construction Materials",
+        "words": [
+          "Brick",
+          "Concrete",
+          "Cement",
+          "Slate"
+        ]
+      },
+      {
+        "themeName": "Fruits",
+        "words": [
+          "Peach",
+          "Orange",
+          "Banana",
+          "Pineapple"
+        ]
+      },
+      {
+        "themeName": "Professions",
+        "words": [
+          "Firefighter",
+          "Architect",
+          "Doctor",
+          "Hairdresser"
+        ]
+      },
+      {
+        "themeName": "Geometric Shapes",
+        "words": [
+          "Triangle",
+          "Square",
+          "Rhombus",
+          "Trapezoid"
+        ]
+      },
+      {
+        "themeName": "Watercraft",
+        "words": [
+          "Steamship",
+          "Motorboat",
+          "Raft",
+          "Submarine"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 113,
+    "themeGroup": [
+      {
+        "themeName": "Confectionery",
+        "words": [
+          "Gingerbread",
+          "Fruit Jelly",
+          "Choux Bun",
+          "Marshmallow"
+        ]
+      },
+      {
+        "themeName": "Types of Fuel",
+        "words": [
+          "Gasoline",
+          "Peat",
+          "Coal",
+          "Kerosene"
+        ]
+      },
+      {
+        "themeName": "Space Objects",
+        "words": [
+          "Comet",
+          "Asteroid",
+          "Galaxy",
+          "Nebula"
+        ]
+      },
+      {
+        "themeName": "Houseplants",
+        "words": [
+          "Cactus",
+          "Ficus",
+          "Begonia",
+          "Aloe"
+        ]
+      },
+      {
+        "themeName": "Optical Instruments",
+        "words": [
+          "Microscope",
+          "Binoculars",
+          "Telescope",
+          "Magnifying Glass"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 114,
+    "themeGroup": [
+      {
+        "themeName": "Birds",
+        "words": [
+          "Pelican",
+          "Bullfinch",
+          "Swallow",
+          "Woodpecker"
+        ]
+      },
+      {
+        "themeName": "Geographical Features",
+        "words": [
+          "Island",
+          "Peninsula",
+          "Waterfall",
+          "Cave"
+        ]
+      },
+      {
+        "themeName": "Tableware",
+        "words": [
+          "Plate",
+          "Salt Shaker",
+          "Piala",
+          "Salad Bowl"
+        ]
+      },
+      {
+        "themeName": "Types of Footwear",
+        "words": [
+          "Valenki",
+          "Sandals",
+          "Boots",
+          "Sneakers"
+        ]
+      },
+      {
+        "themeName": "Printed Publications",
+        "words": [
+          "Newspaper",
+          "Magazine",
+          "Brochure",
+          "Almanac"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 115,
+    "themeGroup": [
+      {
+        "themeName": "Trees",
+        "words": [
+          "Birch",
+          "Chestnut",
+          "Poplar",
+          "Linden"
+        ]
+      },
+      {
+        "themeName": "Household Chemicals",
+        "words": [
+          "Shampoo",
+          "Air Conditioner",
+          "Soap",
+          "Powder"
+        ]
+      },
+      {
+        "themeName": "Board Games",
+        "words": [
+          "Chess",
+          "Dominoes",
+          "Backgammon",
+          "Checkers"
+        ]
+      },
+      {
+        "themeName": "Beekeeping Products",
+        "words": [
+          "Propolis",
+          "Wax",
+          "Bee Bread",
+          "Nectar"
+        ]
+      },
+      {
+        "themeName": "Sewing Notions",
+        "words": [
+          "Button",
+          "Zipper",
+          "Pin",
+          "Thread"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 116,
+    "themeGroup": [
+      {
+        "themeName": "Insects",
+        "words": [
+          "Dragonfly",
+          "Grasshopper",
+          "Ant",
+          "Bumblebee"
+        ]
+      },
+      {
+        "themeName": "Lighting Fixtures",
+        "words": [
+          "Chandelier",
+          "Floor Lamp",
+          "Spotlight",
+          "Wall Sconce"
+        ]
+      },
+      {
+        "themeName": "Herbs and Spices",
+        "words": [
+          "Cinnamon",
+          "Clove",
+          "Vanilla",
+          "Oregano"
+        ]
+      },
+      {
+        "themeName": "Currencies",
+        "words": [
+          "Franc",
+          "Yen",
+          "Dinar",
+          "Peso"
+        ]
+      },
+      {
+        "themeName": "Plumbing Fixtures",
+        "words": [
+          "Faucet",
+          "Sink",
+          "Toilet",
+          "Bathtub"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 117,
+    "themeGroup": [
+      {
+        "themeName": "Japanese Dishes",
+        "words": [
+          "Sashimi",
+          "Ramen",
+          "Yakitori",
+          "Takoyaki"
+        ]
+      },
+      {
+        "themeName": "Italian Dishes",
+        "words": [
+          "Risotto",
+          "Lasagna",
+          "Gnocchi",
+          "Polenta"
+        ]
+      },
+      {
+        "themeName": "Astronomical Instruments",
+        "words": [
+          "Telescope",
+          "Spectrograph",
+          "Sextant",
+          "Astrolabe"
+        ]
+      },
+      {
+        "themeName": "Clothing Elements",
+        "words": [
+          "Blazer",
+          "Sweater",
+          "Cardigan",
+          "Vest"
+        ]
+      },
+      {
+        "themeName": "Dog Breed Groups",
+        "words": [
+          "Bulldog",
+          "Shepherd Dog",
+          "Terrier",
+          "Poodle"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 118,
+    "themeGroup": [
+      {
+        "themeName": "Conifers",
+        "words": [
+          "Cypress",
+          "Larch",
+          "Fir",
+          "Cedar"
+        ]
+      },
+      {
+        "themeName": "Deciduous Trees",
+        "words": [
+          "Chestnut",
+          "Poplar",
+          "Ash Tree",
+          "Linden"
+        ]
+      },
+      {
+        "themeName": "Office Supplies",
+        "words": [
+          "Hole Punch",
+          "Stapler",
+          "Eraser",
+          "Compass"
+        ]
+      },
+      {
+        "themeName": "Music Genres",
+        "words": [
+          "Jazz",
+          "Reggae",
+          "Blues",
+          "Flamenco"
+        ]
+      },
+      {
+        "themeName": "Kitchen Appliances",
+        "words": [
+          "Toaster",
+          "Blender",
+          "Mixer",
+          "Kettle"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 119,
+    "themeGroup": [
+      {
+        "themeName": "Saltwater Fish",
+        "words": [
+          "Mackerel",
+          "Flounder",
+          "Tuna",
+          "Halibut"
+        ]
+      },
+      {
+        "themeName": "Freshwater Fish",
+        "words": [
+          "Crucian Carp",
+          "Zander",
+          "Pike",
+          "Burbot"
+        ]
+      },
+      {
+        "themeName": "Sports Equipment",
+        "words": [
+          "Dumbbell",
+          "Jump Rope",
+          "Racket",
+          "Barbell"
+        ]
+      },
+      {
+        "themeName": "Weather Phenomena",
+        "words": [
+          "Hurricane",
+          "Rainbow",
+          "Blizzard",
+          "Fog"
+        ]
+      },
+      {
+        "themeName": "Professions",
+        "words": [
+          "Architect",
+          "Firefighter",
+          "Surgeon",
+          "Lawyer"
+        ]
+      }
+    ]
+  },
+  {
+    "levelID": 120,
+    "themeGroup": [
+      {
+        "themeName": "Bowed Instruments",
+        "words": [
+          "Cello",
+          "Viola",
+          "Double Bass",
+          "Violin"
+        ]
+      },
+      {
+        "themeName": "Plucked Instruments",
+        "words": [
+          "Balalaika",
+          "Gusli",
+          "Ukulele",
+          "Mandolin"
+        ]
+      },
+      {
+        "themeName": "Geometric Shapes",
+        "words": [
+          "Trapezoid",
+          "Square",
+          "Rhombus",
+          "Triangle"
+        ]
+      },
+      {
+        "themeName": "Furniture Items",
+        "words": [
+          "Stool",
+          "Bed",
+          "Chest of Drawers",
+          "Sofa"
+        ]
+      },
+      {
+        "themeName": "Types of Precipitation",
+        "words": [
+          "Drizzle",
+          "Hail",
+          "Downpour",
+          "Snowfall"
+        ]
+      }
+    ]
+  }
+]
