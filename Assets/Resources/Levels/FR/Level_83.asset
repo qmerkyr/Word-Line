@@ -28,14 +28,14 @@ MonoBehaviour:
     - Mars
     - Volcan
     themeIcon: {fileID: 0}
-  - themeName: "L\xE9gumes de la famille des solanac\xE9es"
+  - themeName: "Cultures mara\xEEch\xE8res de la famille des solanac\xE9es"
     words:
     - Tomate
     - Aubergine
     - Pomme de terre
     - Poivre
     themeIcon: {fileID: 0}
-  - themeName: "L\xE9gumes de la famille des cucurbitac\xE9es"
+  - themeName: "Cultures mara\xEEch\xE8res de la famille des cucurbitac\xE9es"
     words:
     - Concombre
     - Courgette
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Types d'\xE9quipements de gymnastique"
     words:
     - "Barres parall\xE8les"
-    - Poutre
+    - Tronc
     - Anneaux
-    - Barre fixe
+    - Barre horizontale
     themeIcon: {fileID: 0}

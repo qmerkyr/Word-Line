@@ -21,7 +21,7 @@ MonoBehaviour:
     - Io
     - Amalthea
     themeIcon: {fileID: 0}
-  - themeName: Dwarf Planets
+  - themeName: Dwarf planets
     words:
     - Makemake
     - Haumea
@@ -40,9 +40,9 @@ MonoBehaviour:
     - Cassiopeia
     - Pegasus
     - Cepheus
-    - Draco
+    - Dragon
     themeIcon: {fileID: 0}
-  - themeName: Space Objects and Emitters
+  - themeName: Space objects and emitters
     words:
     - Quasar
     - Pulsar

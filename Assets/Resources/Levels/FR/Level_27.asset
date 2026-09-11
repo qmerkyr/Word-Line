@@ -14,17 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 27
   themeGroup:
-  - themeName: "Cr\xE9atures marines"
+  - themeName: Habitants marins
     words:
     - Poulpe
     - Dauphin
-    - Calmar
+    - Calamar
     - "M\xE9duse"
     themeIcon: {fileID: 0}
   - themeName: Meubles
     words:
     - Tabouret
-    - Vaisselier
+    - Buffet
     - Lit
     - Armoire
     themeIcon: {fileID: 0}
@@ -42,9 +42,9 @@ MonoBehaviour:
     - Rabot
     - "Ciseau \xE0 bois"
     themeIcon: {fileID: 0}
-  - themeName: Confiseries
+  - themeName: Confiserie
     words:
-    - Beignet
+    - Donut
     - "P\xE2te de fruits"
     - Guimauve
     - "\xC9clair"

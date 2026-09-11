@@ -23,19 +23,19 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Tropische Fr\xFCchte mit vielen kleinen Samen"
     words:
-    - Passionsfrucht
-    - Drachenfrucht
+    - Maracuja
+    - Pitaya
     - Guave
     - Feige
     themeIcon: {fileID: 0}
-  - themeName: Membranophone
+  - themeName: Membranophone (Schlaginstrumente mit Membran)
     words:
     - Pauken
     - Djembe
     - Tamburin
     - Bongo
     themeIcon: {fileID: 0}
-  - themeName: Schlaginstrumente ohne Membran (Idiophone)
+  - themeName: Idiophone (Schlaginstrumente ohne Membran)
     words:
     - Xylophon
     - Maracas
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Dame
     - Turm
     - Bauer
-    - Springer
+    - Reiter
     themeIcon: {fileID: 0}

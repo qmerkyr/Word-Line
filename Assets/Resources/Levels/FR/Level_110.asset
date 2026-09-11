@@ -28,9 +28,9 @@ MonoBehaviour:
     - Phoque
     - Morse
     themeIcon: {fileID: 0}
-  - themeName: Appareils de cuisine
+  - themeName: Ustensiles de cuisine
     words:
-    - Batteur
+    - Mixeur
     - Grille-pain
     - Mixeur
     - Bouilloire
@@ -40,7 +40,7 @@ MonoBehaviour:
     - "Halt\xE8re"
     - "Corde \xE0 sauter"
     - Raquette
-    - Balle
+    - Ballon
     themeIcon: {fileID: 0}
   - themeName: Fournitures scolaires
     words:

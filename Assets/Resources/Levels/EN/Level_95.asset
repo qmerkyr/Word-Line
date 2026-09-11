@@ -14,37 +14,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 95
   themeGroup:
-  - themeName: Nightshade Vegetables
+  - themeName: Nightshade vegetables
     words:
     - Tomato
     - Eggplant
     - Potato
     - Pepper
     themeIcon: {fileID: 0}
-  - themeName: Cucurbit Vegetables
+  - themeName: Cucurbit vegetables
     words:
     - Cucumber
     - Zucchini
     - Pumpkin
-    - Pattypan Squash
+    - Pattypan squash
     themeIcon: {fileID: 0}
-  - themeName: Gymnastics Apparatus
+  - themeName: Apparatus for artistic gymnastics
     words:
-    - Parallel Bars
-    - Balance Beam
+    - Parallel bars
+    - Log
     - Rings
-    - Horizontal Bar
+    - Horizontal bar
     themeIcon: {fileID: 0}
-  - themeName: Supreme Ancient Greek Gods
+  - themeName: Supreme Greek gods
     words:
     - Zeus
     - Poseidon
     - Apollo
     - Ares
     themeIcon: {fileID: 0}
-  - themeName: Plumbing Equipment Elements
+  - themeName: Elements of plumbing equipment
     words:
-    - Faucet
+    - Mixer tap
     - Sink
     - Toilet
     - Siphon

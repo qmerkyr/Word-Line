@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 76
   themeGroup:
-  - themeName: Leichtathletikdisziplinen (Sprung)
+  - themeName: Leichtathletik-Sprungdisziplinen
     words:
-    - Hochsprung
-    - Weitsprung
-    - Stabhochsprung
-    - Dreisprung
+    - "H\xF6he"
+    - "L\xE4nge"
+    - Stange
+    - Dreifach
     themeIcon: {fileID: 0}
-  - themeName: Leichtathletikdisziplinen (Wurf)
+  - themeName: Leichtathletik-Wurfdisziplinen
     words:
     - Speer
     - Hammer
     - Diskus
-    - Kugel
+    - Kern
     themeIcon: {fileID: 0}
   - themeName: "Geschirr zum Aufbr\xFChen und Servieren von Tee"
     words:
     - Teekanne
-    - Piala
+    - Piala-Schale
     - "Milchk\xE4nnchen"
     - Zuckerdose
     themeIcon: {fileID: 0}
-  - themeName: "Wurzelgem\xFCse"
+  - themeName: "Gartenwurzelgem\xFCse"
     words:
     - Karotte
     - Rote Bete

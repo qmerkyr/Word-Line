@@ -35,14 +35,14 @@ MonoBehaviour:
     - Rigatoni
     - Linguine
     themeIcon: {fileID: 0}
-  - themeName: "M\xE9tiers de l'industrie cin\xE9matographique"
+  - themeName: "M\xE9tiers du cin\xE9ma"
     words:
     - Maquilleur
     - Costumier
     - "R\xE9alisateur"
-    - "\xC9clairagiste"
+    - Projecteur
     themeIcon: {fileID: 0}
-  - themeName: "Solides g\xE9om\xE9triques"
+  - themeName: "Corps g\xE9om\xE9triques"
     words:
     - Pyramide
     - Cylindre

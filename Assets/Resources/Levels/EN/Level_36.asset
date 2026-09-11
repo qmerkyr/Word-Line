@@ -14,37 +14,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 36
   themeGroup:
-  - themeName: Symphonic String Instruments
+  - themeName: Symphonic string instruments
     words:
     - Violin
     - Cello
     - Viola
-    - Double Bass
+    - Double bass
     themeIcon: {fileID: 0}
-  - themeName: Folk String Instruments
+  - themeName: Folk string instruments
     words:
     - Balalaika
     - Domra
     - Gusli
     - Bandura
     themeIcon: {fileID: 0}
-  - themeName: Clothing Details
+  - themeName: Clothing details
     words:
     - Collar
     - Cuff
     - Hood
     - Pocket
     themeIcon: {fileID: 0}
-  - themeName: Horse Breed Groups
+  - themeName: Horse breed groups
     words:
     - Mustang
-    - Trotter
+    - Trapper hat
     - Pony
-    - Draft Horse
+    - Draft horse
     themeIcon: {fileID: 0}
-  - themeName: Household Heating Appliances
+  - themeName: Household heating appliances
     words:
-    - Immersion Heater
+    - Immersion heater
     - Kettle
     - Toaster
     - Roaster

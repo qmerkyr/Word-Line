@@ -18,8 +18,8 @@ MonoBehaviour:
     words:
     - Bortsch
     - Rassolnik
-    - Solianka
-    - Oukha
+    - Soljanka
+    - Soupe de poisson
     themeIcon: {fileID: 0}
   - themeName: Instruments de mesure du temps
     words:
@@ -30,17 +30,17 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Volailles
     words:
-    - Poule
+    - Poulet
     - Dindon
     - Canard
     - Oie
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipement militaire de protection ancien"
+  - themeName: "\xC9quipement militaire de protection du pass\xE9"
     words:
     - Casque
     - Cotte de mailles
     - Bouclier
-    - Cuirasse
+    - Carapace
     themeIcon: {fileID: 0}
   - themeName: "M\xE9tiers du cirque"
     words:

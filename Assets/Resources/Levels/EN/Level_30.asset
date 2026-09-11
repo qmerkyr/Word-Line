@@ -21,31 +21,31 @@ MonoBehaviour:
     - Cashew
     - Pistachio
     themeIcon: {fileID: 0}
-  - themeName: Garden Flowers
+  - themeName: Garden flowers
     words:
     - Gladiolus
     - Daffodil
     - Peony
     - Aster
     themeIcon: {fileID: 0}
-  - themeName: Bicycle Parts
+  - themeName: Bicycle parts
     words:
     - Pedal
     - Chain
-    - Spoke
-    - Nipple
+    - Knitting needle
+    - Valve
     themeIcon: {fileID: 0}
-  - themeName: Sewing Accessories
+  - themeName: Sewing supplies
     words:
     - Thimble
     - Thread
     - Needle
     - Pin
     themeIcon: {fileID: 0}
-  - themeName: Types of Croissants and Pastries
+  - themeName: Types of croissants and pastries
     words:
-    - Sweet Bun
+    - Sweet bun
     - Vatrushka
     - Donut
-    - Fluffy Donut
+    - Doughnut
     themeIcon: {fileID: 0}

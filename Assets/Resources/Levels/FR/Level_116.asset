@@ -31,21 +31,21 @@ MonoBehaviour:
   - themeName: "Herbes et \xE9pices"
     words:
     - Cannelle
-    - Clou de girofle
+    - "\u0152illet"
     - Vanille
     - Origan
     themeIcon: {fileID: 0}
-  - themeName: Devises
+  - themeName: "Unit\xE9s mon\xE9taires"
     words:
     - Franc
     - Yen
     - Dinar
     - Peso
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipements sanitaires"
+  - themeName: Sanitaires
     words:
     - Mitigeur
-    - Lavabo
+    - "\xC9vier"
     - Toilettes
     - Baignoire
     themeIcon: {fileID: 0}

@@ -18,31 +18,31 @@ MonoBehaviour:
     words:
     - Novel
     - Novella
-    - Novelette
-    - Short Story
+    - Novella
+    - Short story
     themeIcon: {fileID: 0}
-  - themeName: Dramatic Genres
+  - themeName: Genres of Drama
     words:
     - Tragedy
     - Comedy
     - Drama
     - Farce
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliance Elements
+  - themeName: Elements of kitchen appliances
     words:
     - Microwave
     - Toaster
     - Blender
-    - Meat Grinder
+    - Meat grinder
     themeIcon: {fileID: 0}
-  - themeName: Types of Traditional Russian Pastries
+  - themeName: Types of traditional Russian pastries
     words:
     - Kalach
     - Rasstegai
     - Kulebyaka
     - Vatrushka
     themeIcon: {fileID: 0}
-  - themeName: Optical Instruments
+  - themeName: Optical instruments
     words:
     - Binoculars
     - Microscope

@@ -19,33 +19,33 @@ MonoBehaviour:
     - Birch
     - Chestnut
     - Poplar
-    - Linden
+    - Linden tree
     themeIcon: {fileID: 0}
-  - themeName: Household Chemicals
+  - themeName: Household chemicals
     words:
     - Shampoo
-    - Air Conditioner
+    - Air conditioner
     - Soap
     - Powder
     themeIcon: {fileID: 0}
-  - themeName: Board Games
+  - themeName: Board games
     words:
     - Chess
     - Dominoes
     - Backgammon
     - Checkers
     themeIcon: {fileID: 0}
-  - themeName: Beekeeping Products
+  - themeName: Beekeeping products
     words:
     - Propolis
     - Wax
-    - Bee Bread
+    - Bee bread
     - Nectar
     themeIcon: {fileID: 0}
-  - themeName: Sewing Notions
+  - themeName: Sewing notions
     words:
     - Button
-    - Zipper
+    - Lightning
     - Pin
-    - Thread
+    - Threads
     themeIcon: {fileID: 0}

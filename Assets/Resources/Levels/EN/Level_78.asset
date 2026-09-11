@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 78
   themeGroup:
-  - themeName: Russian Folk String Instruments
+  - themeName: Russian folk string instruments
     words:
     - Balalaika
     - Domra
     - Gusli
     - Kobza
     themeIcon: {fileID: 0}
-  - themeName: Classical String Instruments
+  - themeName: String instruments
     words:
     - Violin
     - Cello
     - Viola
-    - Double Bass
+    - Double bass
     themeIcon: {fileID: 0}
-  - themeName: Bicycle Components
+  - themeName: Bicycle components
     words:
     - Pedal
     - Chain
-    - Spoke
-    - Nipple
+    - Knitting needle
+    - Valve
     themeIcon: {fileID: 0}
-  - themeName: 3D Geometric Solids
+  - themeName: Geometric solids
     words:
     - Pyramid
     - Cylinder
     - Cone
     - Sphere
     themeIcon: {fileID: 0}
-  - themeName: Types of Cold-Weather Footwear
+  - themeName: Types of cold-weather footwear
     words:
-    - Valenki
-    - Unty
-    - Puffer Boots
+    - Felt boots
+    - Fur boots
+    - Snow Boots
     - Uggs
     themeIcon: {fileID: 0}

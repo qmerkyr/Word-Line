@@ -26,18 +26,18 @@ MonoBehaviour:
     - Colin d'Alaska
     - Maquereau
     - Flet
-    - Morue
+    - Cabillaud
     themeIcon: {fileID: 0}
   - themeName: Fournitures de bureau pour agrafer
     words:
     - Agrafeuse
     - Trombone
     - Colle
-    - "Ruban adh\xE9sif"
+    - Scotch
     themeIcon: {fileID: 0}
-  - themeName: Instruments de mesure du temps
+  - themeName: Appareils de mesure du temps
     words:
-    - Garde-temps
+    - "Chronom\xE8tre"
     - "Chronom\xE8tre"
     - Minuteur
     - "R\xE9veil"
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - "B\xE9ret"
     - Casquette
-    - Panama
+    - Chapeau panama
     - Sombrero
     themeIcon: {fileID: 0}

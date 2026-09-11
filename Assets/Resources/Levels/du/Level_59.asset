@@ -26,16 +26,16 @@ MonoBehaviour:
     - Samba
     - Rumba
     - Cha-Cha-Cha
-    - Paso Doble
+    - Paso doble
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Winden und Luftstr\xF6mungen"
+  - themeName: "Arten von Wind und Luftstr\xF6mungen"
     words:
     - Brise
     - Monsun
     - Passat
-    - "Sturmb\xF6e"
+    - "Windb\xF6"
     themeIcon: {fileID: 0}
-  - themeName: Arten langer Nudeln
+  - themeName: Arten von Langnudeln
     words:
     - Spaghetti
     - Bucatini
@@ -44,8 +44,8 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Pers\xF6nliche Schutzausr\xFCstung im Bauwesen"
     words:
-    - Schutzhelm
+    - Helm
     - Atemschutzmaske
-    - Schutzbrille
+    - Brille
     - "Ohrst\xF6psel"
     themeIcon: {fileID: 0}

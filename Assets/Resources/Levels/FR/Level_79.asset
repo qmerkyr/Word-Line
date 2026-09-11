@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 79
   themeGroup:
-  - themeName: Volcans du monde
+  - themeName: Volcans de la Terre
     words:
     - "V\xE9suve"
     - Etna
@@ -44,7 +44,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Types de taille-crayons et pinces de bureau
     words:
-    - Relieur
+    - Classeur
     - Trombone
     - Taille-crayon
     - Perforatrice

@@ -16,15 +16,15 @@ MonoBehaviour:
   themeGroup:
   - themeName: Meeresbewohner
     words:
-    - Krake
+    - Oktopus
     - Delfin
-    - Kalmar
+    - Tintenfisch
     - Qualle
     themeIcon: {fileID: 0}
   - themeName: "M\xF6belst\xFCcke"
     words:
     - Hocker
-    - Vitrinenschrank
+    - Anrichte
     - Bett
     - Schrank
     themeIcon: {fileID: 0}
@@ -38,14 +38,14 @@ MonoBehaviour:
   - themeName: Bauwerkzeuge
     words:
     - Hammer
-    - Kombizange
+    - Zange
     - Hobel
     - Stechbeitel
     themeIcon: {fileID: 0}
   - themeName: "S\xFC\xDFwaren"
     words:
-    - Krapfen
-    - Fruchtgelee
-    - Marshmallow
+    - Donut
+    - Fruchtgummi
+    - Zefir
     - Eclair
     themeIcon: {fileID: 0}

@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 73
   themeGroup:
-  - themeName: Inner Planets of the Solar System
+  - themeName: Inner planets of the Solar System
     words:
     - Mercury
     - Venus
     - Earth
     - Mars
     themeIcon: {fileID: 0}
-  - themeName: Giant Planets of the Solar System
+  - themeName: Giant planets of the Solar System
     words:
     - Jupiter
     - Saturn
     - Uranus
     - Neptune
     themeIcon: {fileID: 0}
-  - themeName: Car Chassis Elements
+  - themeName: Elements of a car's chassis
     words:
-    - Shock Absorber
+    - Shock absorber
     - Spring
-    - Bushing
+    - Silent block
     - Hub
     themeIcon: {fileID: 0}
-  - themeName: Conifers
+  - themeName: Coniferous trees
     words:
     - Pine
     - Spruce
-    - Fir
+    - Fir tree
     - Cedar
     themeIcon: {fileID: 0}
-  - themeName: Classical Voice Types
+  - themeName: Classical voice types
     words:
     - Soprano
     - Tenor

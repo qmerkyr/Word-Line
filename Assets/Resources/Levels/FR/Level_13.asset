@@ -26,12 +26,12 @@ MonoBehaviour:
     - Airelle rouge
     - Myrtille
     - Canneberge
-    - "M\xFBre arctique"
+    - "Plaquebi\xE8re"
     themeIcon: {fileID: 0}
   - themeName: Types de couvre-chefs
     words:
     - "B\xE9ret"
-    - Panama
+    - Chapeau panama
     - Casquette
     - Sombrero
     themeIcon: {fileID: 0}
@@ -39,8 +39,8 @@ MonoBehaviour:
     words:
     - Rabot
     - "Ciseau \xE0 bois"
-    - "B\xE9dane"
-    - Tenailles
+    - Ciseau
+    - Pince
     themeIcon: {fileID: 0}
   - themeName: Instruments astronomiques
     words:

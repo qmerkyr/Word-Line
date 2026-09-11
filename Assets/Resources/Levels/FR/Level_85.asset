@@ -28,14 +28,14 @@ MonoBehaviour:
     - Lit
     - Tabouret
     themeIcon: {fileID: 0}
-  - themeName: "Cr\xE9atures marines"
+  - themeName: Habitants marins
     words:
     - Poulpe
     - "M\xE9duse"
     - Crabe
-    - Calmar
+    - Calamar
     themeIcon: {fileID: 0}
-  - themeName: "Formes g\xE9om\xE9triques"
+  - themeName: "Figures g\xE9om\xE9triques"
     words:
     - "Carr\xE9"
     - Triangle

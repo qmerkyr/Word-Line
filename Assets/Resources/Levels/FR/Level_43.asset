@@ -23,7 +23,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Articles d'hygi\xE8ne"
     words:
-    - Gant de crin
+    - Gant de toilette
     - Peigne
     - "Brosse \xE0 dents"
     - Serviette
@@ -32,20 +32,20 @@ MonoBehaviour:
     words:
     - Dominos
     - Backgammon
-    - Dames
+    - Jeu de dames
     - Loto
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipement d'\xE9clairage sc\xE9nique"
+  - themeName: "\xC9clairage sc\xE9nique"
     words:
     - Projecteur
-    - "Herse (\xE9clairage)"
+    - "Projecteur de sc\xE8ne"
     - Stroboscope
     - Laser
     themeIcon: {fileID: 0}
-  - themeName: "Grandes \xE9tendues d'eau"
+  - themeName: Grands plans d'eau
     words:
     - "Oc\xE9an"
     - "Ba\xEFkal"
-    - Mer Caspienne
-    - Ladoga
+    - Caspienne
+    - Lac Ladoga
     themeIcon: {fileID: 0}

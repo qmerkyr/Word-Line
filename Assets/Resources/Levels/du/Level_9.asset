@@ -28,14 +28,14 @@ MonoBehaviour:
     - Barsch
     - Rotauge
     themeIcon: {fileID: 0}
-  - themeName: Hollywood-Schauspieler
+  - themeName: Hollywoodschauspieler
     words:
     - Pitt
     - Cruise
     - Hanks
     - Smith
     themeIcon: {fileID: 0}
-  - themeName: Internationale Popstars
+  - themeName: Weltweite Popstars
     words:
     - Madonna
     - Jackson
@@ -47,5 +47,5 @@ MonoBehaviour:
     - "Stra\xDFenbahn"
     - Oberleitungsbus
     - U-Bahn
-    - Vorortzug
+    - Elektrozug
     themeIcon: {fileID: 0}

@@ -17,7 +17,7 @@ MonoBehaviour:
   - themeName: "W\xE4hrungen europ\xE4ischer L\xE4nder"
     words:
     - Euro
-    - Krone
+    - Baumkrone
     - Franken
     - Forint
     themeIcon: {fileID: 0}
@@ -28,19 +28,19 @@ MonoBehaviour:
     - Won
     - Rupie
     themeIcon: {fileID: 0}
-  - themeName: Automotorkomponenten
+  - themeName: Komponenten des Automotors
     words:
     - Kolben
     - Kurbelwelle
     - Zylinder
     - Ventil
     themeIcon: {fileID: 0}
-  - themeName: Komponenten des Automobilgetriebes
+  - themeName: Komponenten des Fahrzeuggetriebes
     words:
     - Kupplung
     - Getriebe
-    - Kardanwelle
-    - Differential
+    - Kardangelenk
+    - Differentialgetriebe
     themeIcon: {fileID: 0}
   - themeName: Arten von Gartenbeeren
     words:

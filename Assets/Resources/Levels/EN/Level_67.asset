@@ -19,33 +19,33 @@ MonoBehaviour:
     - Cactus
     - Ficus
     - Begonia
-    - Aloe
+    - Scarlet
     themeIcon: {fileID: 0}
-  - themeName: Medical Professions
+  - themeName: Professions in medicine
     words:
     - Surgeon
-    - General Practitioner
+    - Physician
     - Pediatrician
     - Ophthalmologist
     themeIcon: {fileID: 0}
-  - themeName: Bicycle Elements
+  - themeName: Bicycle parts
     words:
-    - Handlebar
+    - Steering wheel
     - Saddle
     - Pedal
     - Chain
     themeIcon: {fileID: 0}
-  - themeName: Drawing Materials
+  - themeName: Drawing materials
     words:
     - Gouache
     - Watercolor
     - Coal
     - Pastel
     themeIcon: {fileID: 0}
-  - themeName: Types of Bed Linens
+  - themeName: Types of bed linens
     words:
     - Bedsheet
-    - Duvet Cover
+    - Duvet cover
     - Pillowcase
     - Bedspread
     themeIcon: {fileID: 0}

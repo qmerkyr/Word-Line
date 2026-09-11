@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 26
   themeGroup:
-  - themeName: Kitchen Utensils
+  - themeName: Kitchenware
     words:
     - Ladle
     - Colander
-    - Frying Pan
+    - Frying pan
     - Pot
     themeIcon: {fileID: 0}
-  - themeName: Weather Phenomena
+  - themeName: Weather phenomena
     words:
     - Snowfall
     - Frost
     - Rainbow
     - Drizzle
     themeIcon: {fileID: 0}
-  - themeName: Types of Sports
+  - themeName: Types of sports
     words:
     - Biathlon
     - Fencing
     - Swimming
     - Basketball
     themeIcon: {fileID: 0}
-  - themeName: Office Supplies
+  - themeName: Office supplies
     words:
     - Stapler
     - Hole Punch
     - Sharpener
     - Eraser
     themeIcon: {fileID: 0}
-  - themeName: Musical Instruments
+  - themeName: Musical instruments
     words:
     - Accordion
     - Flute

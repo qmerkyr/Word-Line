@@ -16,10 +16,10 @@ MonoBehaviour:
   themeGroup:
   - themeName: "Knochen des menschlichen Sch\xE4dels"
     words:
-    - Keilbein
-    - Siebbein
+    - "Keilf\xF6rmig"
+    - "Gitterf\xF6rmig"
     - Scheitelbein
-    - Hinterhauptbein
+    - Hinterhaupt-
     themeIcon: {fileID: 0}
   - themeName: "Endokrine Dr\xFCsen"
     words:
@@ -33,7 +33,7 @@ MonoBehaviour:
     - Kleinhirn
     - Thalamus
     - Hypothalamus
-    - "Br\xFCcke (Pons)"
+    - "Br\xFCcke"
     themeIcon: {fileID: 0}
   - themeName: Elemente des Augenaufbaus
     words:
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Augenlinse
     - Netzhaut
     themeIcon: {fileID: 0}
-  - themeName: "Gro\xDFe menschliche Arterien"
+  - themeName: "Gro\xDFe Arterien des Menschen"
     words:
     - Aorta
     - Halsschlagader
-    - Oberschenkelarterie
+    - Femoral
     - Subklavia
     themeIcon: {fileID: 0}

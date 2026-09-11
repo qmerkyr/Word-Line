@@ -28,14 +28,14 @@ MonoBehaviour:
     - Wasserfall
     - "H\xF6hle"
     themeIcon: {fileID: 0}
-  - themeName: Tafelgeschirr
+  - themeName: Tischgeschirr
     words:
     - Teller
     - Salzstreuer
-    - Piala
+    - Piala-Schale
     - "Salatsch\xFCssel"
     themeIcon: {fileID: 0}
-  - themeName: Arten von Schuhen
+  - themeName: Schuharten
     words:
     - Filzstiefel
     - Sandalen

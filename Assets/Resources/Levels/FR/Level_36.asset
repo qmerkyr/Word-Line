@@ -25,7 +25,7 @@ MonoBehaviour:
     words:
     - "Balala\xEFka"
     - Domra
-    - Gousli
+    - Gusli
     - Bandoura
     themeIcon: {fileID: 0}
   - themeName: "D\xE9tails vestimentaires"
@@ -38,7 +38,7 @@ MonoBehaviour:
   - themeName: Groupes de races de chevaux
     words:
     - Mustang
-    - Trotteur
+    - Chapeau trappeur
     - Poney
     - Cheval de trait
     themeIcon: {fileID: 0}
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Thermoplongeur
     - Bouilloire
     - Grille-pain
-    - "R\xF4tissoire \xE9lectrique"
+    - "R\xF4tissoire"
     themeIcon: {fileID: 0}

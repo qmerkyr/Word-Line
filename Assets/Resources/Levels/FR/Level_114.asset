@@ -32,12 +32,12 @@ MonoBehaviour:
     words:
     - Assiette
     - "Sali\xE8re"
-    - Piala
+    - Bol piala
     - Saladier
     themeIcon: {fileID: 0}
   - themeName: Types de chaussures
     words:
-    - Bottes de feutre
+    - Bottes en feutre
     - Sandales
     - Bottes
     - Baskets

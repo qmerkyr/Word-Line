@@ -33,16 +33,16 @@ MonoBehaviour:
     - "Corde \xE0 sauter"
     - "Halt\xE8re"
     - Cerceau
-    - Barre
+    - "Halt\xE8re"
     themeIcon: {fileID: 0}
-  - themeName: "Appareils \xE9lectrom\xE9nagers de cuisine"
+  - themeName: "\xC9lectrom\xE9nager de cuisine"
     words:
     - Micro-ondes
     - "R\xE9frig\xE9rateur"
     - Mixeur
     - Grille-pain
     themeIcon: {fileID: 0}
-  - themeName: "Formes g\xE9om\xE9triques"
+  - themeName: "Figures g\xE9om\xE9triques"
     words:
     - "Carr\xE9"
     - Triangle

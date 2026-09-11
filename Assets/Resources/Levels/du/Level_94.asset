@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 94
   themeGroup:
-  - themeName: Russische Volkssaiteninstrumente
+  - themeName: Russische Volks-Saiteninstrumente
     words:
     - Balalaika
     - Domra
     - Gusli
     - Kobsa
     themeIcon: {fileID: 0}
-  - themeName: Klassische Streichinstrumente
+  - themeName: Streichinstrumente
     words:
     - Geige
     - Cello
@@ -30,12 +30,12 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Fahrradradteile
     words:
-    - Speiche
+    - Stricknadel
     - Felge
-    - Nabe
-    - Nippel
+    - Buchse
+    - Ventil
     themeIcon: {fileID: 0}
-  - themeName: "Geometrische K\xF6rper"
+  - themeName: "R\xE4umliche geometrische K\xF6rper"
     words:
     - Pyramide
     - Zylinder
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Filzstiefel
     - Pelzstiefel
     - Winterstiefel
-    - Ugg-Boots
+    - Uggs
     themeIcon: {fileID: 0}

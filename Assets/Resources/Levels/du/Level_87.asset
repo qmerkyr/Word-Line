@@ -21,14 +21,14 @@ MonoBehaviour:
     - Rigatoni
     - Conchiglie
     themeIcon: {fileID: 0}
-  - themeName: "Italienische K\xE4sesorten"
+  - themeName: "Italienische K\xE4se"
     words:
     - Parmesan
     - Mozzarella
     - Ricotta
     - Gorgonzola
     themeIcon: {fileID: 0}
-  - themeName: Konstruktionselemente eines Segelschiffs
+  - themeName: Bauelemente eines Segelschiffs
     words:
     - Mast
     - Steuerrad
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Kalium
     - Rubidium
     themeIcon: {fileID: 0}
-  - themeName: "Sportbekleidungsst\xFCcke"
+  - themeName: Sportbekleidungsartikel
     words:
-    - Tights
+    - Leggings
     - Leggings
     - Shorts
-    - Bauchfreies Top
+    - Top
     themeIcon: {fileID: 0}

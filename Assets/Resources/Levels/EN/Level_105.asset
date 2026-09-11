@@ -21,28 +21,28 @@ MonoBehaviour:
     - Warsaw
     - Lisbon
     themeIcon: {fileID: 0}
-  - themeName: Asian Capitals
+  - themeName: Asian capitals
     words:
     - Bangkok
     - Manila
     - Jakarta
     - Tehran
     themeIcon: {fileID: 0}
-  - themeName: Types of Pasta
+  - themeName: Types of pasta
     words:
     - Penne
     - Farfalle
     - Rigatoni
     - Linguine
     themeIcon: {fileID: 0}
-  - themeName: Film Industry Professions
+  - themeName: Professions in the film industry
     words:
-    - Makeup Artist
-    - Costume Designer
+    - Makeup artist
+    - Costume designer
     - Director
-    - Lighting Technician
+    - Light
     themeIcon: {fileID: 0}
-  - themeName: Geometric Solids
+  - themeName: Geometric solids
     words:
     - Pyramid
     - Cylinder

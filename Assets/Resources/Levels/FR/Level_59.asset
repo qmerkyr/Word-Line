@@ -19,7 +19,7 @@ MonoBehaviour:
     - Kalinka
     - Barynia
     - Quadrille
-    - Trepak
+    - "Tr\xE9pak"
     themeIcon: {fileID: 0}
   - themeName: Danses latines de salon
     words:
@@ -28,7 +28,7 @@ MonoBehaviour:
     - Cha-cha-cha
     - Paso doble
     themeIcon: {fileID: 0}
-  - themeName: Types de vents et courants d'air
+  - themeName: Types de vents et de courants d'air
     words:
     - Brise
     - Mousson
@@ -37,15 +37,15 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Types de p\xE2tes longues"
     words:
-    - Spaghettis
+    - Spaghetti
     - Bucatini
-    - Cheveux d'ange
+    - Capellini
     - Fettuccine
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipement de protection individuelle en construction"
+  - themeName: "\xC9quipement de protection individuelle dans la construction"
     words:
     - Casque
-    - Masque respiratoire
-    - Lunettes de protection
+    - Respirateur
+    - Lunettes
     - Bouchons d'oreilles
     themeIcon: {fileID: 0}

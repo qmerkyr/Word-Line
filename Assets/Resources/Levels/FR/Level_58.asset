@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 58
   themeGroup:
-  - themeName: "Cha\xEEnes de montagnes d'Europe"
+  - themeName: "Syst\xE8mes montagneux d'Europe"
     words:
     - Alpes
     - "Pyr\xE9n\xE9es"
     - Carpates
     - Apennins
     themeIcon: {fileID: 0}
-  - themeName: "Cha\xEEnes de montagnes d'Asie"
+  - themeName: "Syst\xE8mes montagneux d'Asie"
     words:
     - Himalaya
     - Pamir
@@ -33,19 +33,19 @@ MonoBehaviour:
     - Lampadaire
     - Applique murale
     - Lustre
-    - Lampe
+    - Luminaire
     themeIcon: {fileID: 0}
   - themeName: "Composants du bo\xEEtier d'ordinateur"
     words:
     - Processeur
     - Carte graphique
-    - Ventirad
-    - "Carte m\xE8re"
+    - "Fontaine \xE0 eau"
+    - Origan
     themeIcon: {fileID: 0}
   - themeName: Parties structurelles principales d'un arbre
     words:
     - "\xC9corce"
     - Racine
-    - Couronne (arbre)
+    - Cime
     - Tronc
     themeIcon: {fileID: 0}

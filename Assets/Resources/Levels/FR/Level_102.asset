@@ -21,7 +21,7 @@ MonoBehaviour:
     - Chien
     - Perroquet
     themeIcon: {fileID: 0}
-  - themeName: "Formes g\xE9om\xE9triques"
+  - themeName: "Figures g\xE9om\xE9triques"
     words:
     - Triangle
     - "Carr\xE9"
@@ -35,7 +35,7 @@ MonoBehaviour:
     - Tabouret
     - Lit
     themeIcon: {fileID: 0}
-  - themeName: Professions
+  - themeName: "M\xE9tiers"
     words:
     - "M\xE9decin"
     - Pompier

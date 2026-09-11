@@ -19,9 +19,9 @@ MonoBehaviour:
     - Samt
     - Seide
     - Cord
-    - Strickware
+    - Strickwaren
     themeIcon: {fileID: 0}
-  - themeName: Kriegsschiffe
+  - themeName: Seeschiffe
     words:
     - Schlachtschiff
     - Fregatte
@@ -35,14 +35,14 @@ MonoBehaviour:
     - Spinat
     - Sauerampfer
     themeIcon: {fileID: 0}
-  - themeName: "Sportbel\xE4ge und -pl\xE4tze"
+  - themeName: "Sportb\xF6den und -pl\xE4tze"
     words:
-    - Platz
+    - Tennisplatz
     - Tatami
     - Boxring
-    - Rennstrecke
+    - Track
     themeIcon: {fileID: 0}
-  - themeName: Alte Schriftsysteme und Zeichen
+  - themeName: Antike Schriftsysteme und Zeichen
     words:
     - Hieroglyphe
     - Rune

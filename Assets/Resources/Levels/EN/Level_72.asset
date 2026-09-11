@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 72
   themeGroup:
-  - themeName: Wheat Groats and Products
+  - themeName: Wheat groats and products
     words:
     - Semolina
     - Bulgur
     - Couscous
     - Spelt
     themeIcon: {fileID: 0}
-  - themeName: Barley and Millet Groats and Products
+  - themeName: Barley and millet groats and products
     words:
-    - Pearl Barley
+    - Pearl barley
     - Millet
-    - Barley Grits
-    - Tlokno
+    - Barley grits
+    - Fiber
     themeIcon: {fileID: 0}
-  - themeName: Bowed String Musical Instruments
+  - themeName: Bowed string musical instruments
     words:
     - Violin
     - Cello
     - Viola
-    - Double Bass
+    - Double bass
     themeIcon: {fileID: 0}
-  - themeName: Plucked String Musical Instruments
+  - themeName: Plucked string musical instruments
     words:
     - Bandura
     - Balalaika
     - Gusli
     - Mandolin
     themeIcon: {fileID: 0}
-  - themeName: Types of Fossil Fuels
+  - themeName: Types of fossil fuels
     words:
     - Peat
     - Anthracite
-    - Shale
-    - Fuel Oil
+    - Slate
+    - Fuel oil
     themeIcon: {fileID: 0}

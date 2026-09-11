@@ -24,11 +24,11 @@ MonoBehaviour:
   - themeName: Types de sports d'hiver
     words:
     - Biathlon
-    - Ski freestyle
+    - Freestyle
     - Snowboard
     - Curling
     themeIcon: {fileID: 0}
-  - themeName: "V\xEAtements du haut du corps"
+  - themeName: "V\xEAtements pour le haut du corps"
     words:
     - Pull
     - Chemise

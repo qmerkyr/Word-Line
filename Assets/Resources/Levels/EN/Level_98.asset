@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 98
   themeGroup:
-  - themeName: Volcanoes of the World
+  - themeName: Volcanoes of Earth
     words:
     - Vesuvius
     - Etna
     - Mount Fuji
     - Krakatoa
     themeIcon: {fileID: 0}
-  - themeName: Mountain Peaks
+  - themeName: Mountain peaks
     words:
     - Everest
     - Elbrus
     - Mont Blanc
     - Kilimanjaro
     themeIcon: {fileID: 0}
-  - themeName: Types of Coffee Drinks
+  - themeName: Types of coffee drinks
     words:
     - Espresso
     - Cappuccino
     - Latte
-    - Raf Coffee
+    - Raf coffee
     themeIcon: {fileID: 0}
-  - themeName: Types of Tea Drinks and Blends
+  - themeName: Types of tea drinks and blends
     words:
     - Pu-erh
     - Oolong
     - Matcha
-    - Hibiscus Tea
+    - Hibiscus tea
     themeIcon: {fileID: 0}
-  - themeName: Office Items for Fastening and Hole-Punching
+  - themeName: Stationery for fastening and hole punching
     words:
     - Binder
-    - Paperclip
+    - Paper clip
     - Sharpener
     - Hole Punch
     themeIcon: {fileID: 0}

@@ -21,31 +21,31 @@ MonoBehaviour:
     - Operetta
     - Musical
     themeIcon: {fileID: 0}
-  - themeName: Root Vegetables
+  - themeName: Garden root vegetables
     words:
-    - Beetroot
+    - Beet
     - Turnip
     - Rutabaga
     - Radish
     themeIcon: {fileID: 0}
-  - themeName: Types of Winter Footwear
+  - themeName: Types of winter footwear
     words:
-    - Valenki
-    - Unty
-    - Puffer Boots
+    - Felt boots
+    - Fur boots
+    - Snow Boots
     - Uggs
     themeIcon: {fileID: 0}
-  - themeName: Agricultural Machinery
+  - themeName: Agricultural machinery
     words:
     - Tractor
-    - Combine Harvester
+    - Combine harvester
     - Seeder
     - Harrow
     themeIcon: {fileID: 0}
-  - themeName: Painting Genres
+  - themeName: Genres of Painting
     words:
     - Landscape
     - Portrait
-    - Still Life
-    - Marine (Seascape)
+    - Still life
+    - Marina
     themeIcon: {fileID: 0}

@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 43
   themeGroup:
-  - themeName: Building Structure Elements
+  - themeName: Building structural elements
     words:
     - Foundation
     - Roofing
-    - "Fa\xE7ade"
+    - Facade
     - Balcony
     themeIcon: {fileID: 0}
-  - themeName: Hygiene Items
+  - themeName: Hygiene items
     words:
-    - Bath Sponge
+    - Washcloth
     - Comb
     - Toothbrush
     - Towel
     themeIcon: {fileID: 0}
-  - themeName: Board Games
+  - themeName: Board games
     words:
     - Dominoes
     - Backgammon
     - Checkers
     - Lotto
     themeIcon: {fileID: 0}
-  - themeName: Stage Lighting Equipment
+  - themeName: Stage lighting equipment
     words:
     - Spotlight
-    - Border Light
-    - Strobe Light
+    - Stage light
+    - Stroboscope
     - Laser
     themeIcon: {fileID: 0}
-  - themeName: Large Bodies of Water
+  - themeName: Large bodies of water
     words:
     - Ocean
     - Baikal
-    - Caspian Sea
-    - Ladoga
+    - Caspian
+    - Lake Ladoga
     themeIcon: {fileID: 0}

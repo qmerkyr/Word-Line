@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_152
+  m_EditorClassIdentifier: 
+  levelID: 152
+  themeGroup:
+  - themeName: "Ber\xFChmte Br\xFCcken"
+    words:
+    - Golden Gate
+    - Brooklyn Bridge
+    - Tower Bridge
+    - "Goldenes-Horn-Br\xFCcke"
+    themeIcon: {fileID: 0}
+  - themeName: "Ber\xFChmte T\xFCrme"
+    words:
+    - Eiffelturm
+    - Ostankino-Turm
+    - Schiefer Turm von Pisa
+    - Freedom Tower
+    themeIcon: {fileID: 0}
+  - themeName: "Weltber\xFChmte Pl\xE4tze"
+    words:
+    - Roter Platz
+    - Times Square
+    - Trafalgar Square
+    - Tiananmen-Platz
+    themeIcon: {fileID: 0}
+  - themeName: "Ber\xFChmte Stra\xDFen"
+    words:
+    - Broadway
+    - "Champs-\xC9lys\xE9es"
+    - Wall Street
+    - Arbat
+    themeIcon: {fileID: 0}
+  - themeName: Antike Weltwunder
+    words:
+    - Cheops-Pyramide
+    - "H\xE4ngende G\xE4rten"
+    - Koloss von Rhodos
+    - Leuchtturm von Alexandria
+    themeIcon: {fileID: 0}

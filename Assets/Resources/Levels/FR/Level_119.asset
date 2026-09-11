@@ -26,14 +26,14 @@ MonoBehaviour:
     - Carassin
     - Sandre
     - Brochet
-    - Lotte
+    - "Lotte de rivi\xE8re"
     themeIcon: {fileID: 0}
   - themeName: "\xC9quipement sportif"
     words:
     - "Halt\xE8re"
     - "Corde \xE0 sauter"
     - Raquette
-    - Barre
+    - "Halt\xE8re"
     themeIcon: {fileID: 0}
   - themeName: "Ph\xE9nom\xE8nes m\xE9t\xE9orologiques"
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - "Temp\xEAte de neige"
     - Brouillard
     themeIcon: {fileID: 0}
-  - themeName: Professions
+  - themeName: "M\xE9tiers"
     words:
     - Architecte
     - Pompier

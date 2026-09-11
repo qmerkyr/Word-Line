@@ -14,30 +14,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 57
   themeGroup:
-  - themeName: "Franz\xF6sische Konditoreiwaren"
+  - themeName: "Franz\xF6sisches Geb\xE4ck"
     words:
     - Profiteroles
-    - Macaron
+    - Makrone
     - Brioche
     - Eclair
     themeIcon: {fileID: 0}
-  - themeName: "Amerikanisches S\xFC\xDFgeb\xE4ck"
+  - themeName: "Amerikanisches Geb\xE4ck"
     words:
     - Brownie
     - Donut
     - Muffin
-    - Pancake
+    - Pfannkuchen
     themeIcon: {fileID: 0}
   - themeName: Arten von Seemannsknoten
     words:
-    - Achterknoten
+    - Acht
     - Palstek
-    - Schotstek
-    - Kreuzknoten
+    - Spaten
+    - Gerade
     themeIcon: {fileID: 0}
-  - themeName: "Anatomische Teile einer Bl\xFCte"
+  - themeName: "Anatomische Bl\xFCtenteile"
     words:
-    - Stempel
+    - "St\xF6\xDFel"
     - Staubblatt
     - "Bl\xFCtenblatt"
     - Kelchblatt

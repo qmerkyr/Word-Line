@@ -21,17 +21,17 @@ MonoBehaviour:
     - Ant
     - Bumblebee
     themeIcon: {fileID: 0}
-  - themeName: Lighting Fixtures
+  - themeName: Lighting fixtures
     words:
     - Chandelier
-    - Floor Lamp
+    - Floor lamp
     - Spotlight
-    - Wall Sconce
+    - Wall lamp
     themeIcon: {fileID: 0}
-  - themeName: Herbs and Spices
+  - themeName: Herbs and spices
     words:
     - Cinnamon
-    - Clove
+    - Carnation
     - Vanilla
     - Oregano
     themeIcon: {fileID: 0}
@@ -42,9 +42,9 @@ MonoBehaviour:
     - Dinar
     - Peso
     themeIcon: {fileID: 0}
-  - themeName: Plumbing Fixtures
+  - themeName: Plumbing fixtures
     words:
-    - Faucet
+    - Mixer tap
     - Sink
     - Toilet
     - Bathtub

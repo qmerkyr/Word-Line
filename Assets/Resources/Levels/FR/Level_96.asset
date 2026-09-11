@@ -24,18 +24,18 @@ MonoBehaviour:
   - themeName: Rapaces nocturnes
     words:
     - Hibou
-    - Grand-duc
-    - Chouette effraie
-    - "Chouette chev\xEAche"
+    - Hibou grand-duc
+    - Effraie des clochers
+    - "Chev\xEAche"
     themeIcon: {fileID: 0}
-  - themeName: Devises des pays d'Europe
+  - themeName: Monnaies des pays d'Europe
     words:
     - Euro
-    - Couronne
+    - Cime
     - Franc
     - Forint
     themeIcon: {fileID: 0}
-  - themeName: Devises des pays d'Asie
+  - themeName: Monnaies des pays d'Asie
     words:
     - Yen
     - Yuan
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Types d'\xE9quipements de gymnastique"
     words:
     - "Barres parall\xE8les"
-    - Poutre
+    - Tronc
     - Anneaux
-    - Barre fixe
+    - Barre horizontale
     themeIcon: {fileID: 0}

@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 107
   themeGroup:
-  - themeName: Conifers
+  - themeName: Coniferous trees
     words:
     - Cypress
-    - Fir
+    - Fir tree
     - Larch
     - Cedar
     themeIcon: {fileID: 0}
-  - themeName: Deciduous Trees
+  - themeName: Deciduous trees
     words:
-    - Ash Tree
+    - Ash tree
     - Poplar
     - Chestnut
-    - Linden
+    - Linden tree
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliances
+  - themeName: Kitchen equipment
     words:
     - Blender
     - Microwave
     - Toaster
     - Multicooker
     themeIcon: {fileID: 0}
-  - themeName: Painting Genres
+  - themeName: Genres of Painting
     words:
-    - Still Life
+    - Still life
     - Landscape
     - Portrait
-    - Marine (Seascape)
+    - Marina
     themeIcon: {fileID: 0}
-  - themeName: Racket Sports
+  - themeName: Types of racket sports
     words:
     - Badminton
     - Squash

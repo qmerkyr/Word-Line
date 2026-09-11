@@ -25,24 +25,24 @@ MonoBehaviour:
     words:
     - Salami
     - Prosciutto
-    - Pepperoni
-    - Servela
+    - Peperoni-Salami
+    - Zervelatwurst
     themeIcon: {fileID: 0}
   - themeName: Arten klassischer Saucen
     words:
     - Pesto
     - "B\xE9chamelsauce"
     - Mayonnaise
-    - Sauce Tartar
+    - Tatar
     themeIcon: {fileID: 0}
-  - themeName: Arten von Pasta
+  - themeName: Nudelsorten
     words:
     - Fettuccine
     - Penne
     - Farfalle
     - Spaghetti
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Brot und herzhaftem Geb\xE4ck"
+  - themeName: Brot- und herzhafte Backwaren
     words:
     - Ciabatta
     - Baguette

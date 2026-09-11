@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 117
   themeGroup:
-  - themeName: Japanese Dishes
+  - themeName: Japanese dishes
     words:
     - Sashimi
     - Ramen
     - Yakitori
     - Takoyaki
     themeIcon: {fileID: 0}
-  - themeName: Italian Dishes
+  - themeName: Italian dishes
     words:
     - Risotto
     - Lasagna
     - Gnocchi
     - Polenta
     themeIcon: {fileID: 0}
-  - themeName: Astronomical Instruments
+  - themeName: Astronomical instruments
     words:
     - Telescope
     - Spectrograph
     - Sextant
     - Astrolabe
     themeIcon: {fileID: 0}
-  - themeName: Clothing Elements
+  - themeName: Clothing elements
     words:
-    - Blazer
+    - Jacket
     - Sweater
     - Cardigan
     - Vest
     themeIcon: {fileID: 0}
-  - themeName: Dog Breed Groups
+  - themeName: Dog breed groups
     words:
     - Bulldog
-    - Shepherd Dog
+    - Shepherd dog
     - Terrier
     - Poodle
     themeIcon: {fileID: 0}

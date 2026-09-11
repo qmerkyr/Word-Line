@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 27
   themeGroup:
-  - themeName: Sea Creatures
+  - themeName: Sea creatures
     words:
     - Octopus
     - Dolphin
     - Squid
     - Jellyfish
     themeIcon: {fileID: 0}
-  - themeName: Furniture Items
+  - themeName: Furniture items
     words:
     - Stool
-    - China Cabinet
+    - Sideboard
     - Bed
-    - Wardrobe
+    - Cabinet
     themeIcon: {fileID: 0}
   - themeName: Precious Metals
     words:
@@ -35,17 +35,17 @@ MonoBehaviour:
     - Silver
     - Palladium
     themeIcon: {fileID: 0}
-  - themeName: Construction Tools
+  - themeName: Construction tools
     words:
     - Hammer
     - Pliers
-    - Hand Plane
+    - Hand plane
     - Chisel
     themeIcon: {fileID: 0}
   - themeName: Confectionery
     words:
     - Donut
-    - Fruit Jelly
+    - Fruit jelly candy
     - Marshmallow
-    - "\xC9clair"
+    - Eclair
     themeIcon: {fileID: 0}

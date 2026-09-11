@@ -21,28 +21,28 @@ MonoBehaviour:
     - Cashew
     - Pistachio
     themeIcon: {fileID: 0}
-  - themeName: Garden Flowers
+  - themeName: Garden flowers
     words:
     - Gladiolus
     - Daffodil
     - Peony
     - Aster
     themeIcon: {fileID: 0}
-  - themeName: Bicycle Parts
+  - themeName: Bicycle parts
     words:
     - Pedal
     - Chain
-    - Spoke
-    - Nipple
+    - Knitting needle
+    - Valve
     themeIcon: {fileID: 0}
-  - themeName: Sewing Accessories
+  - themeName: Sewing supplies
     words:
     - Thimble
     - Needle
     - Pin
     - Thread
     themeIcon: {fileID: 0}
-  - themeName: Naval Vessels
+  - themeName: Ships
     words:
     - Battleship
     - Frigate

@@ -21,26 +21,26 @@ MonoBehaviour:
     - Staffelei
     - Palette
     themeIcon: {fileID: 0}
-  - themeName: "Raubs\xE4ugetiere"
+  - themeName: "Fleischfressende S\xE4ugetiere"
     words:
     - Gepard
     - Panther
     - Jaguar
     - Puma
     themeIcon: {fileID: 0}
-  - themeName: "Bettw\xE4scheelemente"
+  - themeName: "Elemente der Bettw\xE4sche"
     words:
     - Bettlaken
     - Bettbezug
     - Kissenbezug
     - Matratzenschoner
     themeIcon: {fileID: 0}
-  - themeName: Kartentypen
+  - themeName: Geografische Karten
     words:
-    - Umrisskarte
-    - Physische Karte
-    - Topografische Karte
-    - Politische Karte
+    - Kontur
+    - Physisch
+    - Topografisch
+    - Politisch
     themeIcon: {fileID: 0}
   - themeName: Milchprodukte
     words:

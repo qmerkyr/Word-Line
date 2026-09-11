@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 68
   themeGroup:
-  - themeName: Sweets and Desserts
+  - themeName: Sweets and desserts
     words:
     - Chocolate
-    - Fruit Jelly
+    - Fruit jelly candy
     - Marshmallow
     - Caramel
     themeIcon: {fileID: 0}
-  - themeName: Dog Breed Groups
+  - themeName: Dog breed groups
     words:
-    - Shepherd Dog
+    - Shepherd dog
     - Poodle
     - Dachshund
     - Great Dane
     themeIcon: {fileID: 0}
-  - themeName: Instruments for Measuring Physical Quantities
+  - themeName: Devices for measuring physical quantities
     words:
     - Thermometer
-    - Scale
+    - Scales
     - Ruler
     - Barometer
     themeIcon: {fileID: 0}
-  - themeName: Types of Plumbing Fixtures
+  - themeName: Types of plumbing fixtures
     words:
     - Sink
-    - Faucet
+    - Mixer tap
     - Toilet
     - Bathtub
     themeIcon: {fileID: 0}
-  - themeName: Theater Professions
+  - themeName: Professions in theater
     words:
     - Actor
     - Director
-    - Makeup Artist
-    - Costume Designer
+    - Makeup artist
+    - Costume designer
     themeIcon: {fileID: 0}

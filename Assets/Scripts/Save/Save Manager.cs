@@ -58,6 +58,10 @@ public class SaveManager : MonoBehaviour
                 return "ru";
             case SystemLanguage.Dutch:
                 return "du";
+            case SystemLanguage.Ukrainian:
+                return "uk";
+            case SystemLanguage.French:
+                return "fr";
             default:
                 return "en";
         }

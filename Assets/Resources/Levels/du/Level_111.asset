@@ -28,7 +28,7 @@ MonoBehaviour:
     - Geige
     - Klavier
     themeIcon: {fileID: 0}
-  - themeName: Arten von Oberbekleidung
+  - themeName: Arten von Reitkleidung
     words:
     - Mantel
     - Jacke

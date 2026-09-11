@@ -28,7 +28,7 @@ MonoBehaviour:
     - Aubergine
     - Radis
     themeIcon: {fileID: 0}
-  - themeName: "Appareils \xE9lectrom\xE9nagers"
+  - themeName: "\xC9lectrom\xE9nager"
     words:
     - "R\xE9frig\xE9rateur"
     - Aspirateur

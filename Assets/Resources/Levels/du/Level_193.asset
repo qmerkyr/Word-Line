@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_193
+  m_EditorClassIdentifier: 
+  levelID: 193
+  themeGroup:
+  - themeName: Medizinische Fachrichtungen
+    words:
+    - Kardiologe
+    - Chirurg
+    - Neurologe
+    - Kinderarzt
+    themeIcon: {fileID: 0}
+  - themeName: Medizinische Instrumente
+    words:
+    - Stethoskop
+    - Skalpell
+    - Spritze
+    - "Blutdruckmessger\xE4t"
+    themeIcon: {fileID: 0}
+  - themeName: Arten der medizinischen Diagnostik
+    words:
+    - "R\xF6ntgen"
+    - Ultraschall
+    - MRT
+    - Blutuntersuchung
+    themeIcon: {fileID: 0}
+  - themeName: "Gro\xDFe Knochen des K\xF6rpers"
+    words:
+    - Oberschenkelknochen
+    - Oberarmknochen
+    - "Wirbels\xE4ule"
+    - Rippe
+    themeIcon: {fileID: 0}
+  - themeName: Vitamine
+    words:
+    - Vitamin A
+    - Vitamin C
+    - Vitamin D
+    - Vitamin E
+    themeIcon: {fileID: 0}

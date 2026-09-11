@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 118
   themeGroup:
-  - themeName: Conifers
+  - themeName: Coniferous trees
     words:
     - Cypress
     - Larch
-    - Fir
+    - Fir tree
     - Cedar
     themeIcon: {fileID: 0}
-  - themeName: Deciduous Trees
+  - themeName: Deciduous trees
     words:
     - Chestnut
     - Poplar
-    - Ash Tree
-    - Linden
+    - Ash tree
+    - Linden tree
     themeIcon: {fileID: 0}
-  - themeName: Office Supplies
+  - themeName: Stationery items
     words:
     - Hole Punch
     - Stapler
     - Eraser
     - Compass
     themeIcon: {fileID: 0}
-  - themeName: Music Genres
+  - themeName: Music genres
     words:
     - Jazz
     - Reggae
     - Blues
     - Flamenco
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliances
+  - themeName: Kitchen utensils
     words:
     - Toaster
     - Blender

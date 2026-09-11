@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 17
   themeGroup:
-  - themeName: Arbres feuillus
+  - themeName: "Arbres \xE0 feuilles caduques"
     words:
     - "Ch\xEAne"
     - Bouleau
@@ -28,9 +28,9 @@ MonoBehaviour:
     - "M\xE9l\xE8ze"
     - Sapin
     themeIcon: {fileID: 0}
-  - themeName: Types d'appareils de cuisine
+  - themeName: "Types d'appareils de cuisine m\xE9nagers"
     words:
-    - Batteur
+    - Mixeur
     - Mixeur
     - Grille-pain
     - Multicuiseur
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Brioche
     - Croissant
     themeIcon: {fileID: 0}
-  - themeName: Sports de ballon
+  - themeName: Jeux de ballon
     words:
     - Volleyball
     - Basketball

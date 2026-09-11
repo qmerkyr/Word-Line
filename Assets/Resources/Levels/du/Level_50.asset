@@ -16,30 +16,30 @@ MonoBehaviour:
   themeGroup:
   - themeName: "Schreibger\xE4te f\xFCr Tinte"
     words:
-    - Federhalter
+    - Feder
     - Rapidograph
-    - Textmarker
-    - Fineliner
+    - Marker
+    - Verkehrsflugzeug
     themeIcon: {fileID: 0}
-  - themeName: "Zubeh\xF6r zum Korrigieren und Markieren von Text"
+  - themeName: "Zubeh\xF6r zur Textkorrektur und Markierung"
     words:
-    - Korrekturmittel
+    - "Korrekturfl\xFCssigkeit"
     - Radiergummi
-    - Knetradierer
+    - Knetgummi
     - Lineal
     themeIcon: {fileID: 0}
   - themeName: "Meeresstr\xF6mungen (warm)"
     words:
     - Golfstrom
-    - Kuroshio
-    - Brasilstrom
-    - Agulhasstrom
+    - Kuroshio-Strom
+    - Brasilianisch
+    - "Nadel\xF6hr"
     themeIcon: {fileID: 0}
   - themeName: "Meeresstr\xF6mungen (kalt)"
     words:
     - Labradorstrom
-    - Perustrom
-    - Kalifornienstrom
+    - Peruanisch
+    - Kalifornisch
     - Benguelastrom
     themeIcon: {fileID: 0}
   - themeName: "K\xFCchenger\xE4te zum Zerkleinern"
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Mixer
     - Fleischwolf
     - Reibe
-    - Zerkleinerer
+    - Chopper
     themeIcon: {fileID: 0}

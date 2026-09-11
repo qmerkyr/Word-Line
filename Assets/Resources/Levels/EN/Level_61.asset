@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 61
   themeGroup:
-  - themeName: Kitchenware for Frying and Baking
+  - themeName: Kitchenware for frying and baking
     words:
-    - Frying Pan
-    - Baking Tray
-    - Saute Pan
-    - Baking Mold
+    - Frying pan
+    - Baking tray
+    - Saute pan
+    - Shape
     themeIcon: {fileID: 0}
-  - themeName: Ball Sports
+  - themeName: Types of ball sports
     words:
     - Volleyball
     - Basketball
     - Rugby
     - Handball
     themeIcon: {fileID: 0}
-  - themeName: Bedroom Furniture Items
+  - themeName: Bedroom furniture items
     words:
     - Bed
     - Nightstand
     - Mattress
-    - Chest of Drawers
+    - Chest of drawers
     themeIcon: {fileID: 0}
   - themeName: Pets
     words:
     - Hamster
     - Canary
-    - Aquarium Fish
-    - Guinea Pig
+    - Aquarium fish
+    - Guinea pig
     themeIcon: {fileID: 0}
-  - themeName: Phenomena of Outer Space
+  - themeName: Phenomena of outer space
     words:
     - Comet
     - Asteroid

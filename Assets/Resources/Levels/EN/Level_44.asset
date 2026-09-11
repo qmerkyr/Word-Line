@@ -14,18 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 44
   themeGroup:
-  - themeName: Types of Soups
+  - themeName: Types of soups
     words:
     - Borscht
     - Rassolnik
     - Solyanka
-    - Ukha
+    - Fish soup
     themeIcon: {fileID: 0}
-  - themeName: Timekeeping Instruments
+  - themeName: Time measuring instruments
     words:
     - Stopwatch
     - Hourglass
-    - Alarm Clock
+    - Alarm clock
     - Timer
     themeIcon: {fileID: 0}
   - themeName: Poultry
@@ -40,9 +40,9 @@ MonoBehaviour:
     - Helmet
     - Chainmail
     - Shield
-    - Armor
+    - Shell
     themeIcon: {fileID: 0}
-  - themeName: Circus Professions
+  - themeName: Circus professions
     words:
     - Juggler
     - Acrobat

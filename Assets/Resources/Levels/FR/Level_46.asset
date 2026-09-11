@@ -19,7 +19,7 @@ MonoBehaviour:
     - Source
     - Embouchure
     - Affluent
-    - Rapide
+    - Seuil
     themeIcon: {fileID: 0}
   - themeName: Sports de raquette
     words:
@@ -40,9 +40,9 @@ MonoBehaviour:
     - Radiateur
     - Convecteur
     - "Chemin\xE9e"
-    - "A\xE9rotherme"
+    - Radiateur soufflant
     themeIcon: {fileID: 0}
-  - themeName: Types de confiseries
+  - themeName: "Types de p\xE2tisseries"
     words:
     - Guimauve
     - "P\xE2te de fruits"

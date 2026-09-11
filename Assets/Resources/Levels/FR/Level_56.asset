@@ -26,7 +26,7 @@ MonoBehaviour:
     - Taureau
     - Scorpion
     - Verseau
-    - "G\xE9meaux"
+    - Jumeaux
     themeIcon: {fileID: 0}
   - themeName: Instruments de mesure des grandeurs physiques
     words:
@@ -39,13 +39,13 @@ MonoBehaviour:
     words:
     - Trombone
     - Bloc-notes
-    - Classeur
+    - Dossier
     - Organiseur
     themeIcon: {fileID: 0}
-  - themeName: Types de sacs et accessoires
+  - themeName: Types de sacs et d'accessoires portables
     words:
     - "Sac \xE0 dos"
     - Pochette
-    - Cabas
+    - Sac cabas
     - "R\xE9ticule"
     themeIcon: {fileID: 0}

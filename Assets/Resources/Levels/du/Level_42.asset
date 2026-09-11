@@ -19,7 +19,7 @@ MonoBehaviour:
     - Samt
     - Seide
     - Cord
-    - Strickware
+    - Strickwaren
     themeIcon: {fileID: 0}
   - themeName: "Gartenkr\xE4uter"
     words:
@@ -30,12 +30,12 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Sportpl\xE4tze"
     words:
-    - Platz
+    - Tennisplatz
     - Tatami
     - Boxring
-    - Rennstrecke
+    - Track
     themeIcon: {fileID: 0}
-  - themeName: Alte Schriftsysteme
+  - themeName: Antike Schriftsysteme
     words:
     - Hieroglyphe
     - Rune

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 66
   themeGroup:
-  - themeName: "\xC9l\xE9ments de fen\xEAtre"
+  - themeName: "\xC9l\xE9ments d'une fen\xEAtre"
     words:
     - "Rebord de fen\xEAtre"
     - Double vitrage
@@ -24,28 +24,28 @@ MonoBehaviour:
   - themeName: "Herbes et \xE9pices"
     words:
     - Cannelle
-    - Clou de girofle
+    - "\u0152illet"
     - Vanille
     - Poivre
     themeIcon: {fileID: 0}
-  - themeName: "Animaux sauvages de la for\xEAt"
+  - themeName: "Animaux sauvages des for\xEAts"
     words:
     - Loup
     - Ours
     - Renard
     - Sanglier
     themeIcon: {fileID: 0}
-  - themeName: "Instruments \xE0 percussion"
+  - themeName: "Instruments de musique \xE0 percussion"
     words:
     - Tambour
     - Tambourin
     - Cymbales
     - Xylophone
     themeIcon: {fileID: 0}
-  - themeName: "Types de brouillard et de n\xE9bulosit\xE9"
+  - themeName: "Types de brouillards et de n\xE9bulosit\xE9"
     words:
     - Brouillard
-    - "Brume l\xE9g\xE8re"
+    - Brume
     - Nuage
     - Smog
     themeIcon: {fileID: 0}

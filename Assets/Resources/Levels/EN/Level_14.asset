@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 14
   themeGroup:
-  - themeName: Freshwater Fish
+  - themeName: Freshwater fish
     words:
     - Zander
     - Pike
-    - Crucian Carp
+    - Crucian carp
     - Bream
     themeIcon: {fileID: 0}
-  - themeName: Saltwater Fish
+  - themeName: Sea fish
     words:
     - Herring
     - Tarpon
     - Mackerel
     - Flounder
     themeIcon: {fileID: 0}
-  - themeName: Office Supplies
+  - themeName: Stationery items
     words:
     - Stapler
     - Hole Punch
     - Eraser
-    - Correction Fluid
+    - Correction fluid
     themeIcon: {fileID: 0}
-  - themeName: Spices in the Form of Seeds or Fruits
+  - themeName: Spices in the form of seeds or fruits
     words:
     - Coriander
     - Cardamom
     - Cumin
-    - Clove
+    - Carnation
     themeIcon: {fileID: 0}
-  - themeName: Types of Celestial Bodies
+  - themeName: Types of celestial bodies
     words:
     - Comet
     - Asteroid

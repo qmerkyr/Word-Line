@@ -24,28 +24,28 @@ MonoBehaviour:
   - themeName: "\xC9pices et assaisonnements"
     words:
     - Cannelle
-    - Clou de girofle
+    - "\u0152illet"
     - Vanille
     - Safran
     themeIcon: {fileID: 0}
-  - themeName: Loisirs et passe-temps
+  - themeName: Temps libre et loisirs
     words:
     - Tricot
     - Origami
-    - Ciselure
+    - "Frappe mon\xE9taire"
     - Broderie
     themeIcon: {fileID: 0}
   - themeName: Automne et nature
     words:
     - Chute des feuilles
-    - "Gel\xE9es"
+    - "Gel\xE9e"
     - "R\xE9colte"
-    - Neige fondue
+    - Gadoue
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipements sanitaires"
+  - themeName: Sanitaires
     words:
     - Mitigeur
-    - Lavabo
+    - "\xC9vier"
     - Siphon
-    - Vasque
+    - Lavabo
     themeIcon: {fileID: 0}

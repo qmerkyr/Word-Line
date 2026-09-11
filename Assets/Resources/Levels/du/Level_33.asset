@@ -28,7 +28,7 @@ MonoBehaviour:
     - Soljanka
     - Fischsuppe
     themeIcon: {fileID: 0}
-  - themeName: "Zeitmessger\xE4te"
+  - themeName: Zeitmesswerkzeuge
     words:
     - Stoppuhr
     - Sanduhr
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Ente
     - Gans
     themeIcon: {fileID: 0}
-  - themeName: "Historische Milit\xE4rr\xFCstung"
+  - themeName: "Historische Milit\xE4rausr\xFCstung"
     words:
     - Helm
     - Kettenhemd

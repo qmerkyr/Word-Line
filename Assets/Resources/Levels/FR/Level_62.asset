@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 62
   themeGroup:
-  - themeName: Composants d'un couvert
+  - themeName: Composants des couverts
     words:
     - Fourchette
     - "Cuill\xE8re"
@@ -35,17 +35,17 @@ MonoBehaviour:
     - Requin
     - Cachalot
     themeIcon: {fileID: 0}
-  - themeName: "Appareils d'\xE9clairage domestique"
+  - themeName: "Appareils d'\xE9clairage dans un appartement"
     words:
     - Lustre
     - Lampadaire
     - Applique murale
-    - Lampe
+    - Luminaire
     themeIcon: {fileID: 0}
   - themeName: Types de transport
     words:
     - Tramway
     - Trolleybus
-    - Autobus
+    - Bus
     - Train
     themeIcon: {fileID: 0}

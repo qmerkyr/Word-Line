@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 48
   themeGroup:
-  - themeName: Human Internal Organs (Digestion)
+  - themeName: Human internal organs (digestion)
     words:
     - Stomach
     - Esophagus
     - Liver
     - Intestine
     themeIcon: {fileID: 0}
-  - themeName: Human Internal Organs (Respiration and Circulation)
+  - themeName: Human internal organs (respiration and circulation)
     words:
     - Lungs
     - Heart
     - Trachea
     - Bronchi
     themeIcon: {fileID: 0}
-  - themeName: Team Ice Sports
+  - themeName: Team sports on ice
     words:
-    - Ice Hockey
+    - Hockey
     - Curling
     - Bandy
-    - Icestock
+    - Ice stock sport
     themeIcon: {fileID: 0}
-  - themeName: Team Field Sports
+  - themeName: Team sports on grass
     words:
     - Rugby
-    - Soccer
+    - Football
     - Cricket
     - Lacrosse
     themeIcon: {fileID: 0}
-  - themeName: Woodcarving Tools
+  - themeName: Wood Carving Tools
     words:
     - Chisel
-    - Mortise Chisel
-    - Carving Tool
+    - Chisel
+    - Incisor
     - Graver
     themeIcon: {fileID: 0}

@@ -19,7 +19,7 @@ MonoBehaviour:
     - Ziegel
     - Beton
     - Zement
-    - Dachschiefer
+    - Schiefer
     themeIcon: {fileID: 0}
   - themeName: "Fr\xFCchte"
     words:
@@ -35,7 +35,7 @@ MonoBehaviour:
     - Arzt
     - Friseur
     themeIcon: {fileID: 0}
-  - themeName: Geometrische Formen
+  - themeName: Geometrische Figuren
     words:
     - Dreieck
     - Quadrat
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Wasserfahrzeuge
     words:
     - Dampfschiff
-    - Kutter
+    - Boot
     - "Flo\xDF"
     - U-Boot
     themeIcon: {fileID: 0}

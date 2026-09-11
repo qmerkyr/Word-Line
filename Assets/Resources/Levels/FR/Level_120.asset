@@ -24,11 +24,11 @@ MonoBehaviour:
   - themeName: "Instruments \xE0 cordes pinc\xE9es"
     words:
     - "Balala\xEFka"
-    - Gousli
+    - Gusli
     - "Ukul\xE9l\xE9"
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: "Formes g\xE9om\xE9triques"
+  - themeName: "Figures g\xE9om\xE9triques"
     words:
     - "Trap\xE8ze"
     - "Carr\xE9"

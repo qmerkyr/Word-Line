@@ -19,7 +19,7 @@ MonoBehaviour:
     - Komet
     - Asteroid
     - Galaxie
-    - Nebel
+    - Meteorit
     themeIcon: {fileID: 0}
   - themeName: "Fr\xFCchte"
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Architekt
     - Klempner
     themeIcon: {fileID: 0}
-  - themeName: Geometrische Formen
+  - themeName: Geometrische Figuren
     words:
     - Quadrat
     - Dreieck

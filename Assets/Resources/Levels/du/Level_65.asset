@@ -42,7 +42,7 @@ MonoBehaviour:
     - Mixer
     - Toaster
     themeIcon: {fileID: 0}
-  - themeName: Geometrische Formen
+  - themeName: Geometrische Figuren
     words:
     - Quadrat
     - Dreieck

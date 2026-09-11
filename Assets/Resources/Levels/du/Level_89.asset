@@ -17,30 +17,30 @@ MonoBehaviour:
   - themeName: Ozeane der Erde
     words:
     - Pazifik
-    - Atlantik
-    - Indischer
-    - Nordpolarmeer
+    - Atlantisch
+    - Indisch
+    - Arktischer Ozean
     themeIcon: {fileID: 0}
   - themeName: Meere des Atlantikbeckens
     words:
-    - Schwarzes Meer
+    - Schwarz
     - Ostsee
     - Mittelmeer
     - Asowsches Meer
     themeIcon: {fileID: 0}
-  - themeName: Klassische Schuhmodelle
+  - themeName: Klassische Schuhstile
     words:
     - Loafer
     - Oxford-Schuhe
     - Derby
-    - Monkstrap
+    - Monk-Schuhe
     themeIcon: {fileID: 0}
-  - themeName: "Geometrische K\xF6rper"
+  - themeName: "R\xE4umliche geometrische Figuren"
     words:
     - Pyramide
     - Zylinder
     - Kegel
-    - Quader
+    - Parallelepiped
     themeIcon: {fileID: 0}
   - themeName: "Beeren und Fr\xFCchte von Gartenstr\xE4uchern"
     words:

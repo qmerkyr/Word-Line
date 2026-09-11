@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 76
   themeGroup:
-  - themeName: "\xC9preuves d'athl\xE9tisme (sauts)"
+  - themeName: "Types d'athl\xE9tisme (sauts)"
     words:
-    - Saut en hauteur
-    - Saut en longueur
-    - "Saut \xE0 la perche"
-    - Triple saut
+    - Hauteur
+    - Longueur
+    - Perche
+    - Triple
     themeIcon: {fileID: 0}
-  - themeName: "\xC9preuves d'athl\xE9tisme (lancers)"
+  - themeName: "Types d'athl\xE9tisme (lancers)"
     words:
-    - Javelot
+    - Lance
     - Marteau
     - Disque
-    - Poids
+    - Noyau
     themeIcon: {fileID: 0}
-  - themeName: "Vaisselle pour infuser et servir le th\xE9"
+  - themeName: "Articles pour infuser et servir le th\xE9"
     words:
     - "Th\xE9i\xE8re"
-    - Piala
+    - Bol piala
     - "Pot \xE0 lait"
     - Sucrier
     themeIcon: {fileID: 0}
-  - themeName: "L\xE9gumes-racines"
+  - themeName: "L\xE9gumes-racines du potager"
     words:
     - Carotte
     - Betterave

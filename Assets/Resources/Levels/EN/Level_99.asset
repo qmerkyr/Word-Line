@@ -14,18 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 99
   themeGroup:
-  - themeName: Car Engine Components
+  - themeName: Car engine components
     words:
     - Piston
     - Crankshaft
     - Cylinder
     - Valve
     themeIcon: {fileID: 0}
-  - themeName: Car Transmission Components
+  - themeName: Car transmission components
     words:
     - Clutch
     - Gearbox
-    - Driveshaft
+    - Cardan joint
     - Differential
     themeIcon: {fileID: 0}
   - themeName: Ancient Greek Gods
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Mars
     - Volcano
     themeIcon: {fileID: 0}
-  - themeName: Types of Garden Berries
+  - themeName: Types of garden berries
     words:
     - Strawberry
     - Raspberry

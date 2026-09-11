@@ -24,7 +24,7 @@ MonoBehaviour:
   - themeName: "Ph\xE9nom\xE8nes m\xE9t\xE9orologiques"
     words:
     - Chute de neige
-    - "Gel\xE9es"
+    - "Gel\xE9e"
     - Arc-en-ciel
     - Bruine
     themeIcon: {fileID: 0}

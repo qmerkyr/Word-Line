@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 29
   themeGroup:
-  - themeName: Mammals That Hibernate
+  - themeName: Mammals that hibernate
     words:
     - Bear
     - Marmot
     - Hedgehog
     - Chipmunk
     themeIcon: {fileID: 0}
-  - themeName: Mammals That Store Food Without Hibernating
+  - themeName: Mammals that stockpile food for winter without hibernating
     words:
     - Squirrel
     - Hare
     - Pika
     - Wolf
     themeIcon: {fileID: 0}
-  - themeName: Furniture for One Person to Sit On
+  - themeName: Furniture for one person to sit on
     words:
     - Stool
     - Armchair
     - Pouf
     - Chair
     themeIcon: {fileID: 0}
-  - themeName: Furniture for Several People to Relax On
+  - themeName: Furniture for several people to relax on
     words:
     - Sofa
     - Couch
-    - Ottoman
-    - Divan
+    - Daybed
+    - Sofa
     themeIcon: {fileID: 0}
-  - themeName: School Writing Supplies
+  - themeName: School writing supplies
     words:
     - Notebook
-    - Pencil Case
+    - Pencil case
     - Compass
     - Sharpener
     themeIcon: {fileID: 0}

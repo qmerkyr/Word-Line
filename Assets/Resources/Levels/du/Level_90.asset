@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 90
   themeGroup:
-  - themeName: Gattungen der Epik
+  - themeName: Genres der epischen Literatur
     words:
     - Roman
-    - "Erz\xE4hlung"
     - Novelle
-    - Kurzgeschichte
+    - Novelle
+    - "Erz\xE4hlung"
     themeIcon: {fileID: 0}
-  - themeName: Dramatische Genres
+  - themeName: Dramengenres
     words:
     - "Trag\xF6die"
     - "Kom\xF6die"

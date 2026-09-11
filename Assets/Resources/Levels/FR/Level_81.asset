@@ -24,9 +24,9 @@ MonoBehaviour:
   - themeName: Rapaces nocturnes
     words:
     - Hibou
-    - Grand-duc
-    - Chouette effraie
-    - "Chouette chev\xEAche"
+    - Hibou grand-duc
+    - Effraie des clochers
+    - "Chev\xEAche"
     themeIcon: {fileID: 0}
   - themeName: "Types d'instruments \xE0 cordes frott\xE9es"
     words:
@@ -38,14 +38,14 @@ MonoBehaviour:
   - themeName: "Types d'instruments \xE0 cordes pinc\xE9es"
     words:
     - "Balala\xEFka"
-    - Gousli
+    - Gusli
     - Domra
     - "Ukul\xE9l\xE9"
     themeIcon: {fileID: 0}
-  - themeName: "Types d'\xE9quipements de plomberie"
+  - themeName: "Types d'\xE9quipements sanitaires"
     words:
     - Mitigeur
-    - Lavabo
+    - "\xC9vier"
     - Toilettes
     - Siphon
     themeIcon: {fileID: 0}

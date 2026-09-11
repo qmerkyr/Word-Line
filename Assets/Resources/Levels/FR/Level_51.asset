@@ -26,7 +26,7 @@ MonoBehaviour:
     - "Orge perl\xE9"
     - Millet
     - Gruau d'orge
-    - Tlokno
+    - Fibre
     themeIcon: {fileID: 0}
   - themeName: "Types d'instruments \xE0 cordes frott\xE9es"
     words:
@@ -39,7 +39,7 @@ MonoBehaviour:
     words:
     - Bandoura
     - "Balala\xEFka"
-    - Gousli
+    - Gusli
     - Mandoline
     themeIcon: {fileID: 0}
   - themeName: Types de combustibles naturels

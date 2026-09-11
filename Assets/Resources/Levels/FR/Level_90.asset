@@ -17,9 +17,9 @@ MonoBehaviour:
   - themeName: "Genres de litt\xE9rature \xE9pique"
     words:
     - Roman
-    - "R\xE9cit"
     - Nouvelle
-    - Conte
+    - Nouvelle
+    - "R\xE9cit"
     themeIcon: {fileID: 0}
   - themeName: Genres dramatiques
     words:
@@ -33,7 +33,7 @@ MonoBehaviour:
     - Micro-ondes
     - Grille-pain
     - Mixeur
-    - Presse-agrumes
+    - Centrifugeuse
     themeIcon: {fileID: 0}
   - themeName: "P\xE2tisseries russes traditionnelles"
     words:

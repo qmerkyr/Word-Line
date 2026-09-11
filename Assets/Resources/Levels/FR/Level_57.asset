@@ -30,19 +30,19 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Types de n\u0153uds marins"
     words:
-    - "N\u0153ud en huit"
+    - Huit
     - "N\u0153ud de chaise"
-    - "N\u0153ud d'\xE9coute"
-    - "N\u0153ud plat"
+    - "B\xEAche"
+    - Droit
     themeIcon: {fileID: 0}
   - themeName: Parties anatomiques d'une fleur
     words:
-    - Pistil
+    - Pilon
     - "\xC9tamine"
     - "P\xE9tale"
     - "S\xE9pale"
     themeIcon: {fileID: 0}
-  - themeName: "Accessoires de r\xE9compense et d'arbitrage"
+  - themeName: "Attributs de r\xE9compense et d'arbitrage"
     words:
     - Sifflet
     - Coupe

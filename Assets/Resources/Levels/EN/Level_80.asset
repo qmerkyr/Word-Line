@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 80
   themeGroup:
-  - themeName: Programming Languages
+  - themeName: Programming languages
     words:
     - Python
     - Java
-    - Kotlin
+    - Kotlin Island
     - Pascal
     themeIcon: {fileID: 0}
-  - themeName: Operating Systems
+  - themeName: Operating systems
     words:
     - Linux
     - Windows
     - Android
     - Solaris
     themeIcon: {fileID: 0}
-  - themeName: Types of Coffee Drinks
+  - themeName: Types of coffee drinks
     words:
     - Espresso
     - Cappuccino
     - Latte
-    - Raf Coffee
+    - Raf coffee
     themeIcon: {fileID: 0}
-  - themeName: Types of Tea Drinks and Blends
+  - themeName: Types of tea drinks and blends
     words:
     - Pu-erh
     - Oolong
     - Matcha
-    - Hibiscus Tea
+    - Hibiscus tea
     themeIcon: {fileID: 0}
-  - themeName: Bicycle Mechanism Elements
+  - themeName: Elements of bicycle construction
     words:
     - Pedal
     - Chain
-    - Hub
-    - Nipple
+    - Bushing
+    - Valve
     themeIcon: {fileID: 0}

@@ -38,9 +38,9 @@ MonoBehaviour:
   - themeName: Pferderassegruppen
     words:
     - Mustang
-    - Traber
+    - Trapperhut
     - Pony
-    - "Kaltbl\xFCter"
+    - Kaltblutpferd
     themeIcon: {fileID: 0}
   - themeName: "Haushaltsheizger\xE4te"
     words:

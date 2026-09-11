@@ -28,19 +28,19 @@ MonoBehaviour:
     - Makrele
     - Flunder
     themeIcon: {fileID: 0}
-  - themeName: "B\xFCrobedarf"
+  - themeName: Schreibwaren
     words:
     - Hefter
     - Locher
     - Radiergummi
-    - Korrekturmittel
+    - "Korrekturfl\xFCssigkeit"
     themeIcon: {fileID: 0}
   - themeName: "Gew\xFCrze in Form von Samen oder Fr\xFCchten"
     words:
     - Koriander
     - Kardamom
-    - "Kreuzk\xFCmmel"
-    - "Gew\xFCrznelke"
+    - "K\xFCmmel"
+    - Nelke
     themeIcon: {fileID: 0}
   - themeName: "Arten von Himmelsk\xF6rpern"
     words:

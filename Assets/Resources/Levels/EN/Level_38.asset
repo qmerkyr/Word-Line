@@ -16,36 +16,36 @@ MonoBehaviour:
   themeGroup:
   - themeName: Natural Satellites of Planets
     words:
-    - Titan
+    - Titanium
     - Phobos
-    - Europa
+    - Europe
     - Deimos
     themeIcon: {fileID: 0}
-  - themeName: Dwarf Planets
+  - themeName: Dwarf planets
     words:
     - Pluto
     - Eris
     - Ceres
     - Makemake
     themeIcon: {fileID: 0}
-  - themeName: Types of Sporting Weapons
+  - themeName: Types of sports weapons
     words:
     - Foil
-    - "\xC9p\xE9e"
+    - Epee
     - Saber
-    - Bow
+    - Onion
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Spices and Herbs
+  - themeName: Kitchen spices and herbs
     words:
     - Basil
     - Oregano
     - Marjoram
-    - Tarragon Soda
+    - Tarragon
     themeIcon: {fileID: 0}
-  - themeName: Soft Office Furniture
+  - themeName: Soft office furniture
     words:
     - Pouf
     - Armchair
-    - Divan
+    - Sofa
     - Sofa
     themeIcon: {fileID: 0}

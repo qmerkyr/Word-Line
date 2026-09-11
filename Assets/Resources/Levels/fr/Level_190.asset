@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_190
+  m_EditorClassIdentifier: 
+  levelID: 190
+  themeGroup:
+  - themeName: Types d'ordinateurs
+    words:
+    - Ordinateur portable
+    - Ordinateur de bureau
+    - Tablette
+    - Serveur
+    themeIcon: {fileID: 0}
+  - themeName: "P\xE9riph\xE9riques d'entr\xE9e"
+    words:
+    - Clavier
+    - Souris
+    - Scanner
+    - Microphone
+    themeIcon: {fileID: 0}
+  - themeName: "P\xE9riph\xE9riques de sortie"
+    words:
+    - Moniteur
+    - Imprimante
+    - Enceintes
+    - Projecteur
+    themeIcon: {fileID: 0}
+  - themeName: "Types de m\xE9moire d'ordinateur"
+    words:
+    - "M\xE9moire vive"
+    - Disque dur
+    - SSD
+    - "Cl\xE9 USB"
+    themeIcon: {fileID: 0}
+  - themeName: Types de logiciels
+    words:
+    - "Syst\xE8me d'exploitation"
+    - Navigateur
+    - Antivirus
+    - "\xC9diteur de texte"
+    themeIcon: {fileID: 0}

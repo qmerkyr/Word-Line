@@ -28,14 +28,14 @@ MonoBehaviour:
     - Banane
     - Ananas
     themeIcon: {fileID: 0}
-  - themeName: Professions
+  - themeName: "M\xE9tiers"
     words:
     - Pompier
     - Architecte
     - "M\xE9decin"
     - Coiffeur
     themeIcon: {fileID: 0}
-  - themeName: "Formes g\xE9om\xE9triques"
+  - themeName: "Figures g\xE9om\xE9triques"
     words:
     - Triangle
     - "Carr\xE9"
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "V\xE9hicules nautiques"
     words:
     - "Bateau \xE0 vapeur"
-    - Vedette
+    - "Bateau \xE0 moteur"
     - Radeau
     - Sous-marin
     themeIcon: {fileID: 0}

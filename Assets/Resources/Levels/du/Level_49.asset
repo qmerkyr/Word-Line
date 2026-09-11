@@ -30,19 +30,19 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Architektonische Fassadenelemente
     words:
-    - Gesims
+    - Gardinenstange
     - "S\xE4ule"
     - Pilaster
-    - Fronton
+    - Giebel
     themeIcon: {fileID: 0}
   - themeName: Architektonische Dachelemente
     words:
-    - Dachfirst
+    - Schlittschuh
     - Kuppel
     - Turmspitze
     - Mezzanin
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Zitrusfr\xFCchten"
+  - themeName: Zitrusfruchtarten
     words:
     - Pomelo
     - Limette

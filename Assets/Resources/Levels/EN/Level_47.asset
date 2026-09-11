@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 47
   themeGroup:
-  - themeName: Optical Observation Instruments
+  - themeName: Optical observation instruments
     words:
     - Binoculars
     - Microscope
     - Telescope
     - Periscope
     themeIcon: {fileID: 0}
-  - themeName: Types of Sporting Weapons
+  - themeName: Types of sports weapons
     words:
     - Foil
-    - "\xC9p\xE9e"
+    - Epee
     - Saber
-    - Bow
+    - Onion
     themeIcon: {fileID: 0}
   - themeName: Headwear
     words:
     - Beret
-    - Panama Hat
-    - Peaked Cap
+    - Panama hat
+    - Peaked cap
     - Sombrero
     themeIcon: {fileID: 0}
-  - themeName: Dairy Products
+  - themeName: Dairy products
     words:
     - Kefir
-    - Tvorog
+    - Cottage cheese
     - Ryazhenka
-    - Sour Cream
+    - Sour cream
     themeIcon: {fileID: 0}
-  - themeName: Spices and Herbs
+  - themeName: Spices and herbs
     words:
     - Cinnamon
-    - Clove
+    - Carnation
     - Vanilla
     - Saffron
     themeIcon: {fileID: 0}

@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 1
   themeGroup:
-  - themeName: "K\xFCchenger\xE4te"
+  - themeName: "K\xFCchenutensilien"
     words:
-    - Kochtopf
+    - Topf
     - Pfanne
     - Sieb
     - "Sch\xF6pfkelle"

@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_150
+  m_EditorClassIdentifier: 
+  levelID: 150
+  themeGroup:
+  - themeName: "Ber\xFChmte Ebenen"
+    words:
+    - Great Plains
+    - "Osteurop\xE4ische Ebene"
+    - Amazonastiefland
+    - Westsibirische Tiefebene
+    themeIcon: {fileID: 0}
+  - themeName: Kontinente
+    words:
+    - Europa
+    - Asien
+    - Afrika
+    - Australien
+    themeIcon: {fileID: 0}
+  - themeName: Klimazonen
+    words:
+    - Tropen
+    - "Gem\xE4\xDFigte Zone"
+    - Arktis
+    - "\xC4quator"
+    themeIcon: {fileID: 0}
+  - themeName: Naturzonen
+    words:
+    - Tundra
+    - Taiga
+    - Steppe
+    - "W\xFCste"
+    themeIcon: {fileID: 0}
+  - themeName: Salzseen
+    words:
+    - Totes Meer
+    - Kaspisches Meer
+    - "Gro\xDFer Salzsee"
+    - Elton-See
+    themeIcon: {fileID: 0}

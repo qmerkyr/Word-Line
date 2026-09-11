@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 60
   themeGroup:
-  - themeName: "Disciplines d'athl\xE9tisme (sauts)"
+  - themeName: "\xC9preuves de saut (athl\xE9tisme)"
     words:
-    - Saut en hauteur
-    - Saut en longueur
-    - "Saut \xE0 la perche"
-    - Triple saut
+    - Hauteur
+    - Longueur
+    - Perche
+    - Triple
     themeIcon: {fileID: 0}
-  - themeName: "Disciplines d'athl\xE9tisme (lancers)"
+  - themeName: "\xC9preuves de lancer (athl\xE9tisme)"
     words:
-    - Javelot
+    - Lance
     - Marteau
     - Disque
-    - Poids
+    - Noyau
     themeIcon: {fileID: 0}
   - themeName: "Vaisselle et accessoires \xE0 th\xE9"
     words:
     - "Th\xE9i\xE8re"
-    - Piala
-    - "Passoire \xE0 th\xE9"
+    - Bol piala
+    - Passoire
     - Sucrier
     themeIcon: {fileID: 0}
-  - themeName: "L\xE9gumes-racines"
+  - themeName: "L\xE9gumes-racines du potager"
     words:
     - Carotte
     - Betterave

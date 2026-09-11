@@ -23,9 +23,9 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Rassekatzen
     words:
-    - Sphynx-Katze
+    - Sphinx
     - Maine Coon
-    - Burma-Katze
+    - Myanmar
     - Serval
     themeIcon: {fileID: 0}
   - themeName: "Messger\xE4te"
@@ -35,7 +35,7 @@ MonoBehaviour:
     - Voltmeter
     - Anemometer
     themeIcon: {fileID: 0}
-  - themeName: Garderobenelemente
+  - themeName: Elemente der Garderobe
     words:
     - Weste
     - Sakko

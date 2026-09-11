@@ -21,7 +21,7 @@ MonoBehaviour:
     - Pfifferling
     - Hallimasch
     themeIcon: {fileID: 0}
-  - themeName: "Geb\xE4udekonstruktionselemente"
+  - themeName: "Bauelemente eines Geb\xE4udes"
     words:
     - Fundament
     - Dacheindeckung
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "B\xFChnenbeleuchtungstechnik"
     words:
     - Scheinwerfer
-    - Soffittenleuchte
+    - "B\xFChnenscheinwerfer"
     - Stroboskop
     - Laser
     themeIcon: {fileID: 0}

@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 23
   themeGroup:
-  - themeName: "Mammif\xE8res hibernants"
+  - themeName: "Mammif\xE8res qui hibernent"
     words:
     - Ours
     - Marmotte
     - "H\xE9risson"
     - Tamia
     themeIcon: {fileID: 0}
-  - themeName: "Mammif\xE8res qui font des r\xE9serves sans hiberner"
+  - themeName: "Mammif\xE8res qui font des provisions pour l'hiver sans hiberner"
     words:
     - "\xC9cureuil"
     - "Li\xE8vre"
     - Pika
     - Loup
     themeIcon: {fileID: 0}
-  - themeName: Meubles pour s'asseoir seul
+  - themeName: Meubles pour s'asseoir pour une personne
     words:
     - Tabouret
     - Fauteuil
@@ -38,9 +38,9 @@ MonoBehaviour:
   - themeName: "Meubles pour s'asseoir ou s'allonger \xE0 plusieurs"
     words:
     - "Canap\xE9"
-    - "M\xE9ridienne"
-    - Divan
-    - Sofa
+    - "Canap\xE9"
+    - Banquette
+    - "Canap\xE9"
     themeIcon: {fileID: 0}
   - themeName: "Fournitures scolaires d'\xE9criture"
     words:

@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 25
   themeGroup:
-  - themeName: Birds of Prey That Hunt by Day
+  - themeName: Birds of prey that hunt by day
     words:
     - Falcon
     - Hawk
-    - Golden Eagle
+    - Golden eagle
     - Kestrel
     themeIcon: {fileID: 0}
-  - themeName: Birds of Prey That Hunt by Night
+  - themeName: Birds of prey that hunt at night
     words:
-    - Eagle Owl
-    - Barn Owl
-    - Little Owl
-    - Tawny Owl
+    - Eagle owl
+    - Barn owl
+    - Little owl
+    - Tawny owl
     themeIcon: {fileID: 0}
-  - themeName: Spices from Dried Fruits or Seeds
+  - themeName: Spices made from dried fruits or seeds
     words:
     - Coriander
     - Cumin
     - Cardamom
     - Anise
     themeIcon: {fileID: 0}
-  - themeName: Spices from Dried Bark or Roots
+  - themeName: Spices made from dried bark or roots
     words:
     - Cinnamon
     - Ginger
     - Turmeric
     - Horseradish
     themeIcon: {fileID: 0}
-  - themeName: Cookware for Frying
+  - themeName: Frying kitchenware items
     words:
-    - Frying Pan
+    - Frying pan
     - Wok
-    - Saute Pan
-    - Roasting Pan
+    - Saute pan
+    - Brazier
     themeIcon: {fileID: 0}

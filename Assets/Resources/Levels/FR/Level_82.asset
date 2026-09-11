@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 82
   themeGroup:
-  - themeName: Devises des pays d'Europe
+  - themeName: Monnaies des pays d'Europe
     words:
     - Euro
-    - Couronne
+    - Cime
     - Franc
     - Forint
     themeIcon: {fileID: 0}
-  - themeName: Devises des pays d'Asie
+  - themeName: Monnaies des pays d'Asie
     words:
     - Yen
     - Yuan
@@ -33,7 +33,7 @@ MonoBehaviour:
     - Piston
     - Vilebrequin
     - Cylindre
-    - Soupape
+    - Valve
     themeIcon: {fileID: 0}
   - themeName: Composants de la transmission automobile
     words:

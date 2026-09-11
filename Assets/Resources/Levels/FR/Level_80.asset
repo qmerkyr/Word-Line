@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Python
     - Java
-    - Kotlin
+    - "\xCEle de Kotline"
     - Pascal
     themeIcon: {fileID: 0}
   - themeName: "Syst\xE8mes d'exploitation"
@@ -33,19 +33,19 @@ MonoBehaviour:
     - Espresso
     - Cappuccino
     - Latte
-    - "Caf\xE9 Raf"
+    - "Caf\xE9 raf"
     themeIcon: {fileID: 0}
-  - themeName: "Types de th\xE9s et de m\xE9langes"
+  - themeName: "Types de boissons et m\xE9langes de th\xE9"
     words:
     - Pu-erh
     - Oolong
     - Matcha
-    - "Karkad\xE9"
+    - "Th\xE9 d'hibiscus"
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments du m\xE9canisme du v\xE9lo"
+  - themeName: "\xC9l\xE9ments de la structure d'un v\xE9lo"
     words:
     - "P\xE9dale"
     - "Cha\xEEne"
-    - Moyeu
-    - Nipple
+    - Douille
+    - Valve
     themeIcon: {fileID: 0}

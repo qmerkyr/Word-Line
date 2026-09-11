@@ -21,7 +21,7 @@ MonoBehaviour:
     - Kontrabass
     - Bratsche
     themeIcon: {fileID: 0}
-  - themeName: Zupfinstrumente
+  - themeName: Gezupfte Saiteninstrumente
     words:
     - Balalaika
     - Harfe
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Messer
     - "Sch\xF6pfkelle"
     themeIcon: {fileID: 0}
-  - themeName: Landformen
+  - themeName: Geografische Landformen
     words:
     - Vulkan
     - Ebene

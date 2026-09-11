@@ -32,7 +32,7 @@ MonoBehaviour:
     words:
     - Hefter
     - "B\xFCroklammer"
-    - Kleber
+    - Klebstoff
     - Klebeband
     themeIcon: {fileID: 0}
   - themeName: "Zeitmessger\xE4te"
@@ -44,7 +44,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Arten von Kopfbedeckungen
     words:
-    - Barett
+    - "Baskenm\xFCtze"
     - "Schirmm\xFCtze"
     - Panamahut
     - Sombrero

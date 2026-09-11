@@ -28,7 +28,7 @@ MonoBehaviour:
     - Flamant rose
     - Hibou
     themeIcon: {fileID: 0}
-  - themeName: Devises mondiales
+  - themeName: Monnaies mondiales
     words:
     - Rouble
     - Dollar
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Genres d'\u0153uvres"
     words:
     - "Com\xE9die"
-    - Policier
+    - Roman policier
     - Science-fiction
     - "Trag\xE9die"
     themeIcon: {fileID: 0}

@@ -17,14 +17,14 @@ MonoBehaviour:
   - themeName: "Kr\xE4uter und Gew\xFCrze"
     words:
     - Zimt
-    - "Gew\xFCrznelke"
+    - Nelke
     - Vanille
     - Safran
     themeIcon: {fileID: 0}
   - themeName: Bauwerkzeuge
     words:
     - Hammer
-    - Schraubendreher
+    - Schraubenzieher
     - Hobel
     - Stechbeitel
     themeIcon: {fileID: 0}
@@ -35,14 +35,14 @@ MonoBehaviour:
     - Asteroid
     - Nebel
     themeIcon: {fileID: 0}
-  - themeName: Theaterberufe
+  - themeName: Berufe im Theater
     words:
     - Schauspieler
     - Regisseur
     - Maskenbildner
     - Souffleur
     themeIcon: {fileID: 0}
-  - themeName: Arten von Schuhen
+  - themeName: Schuharten
     words:
     - Turnschuhe
     - Stiefel

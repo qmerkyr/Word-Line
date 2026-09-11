@@ -17,7 +17,7 @@ MonoBehaviour:
   - themeName: "Herbes et \xE9pices"
     words:
     - Cannelle
-    - Clou de girofle
+    - "\u0152illet"
     - Vanille
     - Safran
     themeIcon: {fileID: 0}

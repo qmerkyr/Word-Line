@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 58
   themeGroup:
-  - themeName: Mountain Ranges of Europe
+  - themeName: Mountain systems of Europe
     words:
     - Alps
     - Pyrenees
     - Carpathians
     - Apennines
     themeIcon: {fileID: 0}
-  - themeName: Mountain Ranges of Asia
+  - themeName: Mountain systems of Asia
     words:
     - Himalayas
     - Pamir
     - Tian Shan
     - Altai
     themeIcon: {fileID: 0}
-  - themeName: Household Lighting Fixtures
+  - themeName: Household lighting fixtures
     words:
-    - Floor Lamp
-    - Wall Sconce
+    - Floor lamp
+    - Wall lamp
     - Chandelier
     - Lamp
     themeIcon: {fileID: 0}
-  - themeName: Computer Case Components
+  - themeName: Computer case components
     words:
     - Processor
-    - Graphics Card
-    - Cooler
-    - Motherboard
+    - Graphics card
+    - Water cooler
+    - Oregano
     themeIcon: {fileID: 0}
-  - themeName: Main Structural Parts of a Tree
+  - themeName: Main structural parts of a tree
     words:
     - Bark
     - Root
-    - Crown
+    - Treetop
     - Trunk
     themeIcon: {fileID: 0}

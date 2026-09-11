@@ -17,8 +17,8 @@ MonoBehaviour:
   - themeName: "S\xFC\xDFigkeiten und Desserts"
     words:
     - Schokolade
-    - Fruchtgelee
-    - Marshmallow
+    - Fruchtgummi
+    - Zefir
     - Karamell
     themeIcon: {fileID: 0}
   - themeName: Hunderassegruppen
@@ -28,21 +28,21 @@ MonoBehaviour:
     - Dackel
     - Dogge
     themeIcon: {fileID: 0}
-  - themeName: "Messger\xE4te f\xFCr physikalische Gr\xF6\xDFen"
+  - themeName: "Ger\xE4te zur Messung physikalischer Gr\xF6\xDFen"
     words:
     - Thermometer
     - Waage
     - Lineal
     - Barometer
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Sanit\xE4ranlagen"
+  - themeName: "Arten von Sanit\xE4rausstattung"
     words:
     - Waschbecken
     - Mischbatterie
-    - WC
+    - Toilette
     - Badewanne
     themeIcon: {fileID: 0}
-  - themeName: Theaterberufe
+  - themeName: Berufe im Theater
     words:
     - Schauspieler
     - Regisseur

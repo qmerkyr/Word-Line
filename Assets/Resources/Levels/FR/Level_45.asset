@@ -21,7 +21,7 @@ MonoBehaviour:
     - "Op\xE9rette"
     - "Com\xE9die musicale"
     themeIcon: {fileID: 0}
-  - themeName: "L\xE9gumes-racines"
+  - themeName: "L\xE9gumes-racines du potager"
     words:
     - Betterave
     - Navet
@@ -30,9 +30,9 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Types de chaussures d'hiver
     words:
-    - Bottes de feutre
-    - "Bottes fourr\xE9es"
-    - "Bottes matelass\xE9es"
+    - Bottes en feutre
+    - Bottes en fourrure
+    - Bottes de neige
     - Uggs
     themeIcon: {fileID: 0}
   - themeName: Machines agricoles
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Paysage
     - Portrait
     - Nature morte
-    - Marine
+    - Marina
     themeIcon: {fileID: 0}

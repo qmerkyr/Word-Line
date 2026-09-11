@@ -23,16 +23,16 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Accessories
     words:
-    - Necktie
+    - Tie
     - Belt
     - Scarf
     - Gloves
     themeIcon: {fileID: 0}
-  - themeName: Types of Transport
+  - themeName: Types of transport
     words:
     - Tram
     - Helicopter
-    - Motor Ship
+    - Motor ship
     - Bicycle
     themeIcon: {fileID: 0}
   - themeName: Flowers
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Chamomile
     - Dandelion
     themeIcon: {fileID: 0}
-  - themeName: Construction Tools
+  - themeName: Construction tools
     words:
     - Hammer
     - Screwdriver

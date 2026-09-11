@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Noisette
     - Amande
-    - Cajou
+    - Noix de cajou
     - Pistache
     themeIcon: {fileID: 0}
   - themeName: Fleurs de jardin
@@ -32,20 +32,20 @@ MonoBehaviour:
     words:
     - "P\xE9dale"
     - "Cha\xEEne"
-    - Rayon
-    - Nipple
+    - "Aiguille \xE0 tricoter"
+    - Valve
     themeIcon: {fileID: 0}
-  - themeName: Accessoires de couture
+  - themeName: Fournitures de couture
     words:
     - "D\xE9 \xE0 coudre"
-    - Fil
+    - "Fil \xE0 coudre"
     - Aiguille
     - "\xC9pingle"
     themeIcon: {fileID: 0}
-  - themeName: Types de croissants et viennoiseries
+  - themeName: Types de croissants et de viennoiseries
     words:
-    - "Brioche sucr\xE9e"
+    - Brioche
     - Vatrouchka
+    - Donut
     - Beignet
-    - Beignet moelleux
     themeIcon: {fileID: 0}

@@ -16,16 +16,16 @@ MonoBehaviour:
   themeGroup:
   - themeName: Schulbedarf
     words:
-    - Schulheft
+    - Heft
     - "Federm\xE4ppchen"
     - Zirkel
-    - Spitzer
+    - Anspitzer
     themeIcon: {fileID: 0}
   - themeName: Meeresbewohner
     words:
     - Delfin
-    - Krake
-    - Kalmar
+    - Oktopus
+    - Tintenfisch
     - Qualle
     themeIcon: {fileID: 0}
   - themeName: "Optik und Ger\xE4te"
@@ -38,11 +38,11 @@ MonoBehaviour:
   - themeName: "S\xFC\xDFwaren"
     words:
     - Eclair
-    - Krapfen
-    - Fruchtgelee
-    - Marshmallow
+    - Donut
+    - Fruchtgummi
+    - Zefir
     themeIcon: {fileID: 0}
-  - themeName: Arten von Brennstoffen
+  - themeName: Brennstoffarten
     words:
     - Benzin
     - Torf

@@ -18,13 +18,13 @@ MonoBehaviour:
     words:
     - Reine
     - Tour
-    - Fou
-    - Cavalier
+    - "\xC9l\xE9phant"
+    - Cheval
     themeIcon: {fileID: 0}
-  - themeName: "Couleurs de cartes \xE0 jouer"
+  - themeName: Couleurs de cartes
     words:
     - Pique
-    - "C\u0153ur"
+    - Vers
     - Carreau
     - "Tr\xE8fle"
     themeIcon: {fileID: 0}
@@ -40,9 +40,9 @@ MonoBehaviour:
     - "Phon\xE9tique"
     - Syntaxe
     - Morphologie
-    - Lexicologie
+    - Vocabulaire
     themeIcon: {fileID: 0}
-  - themeName: Articles de linge de lit
+  - themeName: Articles de literie
     words:
     - Drap
     - Housse de couette

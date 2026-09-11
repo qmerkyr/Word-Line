@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 97
   themeGroup:
-  - themeName: High-Level Programming Languages
+  - themeName: High-level programming languages
     words:
     - Python
     - Java
-    - Kotlin
+    - Kotlin Island
     - Pascal
     themeIcon: {fileID: 0}
-  - themeName: Operating Systems for Computers and Mobile Devices
+  - themeName: Operating systems for computers and mobile devices
     words:
     - Linux
     - Windows
     - Android
     - Solaris
     themeIcon: {fileID: 0}
-  - themeName: Traditional Japanese Dishes
+  - themeName: Traditional Japanese dishes
     words:
     - Ramen
     - Sushi
     - Tempura
     - Takoyaki
     themeIcon: {fileID: 0}
-  - themeName: Traditional Mexican Dishes
+  - themeName: Traditional Mexican dishes
     words:
     - Taco
     - Burrito
     - Guacamole
     - Quesadilla
     themeIcon: {fileID: 0}
-  - themeName: Bicycle Mechanism Elements
+  - themeName: Elements of bicycle construction
     words:
     - Pedal
     - Chain
-    - Hub
-    - Nipple
+    - Bushing
+    - Valve
     themeIcon: {fileID: 0}

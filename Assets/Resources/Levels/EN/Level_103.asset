@@ -35,7 +35,7 @@ MonoBehaviour:
     - Shirt
     - Sweater
     themeIcon: {fileID: 0}
-  - themeName: Space Objects
+  - themeName: Space objects
     words:
     - Comet
     - Asteroid

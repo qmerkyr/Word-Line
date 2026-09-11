@@ -16,7 +16,7 @@ MonoBehaviour:
   themeGroup:
   - themeName: Fensterelemente
     words:
-    - Fensterbank
+    - Fensterbrett
     - Isolierglasfenster
     - Rahmen
     - Gardinenstange
@@ -24,7 +24,7 @@ MonoBehaviour:
   - themeName: "Kr\xE4uter und Gew\xFCrze"
     words:
     - Zimt
-    - "Gew\xFCrznelke"
+    - Nelke
     - Vanille
     - Pfeffer
     themeIcon: {fileID: 0}
@@ -35,10 +35,10 @@ MonoBehaviour:
     - Fuchs
     - Wildschwein
     themeIcon: {fileID: 0}
-  - themeName: Schlaginstrumente
+  - themeName: Musikalische Schlaginstrumente
     words:
     - Trommel
-    - Schellentrommel
+    - Tamburin
     - Becken
     - Xylophon
     themeIcon: {fileID: 0}

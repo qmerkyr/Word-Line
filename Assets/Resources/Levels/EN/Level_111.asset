@@ -17,35 +17,35 @@ MonoBehaviour:
   - themeName: Vegetables
     words:
     - Zucchini
-    - Beetroot
+    - Beet
     - Carrot
     - Cucumber
     themeIcon: {fileID: 0}
-  - themeName: Musical Instruments
+  - themeName: Musical instruments
     words:
     - Drum
     - Flute
     - Violin
     - Piano
     themeIcon: {fileID: 0}
-  - themeName: Types of Outerwear
+  - themeName: Types of riding apparel
     words:
     - Coat
     - Jacket
     - Sweater
     - Raincoat
     themeIcon: {fileID: 0}
-  - themeName: Weather Phenomena
+  - themeName: Weather phenomena
     words:
     - Rainbow
     - Hurricane
     - Fog
-    - Blizzard
+    - Snowstorm
     themeIcon: {fileID: 0}
-  - themeName: Furniture Items
+  - themeName: Furniture items
     words:
     - Stool
     - Sofa
-    - Wardrobe
+    - Cabinet
     - Bed
     themeIcon: {fileID: 0}

@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Noisette
     - Amande
-    - Cajou
+    - Noix de cajou
     - Pistache
     themeIcon: {fileID: 0}
   - themeName: Fleurs de jardin
@@ -32,17 +32,17 @@ MonoBehaviour:
     words:
     - "P\xE9dale"
     - "Cha\xEEne"
-    - Rayon
-    - Nipple
+    - "Aiguille \xE0 tricoter"
+    - Valve
     themeIcon: {fileID: 0}
-  - themeName: Accessoires de couture
+  - themeName: Fournitures de couture
     words:
     - "D\xE9 \xE0 coudre"
     - Aiguille
     - "\xC9pingle"
-    - Fil
+    - "Fil \xE0 coudre"
     themeIcon: {fileID: 0}
-  - themeName: Navires de guerre
+  - themeName: Navires de mer
     words:
     - "Cuirass\xE9"
     - "Fr\xE9gate"

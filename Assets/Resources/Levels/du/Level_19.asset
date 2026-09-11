@@ -24,9 +24,9 @@ MonoBehaviour:
   - themeName: "S\xFC\xDFwaren"
     words:
     - Eclair
-    - Krapfen
-    - Fruchtgelee
-    - Marshmallow
+    - Donut
+    - Fruchtgummi
+    - Zefir
     themeIcon: {fileID: 0}
   - themeName: Elemente der Oberbekleidung
     words:
@@ -35,7 +35,7 @@ MonoBehaviour:
     - Manschette
     - Tasche
     themeIcon: {fileID: 0}
-  - themeName: Baustoffgemische
+  - themeName: Baumischungen
     words:
     - Zement
     - Putz
@@ -44,8 +44,8 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Meeresbewohner
     words:
-    - Krake
-    - Kalmar
+    - Oktopus
+    - Tintenfisch
     - Delfin
     - Qualle
     themeIcon: {fileID: 0}

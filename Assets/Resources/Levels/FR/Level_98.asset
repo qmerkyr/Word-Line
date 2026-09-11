@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 98
   themeGroup:
-  - themeName: Volcans du monde
+  - themeName: Volcans de la Terre
     words:
     - "V\xE9suve"
     - Etna
@@ -33,18 +33,18 @@ MonoBehaviour:
     - Espresso
     - Cappuccino
     - Latte
-    - "Caf\xE9 Raf"
+    - "Caf\xE9 raf"
     themeIcon: {fileID: 0}
-  - themeName: "Types de th\xE9s et de m\xE9langes"
+  - themeName: "Types de boissons et m\xE9langes de th\xE9"
     words:
     - Pu-erh
     - Oolong
     - Matcha
-    - "Karkad\xE9"
+    - "Th\xE9 d'hibiscus"
     themeIcon: {fileID: 0}
-  - themeName: Articles de bureau pour agrafer et perforer
+  - themeName: Fournitures de bureau pour agrafer et perforer
     words:
-    - Relieur
+    - Classeur
     - Trombone
     - Taille-crayon
     - Perforatrice

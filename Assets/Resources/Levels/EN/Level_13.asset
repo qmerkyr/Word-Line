@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 13
   themeGroup:
-  - themeName: Shrub Berries
+  - themeName: Berries of shrubs
     words:
     - Currant
     - Gooseberry
     - Raspberry
     - Blackberry
     themeIcon: {fileID: 0}
-  - themeName: Wild Forest Berries
+  - themeName: Wild forest berries
     words:
     - Lingonberry
     - Blueberry
     - Cranberry
     - Cloudberry
     themeIcon: {fileID: 0}
-  - themeName: Types of Headwear
+  - themeName: Types of headwear
     words:
     - Beret
-    - Panama Hat
-    - Peaked Cap
+    - Panama hat
+    - Peaked cap
     - Sombrero
     themeIcon: {fileID: 0}
-  - themeName: Carpentry Tools
+  - themeName: Carpentry tools
     words:
-    - Hand Plane
+    - Hand plane
     - Chisel
-    - Mortise Chisel
+    - Chisel
     - Pliers
     themeIcon: {fileID: 0}
-  - themeName: Astronomical Instruments
+  - themeName: Astronomical instruments
     words:
     - Telescope
     - Sextant

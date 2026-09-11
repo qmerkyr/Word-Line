@@ -23,9 +23,9 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Chats de race
     words:
-    - Sphynx
+    - Sphinx
     - Maine Coon
-    - Burmese
+    - Birmanie
     - Serval
     themeIcon: {fileID: 0}
   - themeName: Instruments de mesure

@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 54
   themeGroup:
-  - themeName: "S\xE4ugetiere Afrikas"
+  - themeName: "S\xE4ugetiere der afrikanischen Fauna"
     words:
     - Zebra
     - Nilpferd
     - "Hy\xE4ne"
     - "Erdm\xE4nnchen"
     themeIcon: {fileID: 0}
-  - themeName: "S\xE4ugetiere Australiens"
+  - themeName: "S\xE4ugetiere der australischen Fauna"
     words:
     - "K\xE4nguru"
     - Koala
     - Wombat
     - Schnabeltier
     themeIcon: {fileID: 0}
-  - themeName: Buchbindungselemente
+  - themeName: Elemente des Bucheinbands
     words:
     - "Buchr\xFCcken"
-    - Vorsatzblatt
-    - Titelseite
+    - Vorsatzpapier
+    - Titel
     - Schutzumschlag
     themeIcon: {fileID: 0}
   - themeName: Teile eines Streichinstruments
     words:
-    - Geigenbogen
-    - Wirbel
-    - Griffbrett
+    - Bogen
+    - Stimmwirbel
+    - Geier
     - Kinnhalter
     themeIcon: {fileID: 0}
   - themeName: Arten von Portionsdesserts
     words:
     - Tiramisu
-    - Cheesecake
+    - "K\xE4sekuchen"
     - "Souffl\xE9"
     - Mousse
     themeIcon: {fileID: 0}

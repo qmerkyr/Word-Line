@@ -28,24 +28,24 @@ MonoBehaviour:
     - Mars
     - Volcano
     themeIcon: {fileID: 0}
-  - themeName: Nightshade Vegetables
+  - themeName: Nightshade family vegetable crops
     words:
     - Tomato
     - Eggplant
     - Potato
     - Pepper
     themeIcon: {fileID: 0}
-  - themeName: Cucurbit Vegetables
+  - themeName: Cucurbit family vegetable crops
     words:
     - Cucumber
     - Zucchini
     - Pumpkin
-    - Pattypan Squash
+    - Pattypan squash
     themeIcon: {fileID: 0}
-  - themeName: Types of Gymnastics Equipment
+  - themeName: Types of gymnastics equipment
     words:
-    - Parallel Bars
-    - Balance Beam
+    - Parallel bars
+    - Log
     - Rings
-    - Horizontal Bar
+    - Horizontal bar
     themeIcon: {fileID: 0}

@@ -21,7 +21,7 @@ MonoBehaviour:
     - "Velours c\xF4tel\xE9"
     - Tricot
     themeIcon: {fileID: 0}
-  - themeName: Navires de guerre
+  - themeName: Navires de mer
     words:
     - "Cuirass\xE9"
     - "Fr\xE9gate"
@@ -35,17 +35,17 @@ MonoBehaviour:
     - "\xC9pinard"
     - Oseille
     themeIcon: {fileID: 0}
-  - themeName: Surfaces et terrains de sport
+  - themeName: "Rev\xEAtements et terrains de sport"
     words:
     - Court
     - Tatami
     - Ring
     - Piste
     themeIcon: {fileID: 0}
-  - themeName: "Syst\xE8mes d'\xE9criture et symboles anciens"
+  - themeName: "\xC9critures et signes anciens"
     words:
     - "Hi\xE9roglyphe"
     - Rune
     - Pictogramme
-    - "Cun\xE9iforme"
+    - "\xC9criture cun\xE9iforme"
     themeIcon: {fileID: 0}

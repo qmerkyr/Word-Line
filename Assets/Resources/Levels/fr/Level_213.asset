@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_213
+  m_EditorClassIdentifier: 
+  levelID: 213
+  themeGroup:
+  - themeName: Organisations mondiales
+    words:
+    - ONU
+    - UNESCO
+    - OMS
+    - Croix-Rouge
+    themeIcon: {fileID: 0}
+  - themeName: "Universit\xE9s c\xE9l\xE8bres"
+    words:
+    - Oxford
+    - Harvard
+    - Cambridge
+    - "Universit\xE9 d'\xC9tat de Moscou"
+    themeIcon: {fileID: 0}
+  - themeName: "Cat\xE9gories du prix Nobel"
+    words:
+    - Physique
+    - Chimie
+    - "Litt\xE9rature"
+    - "M\xE9decine"
+    themeIcon: {fileID: 0}
+  - themeName: Artisanats populaires
+    words:
+    - Poterie
+    - Forge
+    - Tissage
+    - Sculpture sur bois
+    themeIcon: {fileID: 0}
+  - themeName: Routes commerciales anciennes
+    words:
+    - Route de la soie
+    - Route de l'ambre
+    - "Route des \xE9pices"
+    - "Route des Var\xE8gues aux Grecs"
+    themeIcon: {fileID: 0}

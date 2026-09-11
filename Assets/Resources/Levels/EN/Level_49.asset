@@ -28,21 +28,21 @@ MonoBehaviour:
     - Torr
     - Atmosphere
     themeIcon: {fileID: 0}
-  - themeName: "Architectural Fa\xE7ade Elements"
+  - themeName: Facade architectural elements
     words:
-    - Cornice
+    - Curtain rod
     - Column
     - Pilaster
     - Pediment
     themeIcon: {fileID: 0}
-  - themeName: Architectural Roof Elements
+  - themeName: Roof architectural elements
     words:
-    - Ridge
+    - Ice skate
     - Dome
     - Spire
     - Mezzanine
     themeIcon: {fileID: 0}
-  - themeName: Types of Citrus Fruits
+  - themeName: Types of citrus fruits
     words:
     - Pomelo
     - Lime

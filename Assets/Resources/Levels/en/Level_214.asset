@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_214
+  m_EditorClassIdentifier: 
+  levelID: 214
+  themeGroup:
+  - themeName: Symbols of peace
+    words:
+    - Dove of peace
+    - Olive branch
+    - Rainbow
+    - White flag
+    themeIcon: {fileID: 0}
+  - themeName: Historical Means of Transportation
+    words:
+    - Carriage
+    - Stagecoach
+    - Steam locomotive
+    - Draisine
+    themeIcon: {fileID: 0}
+  - themeName: Old Russian units of measurement
+    words:
+    - Arshin
+    - Verst
+    - Sazhen
+    - Pood
+    themeIcon: {fileID: 0}
+  - themeName: Historical Currency Units
+    words:
+    - Thaler
+    - Ducat
+    - Florin
+    - Guilder
+    themeIcon: {fileID: 0}
+  - themeName: Historical Writing Implements
+    words:
+    - Feather
+    - Inkwell
+    - Scroll
+    - Seal
+    themeIcon: {fileID: 0}

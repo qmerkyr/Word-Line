@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 61
   themeGroup:
-  - themeName: Ustensiles de cuisine pour frire et cuire au four
+  - themeName: Ustensiles de cuisine pour frire et cuire
     words:
     - "Po\xEAle"
-    - Plaque de cuisson
+    - Plaque de four
     - Sauteuse
-    - Moule
+    - Forme
     themeIcon: {fileID: 0}
-  - themeName: Sports de ballon
+  - themeName: Types de sports de balle
     words:
     - Volleyball
     - Basketball

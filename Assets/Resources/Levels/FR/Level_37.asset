@@ -17,7 +17,7 @@ MonoBehaviour:
   - themeName: Liants de construction
     words:
     - Ciment
-    - Gypse
+    - "Pl\xE2tre"
     - "Alb\xE2tre"
     - Chaux
     themeIcon: {fileID: 0}
@@ -25,10 +25,10 @@ MonoBehaviour:
     words:
     - Sable
     - Gravier
-    - Gravillon
+    - Gravier
     - "Argile expans\xE9e"
     themeIcon: {fileID: 0}
-  - themeName: "Grands f\xE9lins"
+  - themeName: "Grands f\xE9lins pr\xE9dateurs"
     words:
     - Tigre
     - "Gu\xE9pard"
@@ -37,12 +37,12 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Types de chaussures d'hiver
     words:
-    - Bottes de feutre
-    - "Bottes fourr\xE9es"
-    - "Bottes matelass\xE9es"
+    - Bottes en feutre
+    - Bottes en fourrure
+    - Bottes de neige
     - Uggs
     themeIcon: {fileID: 0}
-  - themeName: "Cr\xE8mes et gla\xE7ages p\xE2tissiers"
+  - themeName: "Cr\xE8mes p\xE2tissi\xE8res et gla\xE7ages"
     words:
     - Ganache
     - Fondant

@@ -14,32 +14,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 119
   themeGroup:
-  - themeName: Saltwater Fish
+  - themeName: Sea fish
     words:
     - Mackerel
     - Flounder
     - Tuna
     - Halibut
     themeIcon: {fileID: 0}
-  - themeName: Freshwater Fish
+  - themeName: Freshwater fish
     words:
-    - Crucian Carp
+    - Crucian carp
     - Zander
     - Pike
     - Burbot
     themeIcon: {fileID: 0}
-  - themeName: Sports Equipment
+  - themeName: Sports equipment
     words:
     - Dumbbell
-    - Jump Rope
+    - Jump rope
     - Racket
     - Barbell
     themeIcon: {fileID: 0}
-  - themeName: Weather Phenomena
+  - themeName: Weather phenomena
     words:
     - Hurricane
     - Rainbow
-    - Blizzard
+    - Snowstorm
     - Fog
     themeIcon: {fileID: 0}
   - themeName: Professions

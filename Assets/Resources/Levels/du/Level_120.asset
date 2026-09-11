@@ -28,7 +28,7 @@ MonoBehaviour:
     - Ukulele
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: Geometrische Formen
+  - themeName: Geometrische Figuren
     words:
     - Trapez
     - Quadrat
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Kommode
     - Sofa
     themeIcon: {fileID: 0}
-  - themeName: Arten von Niederschlag
+  - themeName: Niederschlagsarten
     words:
     - Nieselregen
     - Hagel

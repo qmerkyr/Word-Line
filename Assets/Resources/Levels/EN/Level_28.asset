@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 28
   themeGroup:
-  - themeName: Berries Growing on Shrubs and Trees
+  - themeName: Berries growing on shrubs and trees
     words:
     - Rowan
-    - Sea Buckthorn
-    - Bird Cherry
+    - Sea buckthorn
+    - Bird cherry
     - Viburnum
     themeIcon: {fileID: 0}
-  - themeName: Berries Growing Low on Herbaceous Plants
+  - themeName: Berries growing close to the ground on herbaceous plants
     words:
     - Cranberry
     - Lingonberry
     - Wild Strawberry
     - Cloudberry
     themeIcon: {fileID: 0}
-  - themeName: Bowed String Instruments
+  - themeName: Bowed string instruments
     words:
     - Violin
     - Cello
     - Viola
-    - Double Bass
+    - Double bass
     themeIcon: {fileID: 0}
-  - themeName: Plucked String Instruments
+  - themeName: Plucked string instruments
     words:
     - Balalaika
     - Harp
     - Gusli
     - Mandolin
     themeIcon: {fileID: 0}
-  - themeName: Plumbing Fixture Elements
+  - themeName: Plumbing elements
     words:
-    - Faucet
+    - Mixer tap
     - Siphon
     - Sink
-    - Washstand
+    - Washbasin
     themeIcon: {fileID: 0}

@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Vesuv
     - "\xC4tna"
-    - Fudschijama
+    - Fuji
     - Krakatau
     themeIcon: {fileID: 0}
   - themeName: Berggipfel
@@ -44,8 +44,8 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Arten von B\xFCrospitzern und Klammern"
     words:
-    - "Bindeger\xE4t"
+    - Ordner
     - "B\xFCroklammer"
-    - Spitzer
+    - Anspitzer
     - Locher
     themeIcon: {fileID: 0}

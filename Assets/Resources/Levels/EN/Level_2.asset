@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 2
   themeGroup:
-  - themeName: Space Objects
+  - themeName: Space objects
     words:
     - Comet
     - Asteroid
     - Galaxy
-    - Nebula
+    - Meteorite
     themeIcon: {fileID: 0}
   - themeName: Fruits
     words:
@@ -28,10 +28,10 @@ MonoBehaviour:
     - Orange
     - Peach
     themeIcon: {fileID: 0}
-  - themeName: Furniture Items
+  - themeName: Furniture items
     words:
     - Sofa
-    - Wardrobe
+    - Cabinet
     - Bed
     - Stool
     themeIcon: {fileID: 0}
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Architect
     - Plumber
     themeIcon: {fileID: 0}
-  - themeName: Geometric Shapes
+  - themeName: Geometric shapes
     words:
     - Square
     - Triangle

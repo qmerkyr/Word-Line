@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 56
   themeGroup:
-  - themeName: Constellations of the Northern Hemisphere
+  - themeName: Constellations of the northern hemisphere
     words:
     - Cassiopeia
     - Andromeda
     - Pegasus
-    - Draco
+    - Dragon
     themeIcon: {fileID: 0}
   - themeName: Zodiac Constellations
     words:
     - Taurus
-    - Scorpio
+    - Scorpion
     - Aquarius
-    - Gemini
+    - Twins
     themeIcon: {fileID: 0}
   - themeName: Instruments for Measuring Physical Quantities
     words:
@@ -35,17 +35,17 @@ MonoBehaviour:
     - Thermometer
     - Hygrometer
     themeIcon: {fileID: 0}
-  - themeName: Small Office Supplies
+  - themeName: Office stationery items
     words:
-    - Paperclip
+    - Paper clip
     - Notebook
     - Folder
     - Organizer
     themeIcon: {fileID: 0}
-  - themeName: Types of Bags and Wearable Accessories
+  - themeName: Types of bags and wearable accessories
     words:
     - Backpack
-    - Clutch Bag
-    - Tote Bag
+    - Clutch bag
+    - Tote bag
     - Reticule
     themeIcon: {fileID: 0}

@@ -21,26 +21,26 @@ MonoBehaviour:
     - Chevalet
     - Palette
     themeIcon: {fileID: 0}
-  - themeName: "Mammif\xE8res pr\xE9dateurs"
+  - themeName: "Mammif\xE8res carnivores"
     words:
     - "Gu\xE9pard"
     - "Panth\xE8re"
     - Jaguar
     - Puma
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de linge de lit"
+  - themeName: "\xC9l\xE9ments du linge de lit"
     words:
     - Drap
     - Housse de couette
     - Taie d'oreiller
     - "Prot\xE8ge-matelas"
     themeIcon: {fileID: 0}
-  - themeName: Types de cartes
+  - themeName: "Cartes g\xE9ographiques"
     words:
-    - Carte muette
-    - Carte physique
-    - Carte topographique
-    - Carte politique
+    - Contour
+    - Physique
+    - Topographique
+    - Politique
     themeIcon: {fileID: 0}
   - themeName: Produits laitiers
     words:

@@ -16,15 +16,15 @@ MonoBehaviour:
   themeGroup:
   - themeName: Gussformen und Schokoladensorten
     words:
-    - Zartbitter
-    - Vollmilch
+    - Bitter
+    - Milchig
     - "Wei\xDF"
-    - Luftschokolade
+    - "Por\xF6s"
     themeIcon: {fileID: 0}
   - themeName: Arten von Karamell und Bonbons
     words:
     - Lutscher
-    - Toffee
+    - Schwertlilie
     - "Tr\xFCffel"
     - Krokant
     themeIcon: {fileID: 0}
@@ -44,7 +44,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "B\xFChnenbeleuchtungsausr\xFCstung"
     words:
-    - Soffittenleuchte
+    - "B\xFChnenscheinwerfer"
     - Scheinwerfer
     - Stroboskop
     - Laser

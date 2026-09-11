@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 57
   themeGroup:
-  - themeName: French Pastries
+  - themeName: French pastries
     words:
     - Profiteroles
     - Macaron
     - Brioche
-    - "\xC9clair"
+    - Eclair
     themeIcon: {fileID: 0}
-  - themeName: American Sweet Pastries
+  - themeName: American sweet pastries
     words:
     - Brownie
     - Donut
     - Muffin
     - Pancake
     themeIcon: {fileID: 0}
-  - themeName: Types of Nautical Knots
+  - themeName: Types of nautical knots
     words:
-    - Figure-Eight Knot
+    - Figure eight
     - Bowline
-    - Sheet Bend
-    - Reef Knot
+    - Spade
+    - Straight
     themeIcon: {fileID: 0}
-  - themeName: Anatomical Parts of a Flower
+  - themeName: Anatomical parts of a flower
     words:
-    - Pistil
+    - Pestle
     - Stamen
     - Petal
     - Sepal
     themeIcon: {fileID: 0}
-  - themeName: Award and Officiating Items
+  - themeName: Award and referee paraphernalia
     words:
     - Whistle
     - Trophy

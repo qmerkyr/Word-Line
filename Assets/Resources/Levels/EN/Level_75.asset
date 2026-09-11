@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 75
   themeGroup:
-  - themeName: Molds and Types of Chocolate
+  - themeName: Chocolate molds and types
     words:
-    - Dark
-    - Milk
+    - Bitter
+    - Milky
     - White
-    - Aerated
+    - Porous
     themeIcon: {fileID: 0}
-  - themeName: Types of Caramel and Candy
+  - themeName: Types of caramel and candy
     words:
     - Lollipop
-    - Toffee
+    - Iris
     - Truffle
-    - Nut Brittle
+    - Nut brittle
     themeIcon: {fileID: 0}
-  - themeName: Sailing Rig Elements
+  - themeName: Elements of sailing rigging
     words:
-    - Ship's Wheel
+    - Ship's wheel
     - Mast
     - Yard
     - Bowsprit
     themeIcon: {fileID: 0}
   - themeName: Measuring Tools
     words:
-    - Tape Measure
+    - Tape measure
     - Caliper
     - Micrometer
     - Level
     themeIcon: {fileID: 0}
-  - themeName: Stage Lighting Equipment
+  - themeName: Stage lighting equipment
     words:
-    - Border Light
+    - Stage light
     - Spotlight
-    - Strobe Light
+    - Stroboscope
     - Laser
     themeIcon: {fileID: 0}

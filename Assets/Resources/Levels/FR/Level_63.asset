@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Genres cin\xE9matographiques"
     words:
     - "Com\xE9die"
-    - Policier
+    - Roman policier
     - Film d'action
     - Western
     themeIcon: {fileID: 0}

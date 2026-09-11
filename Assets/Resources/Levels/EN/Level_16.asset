@@ -25,24 +25,24 @@ MonoBehaviour:
     words:
     - Trombone
     - Tuba
-    - French Horn
+    - French horn
     - Trumpet
     themeIcon: {fileID: 0}
-  - themeName: Citrus Fruits
+  - themeName: Citrus fruits
     words:
     - Pomelo
     - Lime
     - Grapefruit
     - Kumquat
     themeIcon: {fileID: 0}
-  - themeName: Heating Appliances
+  - themeName: Heating appliances
     words:
     - Radiator
-    - Convector
+    - Convector heater
     - Fireplace
-    - Fan Heater
+    - Heater
     themeIcon: {fileID: 0}
-  - themeName: Ground Public Transport
+  - themeName: Ground public transport
     words:
     - Tram
     - Trolleybus

@@ -19,7 +19,7 @@ MonoBehaviour:
     - "Com\xE8te"
     - "Ast\xE9ro\xEFde"
     - Galaxie
-    - "N\xE9buleuse"
+    - "M\xE9t\xE9orite"
     themeIcon: {fileID: 0}
   - themeName: Fruits
     words:
@@ -35,14 +35,14 @@ MonoBehaviour:
     - Lit
     - Tabouret
     themeIcon: {fileID: 0}
-  - themeName: Professions
+  - themeName: "M\xE9tiers"
     words:
     - "M\xE9decin"
     - Pompier
     - Architecte
     - Plombier
     themeIcon: {fileID: 0}
-  - themeName: "Formes g\xE9om\xE9triques"
+  - themeName: "Figures g\xE9om\xE9triques"
     words:
     - "Carr\xE9"
     - Triangle

@@ -19,33 +19,33 @@ MonoBehaviour:
     - Falcon
     - Hawk
     - Eagle
-    - Golden Eagle
+    - Golden eagle
     themeIcon: {fileID: 0}
-  - themeName: Nocturnal Birds of Prey
+  - themeName: Nocturnal birds of prey
     words:
     - Owl
-    - Eagle Owl
-    - Barn Owl
-    - Little Owl
+    - Eagle owl
+    - Barn owl
+    - Little owl
     themeIcon: {fileID: 0}
-  - themeName: Currencies of European Countries
+  - themeName: Currencies of European countries
     words:
     - Euro
-    - Krona
+    - Treetop
     - Franc
     - Forint
     themeIcon: {fileID: 0}
-  - themeName: Currencies of Asian Countries
+  - themeName: Currencies of Asian countries
     words:
     - Yen
     - Yuan
     - Won
     - Rupee
     themeIcon: {fileID: 0}
-  - themeName: Types of Gymnastics Equipment
+  - themeName: Types of gymnastics equipment
     words:
-    - Parallel Bars
-    - Balance Beam
+    - Parallel bars
+    - Log
     - Rings
-    - Horizontal Bar
+    - Horizontal bar
     themeIcon: {fileID: 0}

@@ -42,7 +42,7 @@ MonoBehaviour:
     - "C\xE9ph\xE9e"
     - Dragon
     themeIcon: {fileID: 0}
-  - themeName: Objets spatiaux et sources de rayonnement
+  - themeName: "Objets spatiaux et \xE9metteurs"
     words:
     - Quasar
     - Pulsar

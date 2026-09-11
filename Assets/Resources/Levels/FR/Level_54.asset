@@ -14,32 +14,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 54
   themeGroup:
-  - themeName: "Mammif\xE8res d'Afrique"
+  - themeName: "Mammif\xE8res de la faune africaine"
     words:
     - "Z\xE8bre"
     - Hippopotame
     - "Hy\xE8ne"
     - Suricate
     themeIcon: {fileID: 0}
-  - themeName: "Mammif\xE8res d'Australie"
+  - themeName: "Mammif\xE8res de la faune australienne"
     words:
     - Kangourou
     - Koala
     - Wombat
     - Ornithorynque
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de reliure d'un livre"
+  - themeName: "\xC9l\xE9ments de la reliure d'un livre"
     words:
-    - Dos
+    - Dos de livre
     - Page de garde
-    - Page de titre
+    - Titre
     - Jaquette
     themeIcon: {fileID: 0}
   - themeName: "Parties d'un instrument \xE0 cordes frott\xE9es"
     words:
     - Archet
-    - Cheville
-    - Manche
+    - Cheville d'accordage
+    - Vautour
     - "Mentonni\xE8re"
     themeIcon: {fileID: 0}
   - themeName: Types de desserts individuels

@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 82
   themeGroup:
-  - themeName: Currencies of European Countries
+  - themeName: Currencies of European countries
     words:
     - Euro
-    - Krona
+    - Treetop
     - Franc
     - Forint
     themeIcon: {fileID: 0}
-  - themeName: Currencies of Asian Countries
+  - themeName: Currencies of Asian countries
     words:
     - Yen
     - Yuan
     - Won
     - Rupee
     themeIcon: {fileID: 0}
-  - themeName: Car Engine Components
+  - themeName: Car engine components
     words:
     - Piston
     - Crankshaft
     - Cylinder
     - Valve
     themeIcon: {fileID: 0}
-  - themeName: Car Transmission Components
+  - themeName: Car transmission components
     words:
     - Clutch
     - Gearbox
-    - Driveshaft
+    - Cardan joint
     - Differential
     themeIcon: {fileID: 0}
-  - themeName: Types of Garden Berries
+  - themeName: Types of garden berries
     words:
     - Strawberry
     - Raspberry

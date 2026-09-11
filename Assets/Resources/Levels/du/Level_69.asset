@@ -21,7 +21,7 @@ MonoBehaviour:
     - Joghurt
     - Kakao
     themeIcon: {fileID: 0}
-  - themeName: Arten von Wintersport
+  - themeName: Wintersportarten
     words:
     - Biathlon
     - Freestyle
@@ -35,7 +35,7 @@ MonoBehaviour:
     - T-Shirt
     - Sakko
     themeIcon: {fileID: 0}
-  - themeName: "Elemente von Gartenger\xE4ten"
+  - themeName: "Elemente von Garten- und Gem\xFCsegartenger\xE4ten"
     words:
     - Schaufel
     - Harke

@@ -16,7 +16,7 @@ MonoBehaviour:
   themeGroup:
   - themeName: Arten von Absatzschuhen
     words:
-    - Stilettos
+    - Haarnadeln
     - Clogs
     - Stiefeletten
     - Pantoletten
@@ -28,12 +28,12 @@ MonoBehaviour:
     - Espadrilles
     - Bootsschuhe
     themeIcon: {fileID: 0}
-  - themeName: "K\xFCchenm\xF6belelemente"
+  - themeName: "Elemente der K\xFCchenm\xF6bel"
     words:
     - Arbeitsplatte
     - Hocker
-    - Vitrinenschrank
     - Anrichte
+    - Buffet
     themeIcon: {fileID: 0}
   - themeName: Wettererscheinungen mit Niederschlag
     words:

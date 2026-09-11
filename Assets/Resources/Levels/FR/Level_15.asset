@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 15
   themeGroup:
-  - themeName: "Types de chaussures \xE0 talon"
+  - themeName: "Types de chaussures \xE0 talons"
     words:
-    - Talons aiguilles
+    - "\xC9pingles \xE0 cheveux"
     - Sabots
     - Bottines
     - Mules
@@ -28,11 +28,11 @@ MonoBehaviour:
     - Espadrilles
     - Chaussures bateau
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de mobilier de cuisine"
+  - themeName: "\xC9l\xE9ments du mobilier de cuisine"
     words:
     - Plan de travail
     - Tabouret
-    - Vaisselier
+    - Buffet
     - Buffet
     themeIcon: {fileID: 0}
   - themeName: "Ph\xE9nom\xE8nes m\xE9t\xE9orologiques avec pr\xE9cipitations"
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - "Barres parall\xE8les"
     - "Halt\xE8re"
-    - Barre fixe
+    - Barre horizontale
     - Trampoline
     themeIcon: {fileID: 0}

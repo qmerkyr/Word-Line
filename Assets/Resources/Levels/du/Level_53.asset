@@ -21,7 +21,7 @@ MonoBehaviour:
     - Rigatoni
     - Conchiglie
     themeIcon: {fileID: 0}
-  - themeName: "Italienische K\xE4sesorten"
+  - themeName: "Italienische K\xE4se"
     words:
     - Parmesan
     - Mozzarella
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - Shorts
     - Leggings
-    - Bauchfreies Top
-    - Tights
+    - Top
+    - Leggings
     themeIcon: {fileID: 0}

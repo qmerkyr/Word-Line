@@ -17,9 +17,9 @@ MonoBehaviour:
   - themeName: Elemente eines Flussbetts
     words:
     - Quelle
-    - "M\xFCndung"
+    - "Flussm\xFCndung"
     - Nebenfluss
-    - Stromschnelle
+    - Schwelle
     themeIcon: {fileID: 0}
   - themeName: "Schl\xE4gersportarten"
     words:
@@ -32,7 +32,7 @@ MonoBehaviour:
     words:
     - Armband
     - "Anh\xE4nger"
-    - Ring
+    - Siegelring
     - Brosche
     themeIcon: {fileID: 0}
   - themeName: "Heizger\xE4te"
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Kamin
     - "Heizl\xFCfter"
     themeIcon: {fileID: 0}
-  - themeName: "Arten von S\xFC\xDFwaren"
+  - themeName: Arten von Konditoreiwaren
     words:
-    - Marshmallow
-    - Fruchtgelee
+    - Zefir
+    - Fruchtgummi
     - Pastila
     - Halva
     themeIcon: {fileID: 0}

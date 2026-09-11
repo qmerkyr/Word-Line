@@ -21,7 +21,7 @@ MonoBehaviour:
     - Heidelbeere
     - Stachelbeere
     themeIcon: {fileID: 0}
-  - themeName: Accessoires
+  - themeName: "Zubeh\xF6r"
     words:
     - Krawatte
     - "G\xFCrtel"
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Bauwerkzeuge
     words:
     - Hammer
-    - Schraubendreher
-    - Kombizange
+    - Schraubenzieher
+    - Zange
     - "S\xE4ge"
     themeIcon: {fileID: 0}

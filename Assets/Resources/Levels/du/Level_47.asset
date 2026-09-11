@@ -26,11 +26,11 @@ MonoBehaviour:
     - Florett
     - Degen
     - "S\xE4bel"
-    - Bogen
+    - Zwiebel
     themeIcon: {fileID: 0}
   - themeName: Kopfbedeckungen
     words:
-    - Barett
+    - "Baskenm\xFCtze"
     - Panamahut
     - "Schirmm\xFCtze"
     - Sombrero
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Gew\xFCrze und Kr\xE4uter"
     words:
     - Zimt
-    - "Gew\xFCrznelke"
+    - Nelke
     - Vanille
     - Safran
     themeIcon: {fileID: 0}

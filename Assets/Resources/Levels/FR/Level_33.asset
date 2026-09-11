@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 33
   themeGroup:
-  - themeName: "Grandes \xE9tendues d'eau"
+  - themeName: Grands plans d'eau
     words:
     - "Oc\xE9an"
     - "Ba\xEFkal"
-    - Mer Caspienne
-    - Ladoga
+    - Caspienne
+    - Lac Ladoga
     themeIcon: {fileID: 0}
   - themeName: Types de soupes
     words:
     - Bortsch
     - Rassolnik
-    - Solianka
-    - Oukha
+    - Soljanka
+    - Soupe de poisson
     themeIcon: {fileID: 0}
-  - themeName: Instruments de mesure du temps
+  - themeName: Outils de mesure du temps
     words:
     - "Chronom\xE8tre"
     - Sablier
@@ -37,15 +37,15 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Volailles
     words:
-    - Poule
+    - Poulet
     - Dindon
     - Canard
     - Oie
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipement militaire de protection ancien"
+  - themeName: "\xC9quipement militaire de protection du pass\xE9"
     words:
     - Casque
     - Cotte de mailles
     - Bouclier
-    - Cuirasse
+    - Carapace
     themeIcon: {fileID: 0}

@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 25
   themeGroup:
-  - themeName: "Tagaktive Greifv\xF6gel"
+  - themeName: "Greifv\xF6gel, die tags\xFCber jagen"
     words:
     - Falke
     - Habicht
     - Steinadler
     - Turmfalke
     themeIcon: {fileID: 0}
-  - themeName: "Nachtaktive Greifv\xF6gel"
+  - themeName: "Greifv\xF6gel, die nachts jagen"
     words:
     - Uhu
     - Schleiereule
@@ -31,7 +31,7 @@ MonoBehaviour:
   - themeName: "Gew\xFCrze aus getrockneten Fr\xFCchten oder Samen"
     words:
     - Koriander
-    - "Kreuzk\xFCmmel"
+    - "K\xFCmmel"
     - Kardamom
     - Anis
     themeIcon: {fileID: 0}
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Pfanne
     - Wok
     - Sauteuse
-    - "Br\xE4ter"
+    - Kohlepfanne
     themeIcon: {fileID: 0}

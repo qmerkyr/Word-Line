@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Python
     - Java
-    - Kotlin
+    - "\xCEle de Kotline"
     - Pascal
     themeIcon: {fileID: 0}
   - themeName: "Syst\xE8mes d'exploitation pour ordinateurs et appareils mobiles"
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Guacamole
     - Quesadilla
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments du m\xE9canisme du v\xE9lo"
+  - themeName: "\xC9l\xE9ments de la structure d'un v\xE9lo"
     words:
     - "P\xE9dale"
     - "Cha\xEEne"
-    - Moyeu
-    - Nipple
+    - Douille
+    - Valve
     themeIcon: {fileID: 0}

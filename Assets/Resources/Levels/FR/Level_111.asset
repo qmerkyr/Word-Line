@@ -28,7 +28,7 @@ MonoBehaviour:
     - Violon
     - Piano
     themeIcon: {fileID: 0}
-  - themeName: "Types de v\xEAtements d'ext\xE9rieur"
+  - themeName: "Types de tenues d'\xE9quitation"
     words:
     - Manteau
     - Veste

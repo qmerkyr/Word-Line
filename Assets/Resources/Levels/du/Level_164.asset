@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_164
+  m_EditorClassIdentifier: 
+  levelID: 164
+  themeGroup:
+  - themeName: "Wasserv\xF6gel"
+    words:
+    - Ente
+    - Schwan
+    - Reiher
+    - "M\xF6we"
+    themeIcon: {fileID: 0}
+  - themeName: "H\xFChnerarten"
+    words:
+    - Leghorn
+    - Tor
+    - Cochin-Huhn
+    - Orpington
+    themeIcon: {fileID: 0}
+  - themeName: Kaninchenrassen
+    words:
+    - Flandern
+    - Rex
+    - Angorakaninchen
+    - Widder
+    themeIcon: {fileID: 0}
+  - themeName: Hamsterarten
+    words:
+    - Dsungarischer Zwerghamster
+    - Goldhamster
+    - Roborowski-Zwerghamster
+    - Campbell-Zwerghamster
+    themeIcon: {fileID: 0}
+  - themeName: Igelarten
+    words:
+    - Braunbrustigel
+    - "Afrikanischer Wei\xDFbauchigel"
+    - Daurischer Igel
+    - "Wei\xDFbauchigel"
+    themeIcon: {fileID: 0}

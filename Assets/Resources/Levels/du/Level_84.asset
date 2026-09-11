@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 84
   themeGroup:
-  - themeName: "K\xFCchenger\xE4te"
+  - themeName: "K\xFCchenutensilien"
     words:
     - "Sch\xF6pfkelle"
     - Sieb
@@ -37,7 +37,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "B\xFCrobedarf"
     words:
-    - Schulheft
+    - Heft
     - Filzstift
     - Bleistift
     - "B\xFCroklammer"

@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 61
   themeGroup:
-  - themeName: "K\xFCchengeschirr zum Braten und Backen"
+  - themeName: "K\xFCchenutensilien zum Braten und Backen"
     words:
     - Pfanne
     - Backblech
     - Sauteuse
-    - Backform
+    - Form
     themeIcon: {fileID: 0}
   - themeName: Ballsportarten
     words:

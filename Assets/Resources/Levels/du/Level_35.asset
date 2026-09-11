@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 35
   themeGroup:
-  - themeName: Katzenrassen (langhaarig)
+  - themeName: Katzenrassen (Langhaar)
     words:
-    - Perser
+    - Persisch
     - Maine Coon
-    - Angorakatze
+    - Angora-
     - Sibirische Katze
     themeIcon: {fileID: 0}
-  - themeName: Katzenrassen (kurzhaarig)
+  - themeName: Katzenrassen (Kurzhaar)
     words:
-    - Britisch Kurzhaar
+    - Britisch
     - Siamkatze
-    - Bengalkatze
-    - Sphynx-Katze
+    - Bengal-
+    - Sphinx
     themeIcon: {fileID: 0}
   - themeName: "Optische Beobachtungsger\xE4te"
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Operette
     - Musical
     themeIcon: {fileID: 0}
-  - themeName: "Wurzelgem\xFCse"
+  - themeName: "Gartenwurzelgem\xFCse"
     words:
     - Rote Bete
     - "R\xFCbe"

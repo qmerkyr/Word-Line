@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 19
   themeGroup:
-  - themeName: Optical Instruments
+  - themeName: Optical instruments
     words:
     - Binoculars
     - Microscope
@@ -23,26 +23,26 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Confectionery
     words:
-    - "\xC9clair"
+    - Eclair
     - Donut
-    - Fruit Jelly
+    - Fruit jelly candy
     - Marshmallow
     themeIcon: {fileID: 0}
-  - themeName: Outerwear Elements
+  - themeName: Elements of outerwear
     words:
     - Hood
     - Collar
     - Cuff
     - Pocket
     themeIcon: {fileID: 0}
-  - themeName: Construction Mixes
+  - themeName: Construction mixes
     words:
     - Cement
     - Plaster
     - Putty
     - Alabaster
     themeIcon: {fileID: 0}
-  - themeName: Sea Creatures
+  - themeName: Sea creatures
     words:
     - Octopus
     - Squid

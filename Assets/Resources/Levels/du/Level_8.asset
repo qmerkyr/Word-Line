@@ -18,29 +18,29 @@ MonoBehaviour:
     words:
     - Dame
     - Turm
-    - "L\xE4ufer"
-    - Springer
+    - Elefant
+    - Pferd
     themeIcon: {fileID: 0}
   - themeName: Kartenfarben
     words:
     - Pik
-    - Herz
+    - "W\xFCrmer"
     - Karo
     - Kreuz
     themeIcon: {fileID: 0}
-  - themeName: Arten von Niederschlag
+  - themeName: Niederschlagsarten
     words:
     - Regen
     - Hagel
     - Schnee
     - Nieselregen
     themeIcon: {fileID: 0}
-  - themeName: Teilgebiete der Sprachwissenschaft
+  - themeName: Bereiche der Sprachwissenschaft
     words:
     - Phonetik
     - Syntax
     - Morphologie
-    - Lexikologie
+    - Wortschatz
     themeIcon: {fileID: 0}
   - themeName: "Bettw\xE4scheartikel"
     words:

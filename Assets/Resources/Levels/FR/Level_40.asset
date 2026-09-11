@@ -16,8 +16,8 @@ MonoBehaviour:
   themeGroup:
   - themeName: "Os du cr\xE2ne humain"
     words:
-    - "Sph\xE9no\xEFde"
-    - "Ethmo\xEFde"
+    - "Cun\xE9iforme"
+    - En treillis
     - "Pari\xE9tal"
     - Occipital
     themeIcon: {fileID: 0}
@@ -28,16 +28,16 @@ MonoBehaviour:
     - "Thyro\xEFde"
     - "Glandes surr\xE9nales"
     themeIcon: {fileID: 0}
-  - themeName: "Structures c\xE9r\xE9brales"
+  - themeName: Structures du cerveau
     words:
     - Cervelet
     - Thalamus
     - Hypothalamus
-    - Pont (anatomie)
+    - Pont
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de l'anatomie de l'\u0153il"
+  - themeName: "\xC9l\xE9ments de la structure de l'\u0153il"
     words:
-    - "Scl\xE8re"
+    - "Scl\xE9rotique"
     - "Corn\xE9e"
     - Cristallin
     - "R\xE9tine"
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Grandes art\xE8res humaines"
     words:
     - Aorte
-    - Carotide
-    - "F\xE9morale"
+    - "Art\xE8re carotide"
+    - "F\xE9moral"
     - "Sous-clavi\xE8re"
     themeIcon: {fileID: 0}

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 22
   themeGroup:
-  - themeName: "Fruits tropicaux \xE0 gros noyau unique"
+  - themeName: "Fruits tropicaux \xE0 un gros noyau"
     words:
     - Mangue
     - Avocat
@@ -24,18 +24,18 @@ MonoBehaviour:
   - themeName: "Fruits tropicaux \xE0 nombreuses petites graines"
     words:
     - Fruit de la passion
-    - Fruit du dragon
+    - Pitaya
     - Goyave
     - Figue
     themeIcon: {fileID: 0}
-  - themeName: "Instruments \xE0 percussion \xE0 membrane"
+  - themeName: "Membranophones (percussions \xE0 membrane)"
     words:
     - Timbales
     - "Djemb\xE9"
     - Tambourin
     - Bongo
     themeIcon: {fileID: 0}
-  - themeName: "Instruments \xE0 percussion sans membrane (idiophones)"
+  - themeName: Idiophones (percussions sans membrane)
     words:
     - Xylophone
     - Maracas

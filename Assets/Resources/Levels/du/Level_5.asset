@@ -42,7 +42,7 @@ MonoBehaviour:
     - Rubin
     - Saphir
     themeIcon: {fileID: 0}
-  - themeName: Werksgattungen
+  - themeName: Werkgenres
     words:
     - "Kom\xF6die"
     - Krimi

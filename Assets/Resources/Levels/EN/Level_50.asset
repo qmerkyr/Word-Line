@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 50
   themeGroup:
-  - themeName: Ink Writing Tools
+  - themeName: Ink writing implements
     words:
-    - Dip Pen
+    - Feather
     - Rapidograph
     - Marker
-    - Fineliner
+    - Airliner
     themeIcon: {fileID: 0}
-  - themeName: Text Correction and Marking Supplies
+  - themeName: Text correction and markup supplies
     words:
-    - Correction Fluid
+    - Correction fluid
     - Eraser
-    - Kneadable Eraser
+    - Kneaded eraser
     - Ruler
     themeIcon: {fileID: 0}
-  - themeName: Ocean Currents (Warm)
+  - themeName: Ocean currents (warm)
     words:
     - Gulf Stream
     - Kuroshio Current
-    - Brazil Current
-    - Agulhas Current
+    - Brazilian
+    - Eye of the Needle
     themeIcon: {fileID: 0}
-  - themeName: Ocean Currents (Cold)
+  - themeName: Ocean currents (cold)
     words:
     - Labrador Current
-    - Peru Current
-    - California Current
+    - Peruvian
+    - Californian
     - Benguela Current
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliances for Chopping
+  - themeName: Kitchen chopping tools
     words:
     - Blender
-    - Meat Grinder
+    - Meat grinder
     - Grater
     - Chopper
     themeIcon: {fileID: 0}

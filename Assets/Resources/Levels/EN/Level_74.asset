@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 74
   themeGroup:
-  - themeName: Freshwater Fish
+  - themeName: Freshwater fish
     words:
     - Zander
     - Pike
-    - Crucian Carp
+    - Crucian carp
     - Bream
     themeIcon: {fileID: 0}
-  - themeName: Saltwater Fish
+  - themeName: Sea fish
     words:
-    - Alaska Pollock
+    - Alaska pollock
     - Mackerel
     - Flounder
     - Cod
     themeIcon: {fileID: 0}
-  - themeName: Office Supplies for Fastening
+  - themeName: Office supplies for fastening
     words:
     - Stapler
-    - Paperclip
+    - Paper clip
     - Glue
-    - Tape
+    - Scotch tape
     themeIcon: {fileID: 0}
-  - themeName: Timekeeping Instruments
+  - themeName: Time measuring devices
     words:
     - Chronometer
     - Stopwatch
     - Timer
-    - Alarm Clock
+    - Alarm clock
     themeIcon: {fileID: 0}
-  - themeName: Types of Headwear
+  - themeName: Types of headwear
     words:
     - Beret
-    - Peaked Cap
-    - Panama Hat
+    - Peaked cap
+    - Panama hat
     - Sombrero
     themeIcon: {fileID: 0}

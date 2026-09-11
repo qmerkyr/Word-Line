@@ -32,8 +32,8 @@ MonoBehaviour:
     words:
     - Pedal
     - Kette
-    - Speiche
-    - Nippel
+    - Stricknadel
+    - Ventil
     themeIcon: {fileID: 0}
   - themeName: "N\xE4hzubeh\xF6r"
     words:
@@ -44,8 +44,8 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Arten von Croissants und Geb\xE4ck"
     words:
-    - Plunderteilchen
+    - "S\xFC\xDFes Br\xF6tchen"
     - Vatruschka
+    - Donut
     - Krapfen
-    - Berliner
     themeIcon: {fileID: 0}

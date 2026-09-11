@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 39
   themeGroup:
-  - themeName: Sweet Soft Drinks
+  - themeName: Sweet carbonated soft drinks
     words:
     - Lemonade
-    - Sitro
-    - Tarragon Soda
-    - Duchesse
+    - Citro soda
+    - Tarragon
+    - Duchess Pear
     themeIcon: {fileID: 0}
-  - themeName: Traditional Russian Hot Drinks
+  - themeName: Traditional Russian hot drinks
     words:
     - Sbiten
     - Uzvar
-    - Mors (Fruit Drink)
+    - Mors
     - Kissel
     themeIcon: {fileID: 0}
-  - themeName: Types of Geometric Shapes
+  - themeName: Types of geometry and shapes
     words:
     - Ellipse
     - Parabola
     - Rhombus
     - Trapezoid
     themeIcon: {fileID: 0}
-  - themeName: Agricultural Machines
+  - themeName: Agricultural machines
     words:
     - Tractor
-    - Combine Harvester
+    - Combine harvester
     - Seeder
     - Harrow
     themeIcon: {fileID: 0}
-  - themeName: Painting Genres
+  - themeName: Genres of Painting
     words:
     - Landscape
     - Portrait
-    - Still Life
-    - Marine (Seascape)
+    - Still life
+    - Marina
     themeIcon: {fileID: 0}

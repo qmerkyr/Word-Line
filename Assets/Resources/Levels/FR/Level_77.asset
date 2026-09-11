@@ -17,9 +17,9 @@ MonoBehaviour:
   - themeName: "Genres de litt\xE9rature \xE9pique"
     words:
     - Roman
-    - "R\xE9cit"
     - Nouvelle
-    - Conte
+    - Nouvelle
+    - "R\xE9cit"
     themeIcon: {fileID: 0}
   - themeName: Genres dramatiques
     words:
@@ -28,12 +28,12 @@ MonoBehaviour:
     - Drame
     - Farce
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments d'appareils de cuisine"
+  - themeName: "\xC9l\xE9ments des appareils \xE9lectrom\xE9nagers de cuisine"
     words:
     - Micro-ondes
     - Grille-pain
     - Mixeur
-    - Hachoir
+    - "Hachoir \xE0 viande"
     themeIcon: {fileID: 0}
   - themeName: "Types de p\xE2tisseries russes traditionnelles"
     words:

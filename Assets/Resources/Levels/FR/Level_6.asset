@@ -32,8 +32,8 @@ MonoBehaviour:
     words:
     - Teckel
     - Caniche
-    - Berger
-    - Bichon bolonais
+    - Chien de berger
+    - Bichon
     themeIcon: {fileID: 0}
   - themeName: Grandeurs physiques
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Pression
     - "Densit\xE9"
     themeIcon: {fileID: 0}
-  - themeName: Registres musicaux et types de voix
+  - themeName: Registres et voix musicaux
     words:
     - Soprano
     - "T\xE9nor"

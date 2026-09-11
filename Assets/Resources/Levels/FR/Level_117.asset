@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Groupes de races de chiens
     words:
     - Bouledogue
-    - Berger
+    - Chien de berger
     - Terrier
     - Caniche
     themeIcon: {fileID: 0}

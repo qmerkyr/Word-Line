@@ -31,7 +31,7 @@ MonoBehaviour:
   - themeName: "Kr\xE4uter und Gew\xFCrze"
     words:
     - Zimt
-    - "Gew\xFCrznelke"
+    - Nelke
     - Vanille
     - Oregano
     themeIcon: {fileID: 0}
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Dinar
     - Peso
     themeIcon: {fileID: 0}
-  - themeName: "Sanit\xE4ranlagen"
+  - themeName: "Sanit\xE4rtechnik"
     words:
     - Mischbatterie
     - Waschbecken
-    - WC
+    - Toilette
     - Badewanne
     themeIcon: {fileID: 0}

@@ -21,31 +21,31 @@ MonoBehaviour:
     - Warsaw
     - Budapest
     themeIcon: {fileID: 0}
-  - themeName: Asian Capitals
+  - themeName: Asian capitals
     words:
     - Bangkok
     - Beijing
     - Tokyo
     - Hanoi
     themeIcon: {fileID: 0}
-  - themeName: Cookware for Boiling
+  - themeName: Cookware for boiling
     words:
     - Pot
-    - Kazan Pot
-    - Saucepan
-    - Pressure Cooker
+    - Cauldron
+    - Ladle
+    - Pressure cooker
     themeIcon: {fileID: 0}
-  - themeName: Types of Circus Performers
+  - themeName: Types of circus performers
     words:
     - Juggler
     - Acrobat
     - Magician
     - Clown
     themeIcon: {fileID: 0}
-  - themeName: Pinnipeds
+  - themeName: Marine pinnipeds
     words:
     - Seal
     - Walrus
-    - Ringed Seal
-    - Fur Seal
+    - Ringed seal
+    - Fur seal
     themeIcon: {fileID: 0}

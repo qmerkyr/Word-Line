@@ -25,7 +25,7 @@ MonoBehaviour:
     words:
     - "Balala\xEFka"
     - Harpe
-    - Gousli
+    - Gusli
     - Mandoline
     themeIcon: {fileID: 0}
   - themeName: "Conif\xE8res"
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Couteau
     - Louche
     themeIcon: {fileID: 0}
-  - themeName: Formes de relief
+  - themeName: "Formes de relief g\xE9ographiques"
     words:
     - Volcan
     - Plaine

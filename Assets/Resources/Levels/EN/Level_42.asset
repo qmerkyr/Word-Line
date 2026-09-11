@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 42
   themeGroup:
-  - themeName: Fabrics and Materials
+  - themeName: Fabrics and materials
     words:
     - Velvet
     - Silk
     - Corduroy
     - Knitwear
     themeIcon: {fileID: 0}
-  - themeName: Garden Greens
+  - themeName: Garden greens
     words:
     - Parsley
     - Dill
     - Spinach
     - Sorrel
     themeIcon: {fileID: 0}
-  - themeName: Sports Venues
+  - themeName: Sports grounds
     words:
     - Court
     - Tatami
@@ -44,8 +44,8 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Mushrooms
     words:
-    - Slippery Jack
-    - Birch Bolete
+    - Slippery jack mushroom
+    - Birch bolete
     - Chanterelle
-    - Honey Fungus
+    - Honey fungus
     themeIcon: {fileID: 0}

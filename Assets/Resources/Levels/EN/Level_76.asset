@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 76
   themeGroup:
-  - themeName: Track and Field Events (Jumping)
+  - themeName: Types of athletics (jumping events)
     words:
-    - High Jump
-    - Long Jump
-    - Pole Vault
-    - Triple Jump
+    - Height
+    - Length
+    - Pole
+    - Triple
     themeIcon: {fileID: 0}
-  - themeName: Track and Field Events (Throwing)
+  - themeName: Types of athletics (throwing events)
     words:
-    - Javelin
+    - Spear
     - Hammer
     - Discus
-    - Shot Put
+    - Nucleus
     themeIcon: {fileID: 0}
-  - themeName: Tea Brewing and Serving Ware
+  - themeName: Tea brewing and serving items
     words:
     - Teapot
-    - Piala
-    - Creamer
-    - Sugar Bowl
+    - Piala bowl
+    - Milk jug
+    - Sugar bowl
     themeIcon: {fileID: 0}
-  - themeName: Root Vegetables
+  - themeName: Garden root vegetables
     words:
     - Carrot
-    - Beetroot
+    - Beet
     - Turnip
     - Radish
     themeIcon: {fileID: 0}
-  - themeName: Types of Natural Disasters
+  - themeName: Types of natural disasters
     words:
     - Tsunami
     - Hurricane

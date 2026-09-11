@@ -19,7 +19,7 @@ MonoBehaviour:
     - Piston
     - Vilebrequin
     - Cylindre
-    - Soupape
+    - Valve
     themeIcon: {fileID: 0}
   - themeName: Composants de la transmission automobile
     words:

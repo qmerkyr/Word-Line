@@ -28,12 +28,12 @@ MonoBehaviour:
     - Uranus
     - Neptun
     themeIcon: {fileID: 0}
-  - themeName: Elemente des Fahrwerks
+  - themeName: Elemente des Fahrwerks eines Autos
     words:
     - "Sto\xDFd\xE4mpfer"
     - Feder
     - Silentblock
-    - Radnabe
+    - Nabe
     themeIcon: {fileID: 0}
   - themeName: "Nadelb\xE4ume"
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Tanne
     - Zeder
     themeIcon: {fileID: 0}
-  - themeName: Klassische Stimmlagen
+  - themeName: Klassische Stimmtypen
     words:
     - Sopran
     - Tenor

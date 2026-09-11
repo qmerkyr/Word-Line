@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Bolet jaune
     - Bolet des bouleaux
-    - Chanterelle
+    - Girolle
     - Armillaire
     themeIcon: {fileID: 0}
   - themeName: "\xC9l\xE9ments de construction d'un b\xE2timent"
@@ -30,7 +30,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Articles d'hygi\xE8ne"
     words:
-    - Gant de crin
+    - Gant de toilette
     - Peigne
     - "Brosse \xE0 dents"
     - Serviette
@@ -39,13 +39,13 @@ MonoBehaviour:
     words:
     - Dominos
     - Backgammon
-    - Dames
+    - Jeu de dames
     - Loto
     themeIcon: {fileID: 0}
-  - themeName: "\xC9quipement d'\xE9clairage sc\xE9nique"
+  - themeName: "\xC9clairage sc\xE9nique"
     words:
     - Projecteur
-    - "Herse (\xE9clairage)"
+    - "Projecteur de sc\xE8ne"
     - Stroboscope
     - Laser
     themeIcon: {fileID: 0}

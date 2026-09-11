@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 48
   themeGroup:
-  - themeName: Innere Organe (Verdauung)
+  - themeName: Innere Organe des Menschen (Verdauung)
     words:
     - Magen
     - "Speiser\xF6hre"
     - Leber
     - Darm
     themeIcon: {fileID: 0}
-  - themeName: Innere Organe (Atmung und Kreislauf)
+  - themeName: Innere Organe des Menschen (Atmung und Kreislauf)
     words:
     - Lunge
     - Herz
     - "Luftr\xF6hre"
     - Bronchien
     themeIcon: {fileID: 0}
-  - themeName: Mannschafts-Eissportarten
+  - themeName: Mannschaftssportarten auf Eis
     words:
-    - Eishockey
+    - Hockey
     - Curling
     - Bandy
     - "Eisstockschie\xDFen"
     themeIcon: {fileID: 0}
-  - themeName: Mannschafts-Rasensportarten
+  - themeName: Mannschaftssportarten auf Rasen
     words:
     - Rugby
     - "Fu\xDFball"
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Holzschnitzwerkzeuge
     words:
     - Stechbeitel
-    - Stemmeisen
+    - "Mei\xDFel"
+    - Schneidezahn
     - Stichel
-    - Grabstichel
     themeIcon: {fileID: 0}

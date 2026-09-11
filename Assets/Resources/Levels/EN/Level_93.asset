@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 93
   themeGroup:
-  - themeName: Types of European Cheeses
+  - themeName: Types of European cheeses
     words:
     - Maasdam
     - Cheddar
     - Gorgonzola
     - Gouda
     themeIcon: {fileID: 0}
-  - themeName: Types of Sausages and Cured Meats
+  - themeName: Types of sausages and cold cuts
     words:
     - Salami
     - Prosciutto
     - Pepperoni
-    - Servelat
+    - Cervelat
     themeIcon: {fileID: 0}
-  - themeName: Types of Classic Sauces
+  - themeName: Types of classic sauces
     words:
     - Pesto
     - "B\xE9chamel"
     - Mayonnaise
-    - Tartare Sauce
+    - Tartare
     themeIcon: {fileID: 0}
-  - themeName: Types of Pasta
+  - themeName: Types of pasta
     words:
     - Fettuccine
     - Penne
     - Farfalle
     - Spaghetti
     themeIcon: {fileID: 0}
-  - themeName: Types of Bread and Savory Pastries
+  - themeName: Types of bread and savory pastries
     words:
     - Ciabatta
     - Baguette

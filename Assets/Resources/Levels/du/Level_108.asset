@@ -31,11 +31,11 @@ MonoBehaviour:
   - themeName: "Schulf\xE4cher"
     words:
     - Algebra
-    - Geografie
+    - Geographie
     - Biologie
     - Geschichte
     themeIcon: {fileID: 0}
-  - themeName: Arten von Schuhen
+  - themeName: Schuharten
     words:
     - Loafer
     - Mokassins

@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 6
   themeGroup:
-  - themeName: Steinobst
+  - themeName: "Fr\xFCchte mit einem Kern"
     words:
     - Pfirsich
     - Aprikose
     - Pflaume
-    - Sauerkirsche
+    - Kirsche
     themeIcon: {fileID: 0}
   - themeName: "Zitrusfr\xFCchte"
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Druck
     - Dichte
     themeIcon: {fileID: 0}
-  - themeName: Musikalische Register und Stimmlagen
+  - themeName: Musikalische Register und Stimmen
     words:
     - Sopran
     - Tenor

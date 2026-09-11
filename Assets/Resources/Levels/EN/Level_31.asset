@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 31
   themeGroup:
-  - themeName: Fabrics and Materials
+  - themeName: Fabrics and materials
     words:
     - Velvet
     - Silk
     - Corduroy
     - Knitwear
     themeIcon: {fileID: 0}
-  - themeName: Naval Vessels
+  - themeName: Ships
     words:
     - Battleship
     - Frigate
     - Cruiser
     - Destroyer
     themeIcon: {fileID: 0}
-  - themeName: Green Garden Crops
+  - themeName: Garden green crops
     words:
     - Parsley
     - Dill
     - Spinach
     - Sorrel
     themeIcon: {fileID: 0}
-  - themeName: Sports Surfaces and Venues
+  - themeName: Sports surfaces and grounds
     words:
     - Court
     - Tatami
     - Ring
     - Track
     themeIcon: {fileID: 0}
-  - themeName: Ancient Writing Systems and Symbols
+  - themeName: Ancient Writing Systems and Signs
     words:
     - Hieroglyph
     - Rune

@@ -28,14 +28,14 @@ MonoBehaviour:
     - Jakarta
     - Teheran
     themeIcon: {fileID: 0}
-  - themeName: Arten von Pasta
+  - themeName: Nudelsorten
     words:
     - Penne
     - Farfalle
     - Rigatoni
     - Linguine
     themeIcon: {fileID: 0}
-  - themeName: Berufe der Filmindustrie
+  - themeName: Berufe in der Filmindustrie
     words:
     - Maskenbildner
     - "Kost\xFCmbildner"

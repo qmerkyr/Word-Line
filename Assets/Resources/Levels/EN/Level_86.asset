@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 86
   themeGroup:
-  - themeName: Herbs and Spices
+  - themeName: Herbs and spices
     words:
     - Cinnamon
-    - Clove
+    - Carnation
     - Vanilla
     - Saffron
     themeIcon: {fileID: 0}
-  - themeName: Construction Tools
+  - themeName: Construction tools
     words:
     - Hammer
     - Screwdriver
-    - Hand Plane
+    - Hand plane
     - Chisel
     themeIcon: {fileID: 0}
-  - themeName: Space Objects
+  - themeName: Space objects
     words:
     - Planet
     - Comet
     - Asteroid
     - Nebula
     themeIcon: {fileID: 0}
-  - themeName: Theater Professions
+  - themeName: Professions in theater
     words:
     - Actor
     - Director
-    - Makeup Artist
+    - Makeup artist
     - Prompter
     themeIcon: {fileID: 0}
-  - themeName: Types of Footwear
+  - themeName: Types of footwear
     words:
     - Sneakers
     - Boots
     - Sandals
-    - Shoes
+    - Boots
     themeIcon: {fileID: 0}

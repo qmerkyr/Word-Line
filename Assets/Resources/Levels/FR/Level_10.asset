@@ -21,11 +21,11 @@ MonoBehaviour:
     - Compas
     - Taille-crayon
     themeIcon: {fileID: 0}
-  - themeName: "Cr\xE9atures marines"
+  - themeName: Habitants marins
     words:
     - Dauphin
     - Poulpe
-    - Calmar
+    - Calamar
     - "M\xE9duse"
     themeIcon: {fileID: 0}
   - themeName: Optique et instruments
@@ -35,14 +35,14 @@ MonoBehaviour:
     - "T\xE9lescope"
     - Loupe
     themeIcon: {fileID: 0}
-  - themeName: Confiseries
+  - themeName: Confiserie
     words:
     - "\xC9clair"
-    - Beignet
+    - Donut
     - "P\xE2te de fruits"
     - Guimauve
     themeIcon: {fileID: 0}
-  - themeName: Types de combustibles
+  - themeName: Types de carburant
     words:
     - Essence
     - Tourbe

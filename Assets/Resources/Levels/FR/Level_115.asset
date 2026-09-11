@@ -33,7 +33,7 @@ MonoBehaviour:
     - "\xC9checs"
     - Dominos
     - Backgammon
-    - Dames
+    - Jeu de dames
     themeIcon: {fileID: 0}
   - themeName: Produits de l'apiculture
     words:
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Mercerie
     words:
     - Bouton
-    - "Fermeture \xE9clair"
+    - "\xC9clair"
     - "\xC9pingle"
-    - Fil
+    - Fils
     themeIcon: {fileID: 0}

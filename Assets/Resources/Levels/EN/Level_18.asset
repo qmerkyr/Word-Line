@@ -17,35 +17,35 @@ MonoBehaviour:
   - themeName: Drawing Tools
     words:
     - Brush
-    - Palette Knife
+    - Palette knife
     - Easel
     - Palette
     themeIcon: {fileID: 0}
-  - themeName: Predatory Mammals
+  - themeName: Carnivorous mammals
     words:
     - Cheetah
     - Panther
     - Jaguar
     - Puma
     themeIcon: {fileID: 0}
-  - themeName: Bed Linen Elements
+  - themeName: Bedding elements
     words:
     - Bedsheet
-    - Duvet Cover
+    - Duvet cover
     - Pillowcase
-    - Mattress Protector
+    - Mattress protector
     themeIcon: {fileID: 0}
-  - themeName: Types of Maps
+  - themeName: Geographic maps
     words:
-    - Outline Map
-    - Physical Map
-    - Topographic Map
-    - Political Map
+    - Contour
+    - Physical
+    - Topographic
+    - Political
     themeIcon: {fileID: 0}
-  - themeName: Dairy Products
+  - themeName: Dairy products
     words:
     - Kefir
-    - Tvorog
+    - Cottage cheese
     - Ryazhenka
-    - Sour Cream
+    - Sour cream
     themeIcon: {fileID: 0}

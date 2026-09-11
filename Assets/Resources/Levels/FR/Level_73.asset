@@ -28,7 +28,7 @@ MonoBehaviour:
     - Uranus
     - Neptune
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments du ch\xE2ssis automobile"
+  - themeName: "\xC9l\xE9ments du train roulant d'une voiture"
     words:
     - Amortisseur
     - Ressort

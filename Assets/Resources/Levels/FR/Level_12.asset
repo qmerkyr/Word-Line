@@ -35,7 +35,7 @@ MonoBehaviour:
     - Fromage blanc
     - "Cr\xE8me fra\xEEche"
     themeIcon: {fileID: 0}
-  - themeName: Outils de jardinage
+  - themeName: Outils de jardin
     words:
     - Pelle
     - "R\xE2teau"
@@ -44,7 +44,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Min\xE9raux naturels"
     words:
-    - Granit
+    - Granite
     - Marbre
     - Quartz
     - Basalte

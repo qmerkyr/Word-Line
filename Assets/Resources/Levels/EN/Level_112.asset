@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 112
   themeGroup:
-  - themeName: Construction Materials
+  - themeName: Building materials
     words:
     - Brick
     - Concrete
@@ -35,14 +35,14 @@ MonoBehaviour:
     - Doctor
     - Hairdresser
     themeIcon: {fileID: 0}
-  - themeName: Geometric Shapes
+  - themeName: Geometric shapes
     words:
     - Triangle
     - Square
     - Rhombus
     - Trapezoid
     themeIcon: {fileID: 0}
-  - themeName: Watercraft
+  - themeName: Water vehicles
     words:
     - Steamship
     - Motorboat

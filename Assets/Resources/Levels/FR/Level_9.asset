@@ -47,5 +47,5 @@ MonoBehaviour:
     - Tramway
     - Trolleybus
     - "M\xE9tro"
-    - Train de banlieue
+    - "Train \xE9lectrique"
     themeIcon: {fileID: 0}

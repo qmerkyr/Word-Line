@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 53
   themeGroup:
-  - themeName: Types of Italian Pasta
+  - themeName: Types of Italian pasta
     words:
     - Penne
     - Farfalle
     - Rigatoni
     - Conchiglie
     themeIcon: {fileID: 0}
-  - themeName: Italian Cheeses
+  - themeName: Italian cheeses
     words:
     - Parmesan
     - Mozzarella
     - Ricotta
     - Gorgonzola
     themeIcon: {fileID: 0}
-  - themeName: Sailing Ship Structure Elements
+  - themeName: Structural elements of sailing vessels
     words:
     - Mast
-    - Ship's Wheel
+    - Ship's wheel
     - Keel
     - Deck
     themeIcon: {fileID: 0}
-  - themeName: Alkali and Alkaline Earth Metals
+  - themeName: Alkali and alkaline earth metals
     words:
     - Lithium
     - Sodium
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - Shorts
     - Leggings
-    - Crop Top
-    - Tights
+    - Tank top
+    - Leggings
     themeIcon: {fileID: 0}

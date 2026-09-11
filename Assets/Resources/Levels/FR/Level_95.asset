@@ -28,12 +28,12 @@ MonoBehaviour:
     - Citrouille
     - "P\xE2tisson"
     themeIcon: {fileID: 0}
-  - themeName: "Agr\xE8s de gymnastique sportive"
+  - themeName: "Agr\xE8s de gymnastique artistique"
     words:
     - "Barres parall\xE8les"
-    - Poutre
+    - Tronc
     - Anneaux
-    - Barre fixe
+    - Barre horizontale
     themeIcon: {fileID: 0}
   - themeName: "Dieux supr\xEAmes de la Gr\xE8ce antique"
     words:
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Apollon
     - "Ar\xE8s"
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments d'\xE9quipement de plomberie"
+  - themeName: "\xC9l\xE9ments des \xE9quipements sanitaires"
     words:
     - Mitigeur
-    - Lavabo
+    - "\xC9vier"
     - Toilettes
     - Siphon
     themeIcon: {fileID: 0}

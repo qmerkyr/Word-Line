@@ -17,18 +17,18 @@ MonoBehaviour:
   - themeName: Confectionery
     words:
     - Gingerbread
-    - Fruit Jelly
-    - Choux Bun
+    - Fruit jelly candy
+    - Choux Pastry
     - Marshmallow
     themeIcon: {fileID: 0}
-  - themeName: Types of Fuel
+  - themeName: Types of fuel
     words:
     - Gasoline
     - Peat
     - Coal
     - Kerosene
     themeIcon: {fileID: 0}
-  - themeName: Space Objects
+  - themeName: Space objects
     words:
     - Comet
     - Asteroid
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Begonia
     - Aloe
     themeIcon: {fileID: 0}
-  - themeName: Optical Instruments
+  - themeName: Optical instruments
     words:
     - Microscope
     - Binoculars
     - Telescope
-    - Magnifying Glass
+    - Magnifying glass
     themeIcon: {fileID: 0}

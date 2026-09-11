@@ -16,15 +16,15 @@ MonoBehaviour:
   themeGroup:
   - themeName: Backwaren
     words:
-    - Brotlaib
+    - "Wei\xDFbrot"
     - Baguette
     - Kalatsch
-    - Lavasch
+    - Lavash
     themeIcon: {fileID: 0}
   - themeName: "Gew\xFCrze und W\xFCrzmittel"
     words:
     - Zimt
-    - "Gew\xFCrznelke"
+    - Nelke
     - Vanille
     - Safran
     themeIcon: {fileID: 0}
@@ -32,8 +32,8 @@ MonoBehaviour:
     words:
     - Stricken
     - Origami
-    - Ziselieren
-    - Stickerei
+    - "Pr\xE4gung"
+    - Sticken
     themeIcon: {fileID: 0}
   - themeName: Herbst und Natur
     words:
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Ernte
     - Schneematsch
     themeIcon: {fileID: 0}
-  - themeName: "Sanit\xE4ranlagen"
+  - themeName: "Sanit\xE4rtechnik"
     words:
     - Mischbatterie
     - Waschbecken
     - Siphon
-    - Waschtisch
+    - Waschbecken
     themeIcon: {fileID: 0}

@@ -21,12 +21,12 @@ MonoBehaviour:
     - Sapin
     - "C\xE8dre"
     themeIcon: {fileID: 0}
-  - themeName: "Conif\xE8res et arbustes \xE0 feuilles caduques"
+  - themeName: "Conif\xE8res \xE0 feuilles caduques et arbustes"
     words:
     - "M\xE9l\xE8ze"
     - "M\xE9tas\xE9quoia"
     - "Cypr\xE8s chauve"
-    - "M\xE9l\xE8ze dor\xE9"
+    - "Faux-m\xE9l\xE8ze"
     themeIcon: {fileID: 0}
   - themeName: "Unit\xE9s de longueur et de distance"
     words:
@@ -40,12 +40,12 @@ MonoBehaviour:
     - Once
     - Livre
     - Carat
-    - Poud
+    - Pood
     themeIcon: {fileID: 0}
   - themeName: "Ph\xE9nom\xE8nes m\xE9t\xE9orologiques avec d\xE9charges \xE9lectriques"
     words:
     - Orage
     - "\xC9clair"
     - "\xC9clair de chaleur"
-    - "Lueur d'\xE9clair"
+    - Lueur
     themeIcon: {fileID: 0}

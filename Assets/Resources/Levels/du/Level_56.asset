@@ -35,14 +35,14 @@ MonoBehaviour:
     - Thermometer
     - Hygrometer
     themeIcon: {fileID: 0}
-  - themeName: "Kleine B\xFCrowaren"
+  - themeName: "Kleine B\xFCrozubeh\xF6rteile"
     words:
     - "B\xFCroklammer"
     - Notizblock
     - Ordner
     - Organizer
     themeIcon: {fileID: 0}
-  - themeName: Arten von Taschen und Accessoires
+  - themeName: Arten von Taschen und tragbaren Accessoires
     words:
     - Rucksack
     - Clutch

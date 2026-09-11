@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 78
   themeGroup:
-  - themeName: Russische Volkssaiteninstrumente
+  - themeName: Russische Volks-Saiteninstrumente
     words:
     - Balalaika
     - Domra
     - Gusli
     - Kobsa
     themeIcon: {fileID: 0}
-  - themeName: Klassische Saiteninstrumente
+  - themeName: Saiteninstrumente
     words:
     - Geige
     - Cello
@@ -32,8 +32,8 @@ MonoBehaviour:
     words:
     - Pedal
     - Kette
-    - Speiche
-    - Nippel
+    - Stricknadel
+    - Ventil
     themeIcon: {fileID: 0}
   - themeName: "Geometrische K\xF6rper"
     words:
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Kegel
     - Kugel
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Schuhen f\xFCr kaltes Wetter"
+  - themeName: "Arten von Schuhen f\xFCr die kalte Jahreszeit"
     words:
     - Filzstiefel
     - Pelzstiefel
     - Winterstiefel
-    - Ugg-Boots
+    - Uggs
     themeIcon: {fileID: 0}

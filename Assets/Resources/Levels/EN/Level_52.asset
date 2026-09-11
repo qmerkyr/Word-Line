@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 52
   themeGroup:
-  - themeName: Large Dog Breed Groups
+  - themeName: Breed groups of large dogs
     words:
     - Newfoundland
     - Mastiff
     - Great Dane
     - Wolfhound
     themeIcon: {fileID: 0}
-  - themeName: Hunting Dog Breed Groups
+  - themeName: Breed groups of hunting dogs
     words:
     - Spaniel
     - Labrador
     - Borzoi
-    - Pointer
+    - Pointer dog
     themeIcon: {fileID: 0}
-  - themeName: Bladed Weapons (Thrusting)
+  - themeName: Piercing bladed weapons
     words:
     - Foil
-    - "\xC9p\xE9e"
+    - Epee
     - Stiletto
     - Konchar
     themeIcon: {fileID: 0}
-  - themeName: Bladed Weapons (Slashing)
+  - themeName: Cutting bladed weapons
     words:
     - Saber
-    - Cavalry Saber
-    - Yataghan
+    - Saber
+    - Yatagan
     - Broadsword
     themeIcon: {fileID: 0}
-  - themeName: Branches of Linguistics
+  - themeName: Branches of linguistics
     words:
     - Phonetics
     - Syntax
     - Morphology
-    - Lexicology
+    - Vocabulary
     themeIcon: {fileID: 0}

@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 9
   themeGroup:
-  - themeName: Saltwater Fish
+  - themeName: Sea fish
     words:
     - Tuna
     - Mackerel
     - Herring
     - Flounder
     themeIcon: {fileID: 0}
-  - themeName: Lake Fish
+  - themeName: Lake fish
     words:
-    - Crucian Carp
+    - Crucian carp
     - Pike
     - Perch
     - Roach
     themeIcon: {fileID: 0}
-  - themeName: Hollywood Actors
+  - themeName: Hollywood actors
     words:
     - Pitt
     - Cruise
     - Hanks
     - Smith
     themeIcon: {fileID: 0}
-  - themeName: World Pop Stars
+  - themeName: World pop stars
     words:
     - Madonna
     - Jackson
     - "Beyonc\xE9"
     - Rihanna
     themeIcon: {fileID: 0}
-  - themeName: Types of Transport
+  - themeName: Types of transport
     words:
     - Tram
     - Trolleybus
-    - Subway
-    - Commuter Train
+    - Metro
+    - Electric train
     themeIcon: {fileID: 0}

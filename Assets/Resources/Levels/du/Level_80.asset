@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Python
     - Java
-    - Kotlin
+    - Insel Kotlin
     - Pascal
     themeIcon: {fileID: 0}
   - themeName: Betriebssysteme
@@ -32,12 +32,12 @@ MonoBehaviour:
     words:
     - Espresso
     - Cappuccino
-    - Latte Macchiato
-    - Raf Kaffee
+    - Latte
+    - Raf-Kaffee
     themeIcon: {fileID: 0}
   - themeName: "Arten von Teegetr\xE4nken und -mischungen"
     words:
-    - Pu-Erh
+    - Pu-Erh-Tee
     - Oolong
     - Matcha
     - Hibiskustee
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - Pedal
     - Kette
-    - Nabe
-    - Nippel
+    - Buchse
+    - Ventil
     themeIcon: {fileID: 0}

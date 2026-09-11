@@ -16,21 +16,21 @@ MonoBehaviour:
   themeGroup:
   - themeName: Moules et types de chocolat
     words:
-    - Noir
-    - Au lait
+    - Amer
+    - "Lact\xE9"
     - Blanc
-    - "A\xE9r\xE9"
+    - Poreux
     themeIcon: {fileID: 0}
-  - themeName: Types de caramels et bonbons
+  - themeName: Types de caramels et de bonbons
     words:
     - Sucette
-    - Caramel mou
+    - Iris
     - Truffe
     - Nougatine
     themeIcon: {fileID: 0}
   - themeName: "\xC9l\xE9ments du gr\xE9ement"
     words:
-    - "Barre \xE0 roue"
+    - Roue de gouvernail
     - "M\xE2t"
     - Vergue
     - "Beaupr\xE9"
@@ -42,9 +42,9 @@ MonoBehaviour:
     - "Microm\xE8tre"
     - Niveau
     themeIcon: {fileID: 0}
-  - themeName: "Mat\xE9riel d'\xE9clairage sc\xE9nique"
+  - themeName: "\xC9quipement d'\xE9clairage sc\xE9nique"
     words:
-    - "Herse (\xE9clairage)"
+    - "Projecteur de sc\xE8ne"
     - Projecteur
     - Stroboscope
     - Laser

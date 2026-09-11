@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_206
+  m_EditorClassIdentifier: 
+  levelID: 206
+  themeGroup:
+  - themeName: Types of motorsport
+    words:
+    - Formula 1
+    - Rally
+    - Karting
+    - Drag Racing
+    themeIcon: {fileID: 0}
+  - themeName: Types of sailing sports
+    words:
+    - Regatta
+    - Windsurfing
+    - Yachting
+    - Kitesurfing
+    themeIcon: {fileID: 0}
+  - themeName: Types of shooting sports
+    words:
+    - Archery
+    - Target shooting
+    - Trap shooting
+    - Darts
+    themeIcon: {fileID: 0}
+  - themeName: Beach sports
+    words:
+    - Beach volleyball
+    - Beach soccer
+    - Surfing
+    - Beach tennis
+    themeIcon: {fileID: 0}
+  - themeName: Types of puzzles
+    words:
+    - Rubik's Cube
+    - Puzzle
+    - Sudoku
+    - Crossword
+    themeIcon: {fileID: 0}

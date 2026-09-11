@@ -33,19 +33,19 @@ MonoBehaviour:
     - Florett
     - Degen
     - "S\xE4bel"
-    - Bogen
+    - Zwiebel
     themeIcon: {fileID: 0}
   - themeName: "K\xFCchengew\xFCrze und Kr\xE4uter"
     words:
     - Basilikum
     - Oregano
     - Majoran
-    - Estragon-Limonade
+    - Estragon
     themeIcon: {fileID: 0}
   - themeName: "Weiche B\xFCrom\xF6bel"
     words:
     - Sitzpuff
     - Sessel
-    - Couch
+    - Sofa
     - Sofa
     themeIcon: {fileID: 0}

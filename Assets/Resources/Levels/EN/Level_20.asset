@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 20
   themeGroup:
-  - themeName: Garden Tools
+  - themeName: Garden tools
     words:
-    - Pruning Shears
+    - Pruning shears
     - Rake
     - Shovel
-    - Watering Can
+    - Watering can
     themeIcon: {fileID: 0}
   - themeName: Precious Metals
     words:
@@ -30,22 +30,22 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Fiction Genres
     words:
-    - Detective Story
+    - Detective novel
     - Novel
     - Novella
     - Fable
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliances
+  - themeName: Kitchen utensils
     words:
     - Toaster
     - Blender
     - Mixer
     - Steamer
     themeIcon: {fileID: 0}
-  - themeName: Atmospheric Phenomena
+  - themeName: Atmospheric phenomena
     words:
     - Rainbow
     - Glow
-    - Blizzard
+    - Snowstorm
     - Frost
     themeIcon: {fileID: 0}

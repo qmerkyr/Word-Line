@@ -28,21 +28,21 @@ MonoBehaviour:
     - Ukulele
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: "Kosmische Ph\xE4nomene"
+  - themeName: "Weltraumph\xE4nomene"
     words:
     - Finsternis
     - Supernova
     - Sternschnuppenregen
-    - Polarlicht
+    - Glanz
     themeIcon: {fileID: 0}
-  - themeName: Geschirrelemente
+  - themeName: Elemente von Geschirr
     words:
-    - Piala
+    - Piala-Schale
     - "Salatsch\xFCssel"
     - Untertasse
     - Krug
     themeIcon: {fileID: 0}
-  - themeName: Arten von Niederschlag
+  - themeName: Niederschlagsarten
     words:
     - Nieselregen
     - Hagel

@@ -19,7 +19,7 @@ MonoBehaviour:
     - Sandre
     - Carassin
     - Brochet
-    - Lotte
+    - "Lotte de rivi\xE8re"
     themeIcon: {fileID: 0}
   - themeName: Poissons de mer
     words:
@@ -37,7 +37,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Types de chaussures
     words:
-    - Loafers
+    - Mocassins
     - Mocassins
     - Bottes
     - Sandales

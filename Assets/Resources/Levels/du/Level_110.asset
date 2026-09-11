@@ -17,8 +17,8 @@ MonoBehaviour:
   - themeName: Reparaturwerkzeuge
     words:
     - Hammer
-    - Schraubendreher
-    - Kombizange
+    - Schraubenzieher
+    - Zange
     - "Ma\xDFband"
     themeIcon: {fileID: 0}
   - themeName: "Meeress\xE4ugetiere"
@@ -30,7 +30,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "K\xFCchenger\xE4te"
     words:
-    - Handmixer
+    - Mixer
     - Toaster
     - Mixer
     - Wasserkocher
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Schulbedarf
     words:
     - "Federm\xE4ppchen"
-    - Schulheft
+    - Heft
     - Zirkel
-    - Textmarker
+    - Marker
     themeIcon: {fileID: 0}

@@ -19,7 +19,7 @@ MonoBehaviour:
     - Terre-Neuve
     - Mastiff
     - Dogue
-    - "L\xE9vrier irlandais"
+    - Chien-loup
     themeIcon: {fileID: 0}
   - themeName: Groupes de races de chiens de chasse
     words:
@@ -28,24 +28,24 @@ MonoBehaviour:
     - "Barzo\xEF"
     - "Chien d'arr\xEAt"
     themeIcon: {fileID: 0}
-  - themeName: Armes blanches (d'estoc)
+  - themeName: Armes blanches d'estoc
     words:
     - Fleuret
     - "\xC9p\xE9e"
     - Stylet
-    - Konchar
+    - Kontchar
     themeIcon: {fileID: 0}
-  - themeName: Armes blanches (de taille)
+  - themeName: Armes blanches de taille
     words:
     - Sabre
-    - Sabre cosaque
+    - Sabre
     - Yatagan
-    - Pallache
+    - Sabre
     themeIcon: {fileID: 0}
   - themeName: Branches de la linguistique
     words:
     - "Phon\xE9tique"
     - Syntaxe
     - Morphologie
-    - Lexicologie
+    - Vocabulaire
     themeIcon: {fileID: 0}

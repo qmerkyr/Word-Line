@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 8
   themeGroup:
-  - themeName: Chess Pieces
+  - themeName: Chess pieces
     words:
     - Queen
     - Rook
-    - Bishop
-    - Knight
+    - Elephant
+    - Horse
     themeIcon: {fileID: 0}
-  - themeName: Card Suits
+  - themeName: Card suits
     words:
     - Spades
-    - Hearts
+    - Worms
     - Diamonds
     - Clubs
     themeIcon: {fileID: 0}
-  - themeName: Types of Precipitation
+  - themeName: Types of precipitation
     words:
     - Rain
     - Hail
     - Snow
     - Drizzle
     themeIcon: {fileID: 0}
-  - themeName: Branches of Linguistics
+  - themeName: Branches of linguistics
     words:
     - Phonetics
     - Syntax
     - Morphology
-    - Lexicology
+    - Vocabulary
     themeIcon: {fileID: 0}
-  - themeName: Bed Linen Items
+  - themeName: Bedding items
     words:
     - Bedsheet
-    - Duvet Cover
+    - Duvet cover
     - Pillowcase
-    - Mattress Protector
+    - Mattress protector
     themeIcon: {fileID: 0}

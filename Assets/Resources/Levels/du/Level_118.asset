@@ -28,7 +28,7 @@ MonoBehaviour:
     - Esche
     - Linde
     themeIcon: {fileID: 0}
-  - themeName: "B\xFCrobedarf"
+  - themeName: Schreibwaren
     words:
     - Locher
     - Hefter
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - Toaster
     - Mixer
-    - Handmixer
+    - Mixer
     - Wasserkocher
     themeIcon: {fileID: 0}

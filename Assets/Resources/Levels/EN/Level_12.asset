@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 12
   themeGroup:
-  - themeName: Clothing Elements
+  - themeName: Clothing elements
     words:
     - Collar
     - Cuff
@@ -28,21 +28,21 @@ MonoBehaviour:
     - Chameleon
     - Alligator
     themeIcon: {fileID: 0}
-  - themeName: Dairy Products
+  - themeName: Dairy products
     words:
     - Kefir
     - Ryazhenka
-    - Tvorog
-    - Sour Cream
+    - Cottage cheese
+    - Sour cream
     themeIcon: {fileID: 0}
-  - themeName: Garden Tools
+  - themeName: Garden tools
     words:
     - Shovel
     - Rake
-    - Pruning Shears
-    - Watering Can
+    - Pruning shears
+    - Watering can
     themeIcon: {fileID: 0}
-  - themeName: Natural Minerals
+  - themeName: Natural minerals
     words:
     - Granite
     - Marble

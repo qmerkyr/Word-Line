@@ -18,7 +18,7 @@ MonoBehaviour:
     words:
     - Vesuv
     - "\xC4tna"
-    - Fudschijama
+    - Fuji
     - Krakatau
     themeIcon: {fileID: 0}
   - themeName: Berggipfel
@@ -32,20 +32,20 @@ MonoBehaviour:
     words:
     - Espresso
     - Cappuccino
-    - Latte Macchiato
-    - Raf Kaffee
+    - Latte
+    - Raf-Kaffee
     themeIcon: {fileID: 0}
   - themeName: "Arten von Teegetr\xE4nken und -mischungen"
     words:
-    - Pu-Erh
+    - Pu-Erh-Tee
     - Oolong
     - Matcha
     - Hibiskustee
     themeIcon: {fileID: 0}
-  - themeName: "B\xFCroartikel zum Heften und Lochen"
+  - themeName: Schreibwaren zum Heften und Lochen
     words:
-    - "Bindeger\xE4t"
+    - Ordner
     - "B\xFCroklammer"
-    - Spitzer
+    - Anspitzer
     - Locher
     themeIcon: {fileID: 0}

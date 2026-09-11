@@ -17,18 +17,18 @@ MonoBehaviour:
   - themeName: "S\xFC\xDFe alkoholfreie Erfrischungsgetr\xE4nke"
     words:
     - Limonade
-    - Zitronenlimonade
-    - Estragon-Limonade
-    - Duchesse-Limonade
+    - Limonade
+    - Estragon
+    - Duchesse-Birne
     themeIcon: {fileID: 0}
   - themeName: "Traditionelle russische Hei\xDFgetr\xE4nke"
     words:
     - Sbiten
-    - Uzwar
-    - "Mors (Fruchtgetr\xE4nk)"
+    - Usvar
+    - Mors
     - Kissel
     themeIcon: {fileID: 0}
-  - themeName: Arten von geometrischen Formen
+  - themeName: Geometrietypen und Formen
     words:
     - Ellipse
     - Parabel
@@ -42,10 +42,10 @@ MonoBehaviour:
     - "S\xE4maschine"
     - Egge
     themeIcon: {fileID: 0}
-  - themeName: Malerei-Genres
+  - themeName: Malereigenres
     words:
     - Landschaft
     - "Portr\xE4t"
     - Stillleben
-    - Marinemalerei
+    - Marina
     themeIcon: {fileID: 0}

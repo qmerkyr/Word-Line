@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 78
   themeGroup:
-  - themeName: "Instruments \xE0 cordes populaires russes"
+  - themeName: "Instruments \xE0 cordes traditionnels russes"
     words:
     - "Balala\xEFka"
     - Domra
-    - Gousli
+    - Gusli
     - Kobza
     themeIcon: {fileID: 0}
-  - themeName: "Instruments \xE0 cordes classiques"
+  - themeName: "Instruments \xE0 cordes"
     words:
     - Violon
     - Violoncelle
@@ -32,8 +32,8 @@ MonoBehaviour:
     words:
     - "P\xE9dale"
     - "Cha\xEEne"
-    - Rayon
-    - Nipple
+    - "Aiguille \xE0 tricoter"
+    - Valve
     themeIcon: {fileID: 0}
   - themeName: "Solides g\xE9om\xE9triques"
     words:
@@ -44,8 +44,8 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Types de chaussures pour temps froid
     words:
-    - Bottes de feutre
-    - "Bottes fourr\xE9es"
-    - "Bottes matelass\xE9es"
+    - Bottes en feutre
+    - Bottes en fourrure
+    - Bottes de neige
     - Uggs
     themeIcon: {fileID: 0}

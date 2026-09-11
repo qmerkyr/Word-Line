@@ -14,24 +14,24 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 55
   themeGroup:
-  - themeName: "Oc\xE9ans du monde"
+  - themeName: "Oc\xE9ans de la Terre"
     words:
     - Pacifique
     - Atlantique
     - Indien
     - "Oc\xE9an Arctique"
     themeIcon: {fileID: 0}
-  - themeName: Mers du bassin atlantique
+  - themeName: "Mers du bassin de l'oc\xE9an Atlantique"
     words:
-    - Mer Noire
+    - Noir
     - Mer Baltique
-    - "Mer M\xE9diterran\xE9e"
+    - "M\xE9diterran\xE9e"
     - Mer d'Azov
     themeIcon: {fileID: 0}
   - themeName: Styles de chaussures classiques
     words:
-    - Loafers
-    - Richelieu
+    - Mocassins
+    - Richelieus
     - Derby
     - Slip-on
     themeIcon: {fileID: 0}
@@ -47,5 +47,5 @@ MonoBehaviour:
     - "Am\xE9lanchier"
     - Prune-cerise
     - "Ch\xE8vrefeuille"
-    - "M\xFBrier"
+    - "M\xFBre"
     themeIcon: {fileID: 0}

@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 17
   themeGroup:
-  - themeName: Deciduous Trees
+  - themeName: Deciduous trees
     words:
     - Oak
     - Birch
-    - Ash Tree
-    - Linden
+    - Ash tree
+    - Linden tree
     themeIcon: {fileID: 0}
-  - themeName: Conifers
+  - themeName: Coniferous trees
     words:
     - Pine
     - Spruce
     - Larch
-    - Fir
+    - Fir tree
     themeIcon: {fileID: 0}
-  - themeName: Types of Kitchen Appliances
+  - themeName: Types of household kitchen appliances
     words:
     - Mixer
     - Blender
     - Toaster
     - Multicooker
     themeIcon: {fileID: 0}
-  - themeName: Bread and Bakery Products
+  - themeName: Bakery products
     words:
     - Baguette
     - Kalach
-    - Sweet Bun
+    - Sweet bun
     - Croissant
     themeIcon: {fileID: 0}
-  - themeName: Ball Sports
+  - themeName: Ball sports
     words:
     - Volleyball
     - Basketball

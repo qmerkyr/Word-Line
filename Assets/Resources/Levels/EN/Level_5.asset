@@ -28,14 +28,14 @@ MonoBehaviour:
     - Flamingo
     - Owl
     themeIcon: {fileID: 0}
-  - themeName: World Currencies
+  - themeName: World currencies
     words:
     - Ruble
     - Dollar
     - Euro
     - Yen
     themeIcon: {fileID: 0}
-  - themeName: Precious Gemstones
+  - themeName: Gemstones
     words:
     - Diamond
     - Emerald
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Literary Genres
     words:
     - Comedy
-    - Detective Story
-    - Science Fiction
+    - Detective novel
+    - Science fiction
     - Tragedy
     themeIcon: {fileID: 0}

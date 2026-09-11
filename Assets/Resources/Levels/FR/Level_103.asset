@@ -16,7 +16,7 @@ MonoBehaviour:
   themeGroup:
   - themeName: "V\xE9hicules"
     words:
-    - Autobus
+    - Bus
     - "H\xE9licopt\xE8re"
     - "Bateau \xE0 vapeur"
     - Tramway

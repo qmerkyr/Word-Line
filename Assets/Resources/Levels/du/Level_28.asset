@@ -21,9 +21,9 @@ MonoBehaviour:
     - Traubenkirsche
     - Schneeball
     themeIcon: {fileID: 0}
-  - themeName: Beeren, die niedrig an krautigen Pflanzen wachsen
+  - themeName: Beeren, die niedrig auf krautigen Pflanzen wachsen
     words:
-    - Moosbeere
+    - Preiselbeere
     - Preiselbeere
     - Walderdbeere
     - Moltebeere
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Gusli
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: "Sanit\xE4relemente"
+  - themeName: "Elemente der Sanit\xE4rtechnik"
     words:
     - Mischbatterie
     - Siphon
     - Waschbecken
-    - Waschtisch
+    - Waschbecken
     themeIcon: {fileID: 0}

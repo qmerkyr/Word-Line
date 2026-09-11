@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 6
   themeGroup:
-  - themeName: Stone Fruits
+  - themeName: Fruits with one pit
     words:
     - Peach
     - Apricot
     - Plum
     - Cherry
     themeIcon: {fileID: 0}
-  - themeName: Citrus Fruits
+  - themeName: Citrus fruits
     words:
     - Orange
     - Lemon
     - Grapefruit
     - Tangerine
     themeIcon: {fileID: 0}
-  - themeName: Dog Breed Groups
+  - themeName: Dog breed groups
     words:
     - Dachshund
     - Poodle
-    - Shepherd Dog
-    - Bolognese
+    - Shepherd dog
+    - Bichon
     themeIcon: {fileID: 0}
-  - themeName: Physical Quantities
+  - themeName: Physical quantities
     words:
     - Mass
     - Speed
     - Pressure
     - Density
     themeIcon: {fileID: 0}
-  - themeName: Musical Registers and Voice Types
+  - themeName: Musical registers and voices
     words:
     - Soprano
     - Tenor

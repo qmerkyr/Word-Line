@@ -17,13 +17,13 @@ MonoBehaviour:
   - themeName: Ozeane der Erde
     words:
     - Pazifik
-    - Atlantik
-    - Indischer
-    - Nordpolarmeer
+    - Atlantisch
+    - Indisch
+    - Arktischer Ozean
     themeIcon: {fileID: 0}
   - themeName: Meere des Atlantikbeckens
     words:
-    - Schwarzes Meer
+    - Schwarz
     - Ostsee
     - Mittelmeer
     - Asowsches Meer
@@ -35,12 +35,12 @@ MonoBehaviour:
     - Derby
     - Slipper
     themeIcon: {fileID: 0}
-  - themeName: "Geometrische K\xF6rper"
+  - themeName: "R\xE4umliche geometrische K\xF6rper"
     words:
     - Pyramide
     - Zylinder
     - Kegel
-    - Quader
+    - Parallelepiped
     themeIcon: {fileID: 0}
   - themeName: "Gartenbeeren und Strauchfr\xFCchte"
     words:

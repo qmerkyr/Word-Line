@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 108
   themeGroup:
-  - themeName: Freshwater Fish
+  - themeName: Freshwater fish
     words:
     - Zander
-    - Crucian Carp
+    - Crucian carp
     - Pike
     - Burbot
     themeIcon: {fileID: 0}
-  - themeName: Saltwater Fish
+  - themeName: Sea fish
     words:
     - Flounder
     - Mackerel
     - Tuna
     - Halibut
     themeIcon: {fileID: 0}
-  - themeName: School Subjects
+  - themeName: School subjects
     words:
     - Algebra
     - Geography
     - Biology
     - History
     themeIcon: {fileID: 0}
-  - themeName: Types of Footwear
+  - themeName: Types of footwear
     words:
     - Loafers
     - Moccasins
     - Boots
     - Sandals
     themeIcon: {fileID: 0}
-  - themeName: Music Genres
+  - themeName: Music genres
     words:
     - Jazz
     - Reggae

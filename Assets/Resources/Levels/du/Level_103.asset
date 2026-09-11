@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: Reparaturwerkzeuge
     words:
     - Hammer
-    - Schraubendreher
-    - Kombizange
+    - Schraubenzieher
+    - Zange
     - "S\xE4ge"
     themeIcon: {fileID: 0}

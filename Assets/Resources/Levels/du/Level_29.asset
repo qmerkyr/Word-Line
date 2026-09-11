@@ -21,15 +21,15 @@ MonoBehaviour:
     - Igel
     - "Streifenh\xF6rnchen"
     themeIcon: {fileID: 0}
-  - themeName: "S\xE4ugetiere, die Wintervorr\xE4te anlegen, ohne Winterschlaf zu
-      halten"
+  - themeName: "S\xE4ugetiere, die f\xFCr den Winter Vorr\xE4te anlegen, ohne Winterschlaf
+      zu halten"
     words:
     - "Eichh\xF6rnchen"
     - Hase
     - Pfeifhase
     - Wolf
     themeIcon: {fileID: 0}
-  - themeName: "Sitzm\xF6bel f\xFCr eine Person"
+  - themeName: "M\xF6bel zum Sitzen f\xFCr eine Person"
     words:
     - Hocker
     - Sessel
@@ -41,12 +41,12 @@ MonoBehaviour:
     - Sofa
     - Liege
     - Liegesofa
-    - Couch
+    - Sofa
     themeIcon: {fileID: 0}
   - themeName: Schulschreibwaren
     words:
-    - Schulheft
+    - Heft
     - "Federm\xE4ppchen"
     - Zirkel
-    - Spitzer
+    - Anspitzer
     themeIcon: {fileID: 0}

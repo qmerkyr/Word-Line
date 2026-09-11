@@ -28,21 +28,21 @@ MonoBehaviour:
     - Tokio
     - Hanoi
     themeIcon: {fileID: 0}
-  - themeName: Kochgeschirr zum Kochen
+  - themeName: Kochgeschirr
     words:
-    - Kochtopf
+    - Topf
     - Kessel
-    - Stielkasserolle
+    - "Sch\xF6pfkelle"
     - Schnellkochtopf
     themeIcon: {fileID: 0}
-  - themeName: Arten von Zirkusartisten
+  - themeName: Zirkusartisten-Arten
     words:
     - Jongleur
     - Akrobat
     - Zauberer
     - Clown
     themeIcon: {fileID: 0}
-  - themeName: Robbenartige
+  - themeName: "Meeres-Flossenf\xFC\xDFer"
     words:
     - Robbe
     - Walross

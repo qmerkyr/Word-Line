@@ -26,7 +26,7 @@ MonoBehaviour:
     - Perlgraupen
     - Hirse
     - "Gerstengr\xFCtze"
-    - Tlokno
+    - Faser
     themeIcon: {fileID: 0}
   - themeName: Arten von Streichinstrumenten
     words:
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Gusli
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: "Arten nat\xFCrlicher Brennstoffe"
+  - themeName: "Arten von nat\xFCrlichem Brennstoff"
     words:
     - Torf
     - Kohle
     - Anthrazit
-    - "\xD6lschiefer"
+    - Schiefer
     themeIcon: {fileID: 0}

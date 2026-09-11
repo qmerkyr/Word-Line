@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 99
   themeGroup:
-  - themeName: Automotorkomponenten
+  - themeName: Komponenten des Automotors
     words:
     - Kolben
     - Kurbelwelle
     - Zylinder
     - Ventil
     themeIcon: {fileID: 0}
-  - themeName: Komponenten des Automobilgetriebes
+  - themeName: Komponenten des Fahrzeuggetriebes
     words:
     - Kupplung
     - Getriebe
-    - Kardanwelle
-    - Differential
+    - Kardangelenk
+    - Differentialgetriebe
     themeIcon: {fileID: 0}
   - themeName: "Altgriechische G\xF6tter"
     words:

@@ -35,17 +35,17 @@ MonoBehaviour:
     - Cello
     - Kontrabass
     themeIcon: {fileID: 0}
-  - themeName: Arten von Zupfinstrumenten
+  - themeName: Gezupfte Saiteninstrumente
     words:
     - Balalaika
     - Gusli
     - Domra
     - Ukulele
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Sanit\xE4rausstattung"
+  - themeName: "Arten von Sanit\xE4rausr\xFCstung"
     words:
     - Mischbatterie
     - Waschbecken
-    - WC
+    - Toilette
     - Siphon
     themeIcon: {fileID: 0}

@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 92
   themeGroup:
-  - themeName: Chemical Elements Named After Scientists
+  - themeName: Chemical elements named after scientists
     words:
     - Curium
     - Einsteinium
     - Mendelevium
     - Nobelium
     themeIcon: {fileID: 0}
-  - themeName: Chemical Elements Named After Countries or Continents
+  - themeName: Chemical elements named after countries or continents
     words:
     - Polonium
     - Francium
     - Ruthenium
     - Americium
     themeIcon: {fileID: 0}
-  - themeName: Chemical Elements Named After Cities or Places
+  - themeName: Chemical elements named after cities or places
     words:
     - Berkelium
     - Lutetium
     - Hafnium
     - Dubnium
     themeIcon: {fileID: 0}
-  - themeName: Chemical Elements Named After Celestial Bodies or Gods
+  - themeName: Chemical elements named after celestial bodies or gods
     words:
     - Selenium
     - Uranus
     - Thorium
     - Neptunium
     themeIcon: {fileID: 0}
-  - themeName: Noble (Inert) Gases
+  - themeName: Noble gases
     words:
     - Helium
     - Neon

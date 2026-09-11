@@ -32,8 +32,8 @@ MonoBehaviour:
     words:
     - Pedal
     - Kette
-    - Speiche
-    - Nippel
+    - Stricknadel
+    - Ventil
     themeIcon: {fileID: 0}
   - themeName: "N\xE4hzubeh\xF6r"
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Stecknadel
     - "N\xE4hgarn"
     themeIcon: {fileID: 0}
-  - themeName: Kriegsschiffe
+  - themeName: Seeschiffe
     words:
     - Schlachtschiff
     - Fregatte

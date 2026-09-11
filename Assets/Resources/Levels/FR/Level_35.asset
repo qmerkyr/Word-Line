@@ -16,17 +16,17 @@ MonoBehaviour:
   themeGroup:
   - themeName: "Groupes de races de chats (\xE0 poil long)"
     words:
-    - Persan
+    - Persane
     - Maine Coon
-    - Angora turc
+    - Angora
     - "Sib\xE9rien"
     themeIcon: {fileID: 0}
   - themeName: "Groupes de races de chats (\xE0 poil court)"
     words:
-    - British Shorthair
+    - Britannique
     - Siamois
-    - Bengal
-    - Sphynx
+    - Bengale
+    - Sphinx
     themeIcon: {fileID: 0}
   - themeName: Instruments optiques d'observation
     words:
@@ -42,7 +42,7 @@ MonoBehaviour:
     - "Op\xE9rette"
     - "Com\xE9die musicale"
     themeIcon: {fileID: 0}
-  - themeName: "L\xE9gumes-racines"
+  - themeName: "L\xE9gumes-racines du potager"
     words:
     - Betterave
     - Navet

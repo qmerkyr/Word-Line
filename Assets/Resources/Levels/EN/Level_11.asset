@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 11
   themeGroup:
-  - themeName: Bread and Bakery Products
+  - themeName: Bakery products
     words:
-    - Loaf
+    - Loaf of bread
     - Baguette
     - Kalach
     - Lavash
     themeIcon: {fileID: 0}
-  - themeName: Spices and Seasonings
+  - themeName: Spices and seasonings
     words:
     - Cinnamon
-    - Clove
+    - Carnation
     - Vanilla
     - Saffron
     themeIcon: {fileID: 0}
-  - themeName: Leisure and Hobbies
+  - themeName: Free time and hobbies
     words:
     - Knitting
     - Origami
-    - Metal Chasing
-    - Embroidery
+    - Coin minting
+    - Embroidering
     themeIcon: {fileID: 0}
-  - themeName: Autumn and Nature
+  - themeName: Autumn and nature
     words:
-    - Leaf Fall
+    - Leaf fall
     - Frost
     - Harvest
     - Slush
     themeIcon: {fileID: 0}
-  - themeName: Plumbing Fixtures
+  - themeName: Plumbing fixtures
     words:
-    - Faucet
+    - Mixer tap
     - Sink
     - Siphon
-    - Washstand
+    - Washbasin
     themeIcon: {fileID: 0}

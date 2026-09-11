@@ -21,7 +21,7 @@ MonoBehaviour:
     - Sapin
     - "C\xE8dre"
     themeIcon: {fileID: 0}
-  - themeName: Arbres feuillus
+  - themeName: "Arbres \xE0 feuilles caduques"
     words:
     - "Ch\xE2taigne"
     - Peuplier
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Blues
     - Flamenco
     themeIcon: {fileID: 0}
-  - themeName: Appareils de cuisine
+  - themeName: Ustensiles de cuisine
     words:
     - Grille-pain
     - Mixeur
-    - Batteur
+    - Mixeur
     - Bouilloire
     themeIcon: {fileID: 0}

@@ -43,7 +43,7 @@ MonoBehaviour:
     - Thorium
     - Neptunium
     themeIcon: {fileID: 0}
-  - themeName: Gaz nobles (inertes)
+  - themeName: Gaz nobles
     words:
     - "H\xE9lium"
     - "N\xE9on"

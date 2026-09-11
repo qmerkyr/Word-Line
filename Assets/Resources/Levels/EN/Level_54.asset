@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 54
   themeGroup:
-  - themeName: Mammals of Africa
+  - themeName: Mammals of African fauna
     words:
     - Zebra
     - Hippopotamus
     - Hyena
     - Meerkat
     themeIcon: {fileID: 0}
-  - themeName: Mammals of Australia
+  - themeName: Mammals of Australian fauna
     words:
     - Kangaroo
     - Koala
     - Wombat
     - Platypus
     themeIcon: {fileID: 0}
-  - themeName: Book Binding Elements
+  - themeName: Elements of a book's binding
     words:
-    - Spine
+    - Book spine
     - Endpaper
-    - Title Page
-    - Dust Jacket
+    - Title
+    - Dust jacket
     themeIcon: {fileID: 0}
-  - themeName: Parts of a Bowed String Instrument
+  - themeName: Parts of a bowed string instrument
     words:
     - Bow
-    - Tuning Peg
-    - Neck
-    - Chin Rest
+    - Tuning peg
+    - Vulture
+    - Chin rest
     themeIcon: {fileID: 0}
-  - themeName: Types of Individual Desserts
+  - themeName: Types of individual desserts
     words:
     - Tiramisu
     - Cheesecake
-    - "Souffl\xE9"
+    - Souffle
     - Mousse
     themeIcon: {fileID: 0}

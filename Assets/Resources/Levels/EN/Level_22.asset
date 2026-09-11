@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 22
   themeGroup:
-  - themeName: Tropical Fruits with One Large Pit
+  - themeName: Tropical fruits with one large pit
     words:
     - Mango
     - Avocado
     - Lychee
     - Rambutan
     themeIcon: {fileID: 0}
-  - themeName: Tropical Fruits with Many Small Seeds
+  - themeName: Tropical fruits with many small seeds
     words:
-    - Passion Fruit
-    - Dragon Fruit
+    - Passion fruit
+    - Pitaya
     - Guava
     - Fig
     themeIcon: {fileID: 0}
-  - themeName: Membrane Percussion Instruments
+  - themeName: Membranophones (percussion with membrane)
     words:
     - Timpani
     - Djembe
     - Tambourine
     - Bongo
     themeIcon: {fileID: 0}
-  - themeName: Percussion Instruments Without a Membrane (Idiophones)
+  - themeName: Idiophones (membraneless percussion)
     words:
     - Xylophone
     - Maracas
-    - Ratchet
+    - Rattle
     - Triangle
     themeIcon: {fileID: 0}
-  - themeName: Chess Pieces
+  - themeName: Chess pieces
     words:
     - Queen
     - Rook
     - Pawn
-    - Knight
+    - Rider
     themeIcon: {fileID: 0}

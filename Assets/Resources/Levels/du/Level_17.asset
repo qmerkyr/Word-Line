@@ -28,9 +28,9 @@ MonoBehaviour:
     - "L\xE4rche"
     - Tanne
     themeIcon: {fileID: 0}
-  - themeName: "Arten von K\xFCchenger\xE4ten"
+  - themeName: "Arten von Haushaltsk\xFCchenger\xE4ten"
     words:
-    - Handmixer
+    - Mixer
     - Mixer
     - Toaster
     - Multikocher
@@ -39,10 +39,10 @@ MonoBehaviour:
     words:
     - Baguette
     - Kalatsch
-    - "Hefegeb\xE4ck"
+    - "Milchbr\xF6tchen"
     - Croissant
     themeIcon: {fileID: 0}
-  - themeName: Ballsportarten
+  - themeName: Ballspiele
     words:
     - Volleyball
     - Basketball

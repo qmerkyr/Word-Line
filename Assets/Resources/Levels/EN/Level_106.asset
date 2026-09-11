@@ -14,18 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 106
   themeGroup:
-  - themeName: Purebred Dogs
+  - themeName: Purebred dogs
     words:
     - Dachshund
     - Poodle
     - Rottweiler
     - Doberman
     themeIcon: {fileID: 0}
-  - themeName: Purebred Cats
+  - themeName: Purebred cats
     words:
-    - Sphynx
+    - Sphinx
     - Maine Coon
-    - Burmese
+    - Myanmar
     - Serval
     themeIcon: {fileID: 0}
   - themeName: Measuring Instruments
@@ -35,14 +35,14 @@ MonoBehaviour:
     - Voltmeter
     - Anemometer
     themeIcon: {fileID: 0}
-  - themeName: Wardrobe Elements
+  - themeName: Wardrobe elements
     words:
     - Vest
-    - Blazer
+    - Jacket
     - Jeans
     - Cardigan
     themeIcon: {fileID: 0}
-  - themeName: Citrus Fruits
+  - themeName: Citrus fruits
     words:
     - Grapefruit
     - Pomelo

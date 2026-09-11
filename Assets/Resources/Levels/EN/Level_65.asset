@@ -21,28 +21,28 @@ MonoBehaviour:
     - Blueberry
     - Lingonberry
     themeIcon: {fileID: 0}
-  - themeName: Types of Natural Disasters
+  - themeName: Types of natural disasters
     words:
     - Earthquake
     - Tsunami
     - Hurricane
     - Eruption
     themeIcon: {fileID: 0}
-  - themeName: Sports Equipment
+  - themeName: Sports equipment
     words:
-    - Jump Rope
+    - Jump rope
     - Dumbbell
     - Hoop
     - Barbell
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliances
+  - themeName: Kitchen appliances
     words:
     - Microwave
     - Refrigerator
     - Blender
     - Toaster
     themeIcon: {fileID: 0}
-  - themeName: Geometric Shapes
+  - themeName: Geometric shapes
     words:
     - Square
     - Triangle

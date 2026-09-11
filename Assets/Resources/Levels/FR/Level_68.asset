@@ -23,21 +23,21 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Groupes de races de chiens
     words:
-    - Berger
+    - Chien de berger
     - Caniche
     - Teckel
     - Dogue
     themeIcon: {fileID: 0}
-  - themeName: Instruments de mesure des grandeurs physiques
+  - themeName: Appareils de mesure des grandeurs physiques
     words:
     - "Thermom\xE8tre"
     - Balance
     - "R\xE8gle"
     - "Barom\xE8tre"
     themeIcon: {fileID: 0}
-  - themeName: "Types d'\xE9quipements sanitaires"
+  - themeName: Types de sanitaires
     words:
-    - Lavabo
+    - "\xC9vier"
     - Mitigeur
     - Toilettes
     - Baignoire

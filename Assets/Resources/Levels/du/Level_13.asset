@@ -25,12 +25,12 @@ MonoBehaviour:
     words:
     - Preiselbeere
     - Heidelbeere
-    - Moosbeere
+    - Preiselbeere
     - Moltebeere
     themeIcon: {fileID: 0}
-  - themeName: Arten von Kopfbedeckungen
+  - themeName: Kopfbedeckungsarten
     words:
-    - Barett
+    - "Baskenm\xFCtze"
     - Panamahut
     - "Schirmm\xFCtze"
     - Sombrero
@@ -39,7 +39,7 @@ MonoBehaviour:
     words:
     - Hobel
     - Stechbeitel
-    - Stemmeisen
+    - "Mei\xDFel"
     - Zange
     themeIcon: {fileID: 0}
   - themeName: Astronomische Instrumente
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Teleskop
     - Sextant
     - Astrolabium
-    - Chronograf
+    - Chronograph
     themeIcon: {fileID: 0}

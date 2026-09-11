@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 109
   themeGroup:
-  - themeName: Bowed Instruments
+  - themeName: Bowed instruments
     words:
     - Cello
     - Viola
-    - Double Bass
+    - Double bass
     - Violin
     themeIcon: {fileID: 0}
-  - themeName: Plucked Instruments
+  - themeName: Plucked instruments
     words:
     - Balalaika
     - Gusli
     - Ukulele
     - Mandolin
     themeIcon: {fileID: 0}
-  - themeName: Cosmic Phenomena
+  - themeName: Space phenomena
     words:
     - Eclipse
     - Supernova
     - Meteor Shower
-    - Aurora
+    - Glow
     themeIcon: {fileID: 0}
-  - themeName: Dishware Elements
+  - themeName: Elements of tableware
     words:
-    - Piala
-    - Salad Bowl
+    - Piala bowl
+    - Salad bowl
     - Saucer
     - Jug
     themeIcon: {fileID: 0}
-  - themeName: Types of Precipitation
+  - themeName: Types of precipitation
     words:
     - Drizzle
     - Hail

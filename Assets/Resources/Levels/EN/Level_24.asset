@@ -14,19 +14,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 24
   themeGroup:
-  - themeName: Evergreen Conifers
+  - themeName: Coniferous evergreen trees
     words:
     - Pine
     - Spruce
-    - Fir
+    - Fir tree
     - Cedar
     themeIcon: {fileID: 0}
-  - themeName: Deciduous Conifers and Shrubs
+  - themeName: Deciduous conifers and shrubs
     words:
     - Larch
-    - Dawn Redwood
-    - Bald Cypress
-    - Golden Larch
+    - Metasequoia
+    - Bald cypress
+    - Douglas fir
     themeIcon: {fileID: 0}
   - themeName: Units of Length and Distance
     words:
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Carat
     - Pood
     themeIcon: {fileID: 0}
-  - themeName: Weather Phenomena with Electrical Discharges
+  - themeName: Weather phenomena with electric discharges
     words:
     - Thunderstorm
     - Lightning
     - Heat Lightning
-    - Sheet Lightning
+    - Flare
     themeIcon: {fileID: 0}

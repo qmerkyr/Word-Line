@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 15
   themeGroup:
-  - themeName: Types of Heeled Shoes
+  - themeName: Types of heeled shoes
     words:
-    - Stilettos
+    - Hairpins
     - Clogs
-    - Ankle Boots
+    - Ankle boots
     - Mules
     themeIcon: {fileID: 0}
-  - themeName: Flat-Soled Shoes
+  - themeName: Flat shoes
     words:
     - Moccasins
-    - Ballet Flats
+    - Ballet flats
     - Espadrilles
-    - Top-Siders
+    - Boat shoes
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Furniture Elements
+  - themeName: Elements of kitchen furniture
     words:
     - Countertop
     - Stool
-    - China Cabinet
     - Sideboard
+    - Buffet
     themeIcon: {fileID: 0}
-  - themeName: Weather Phenomena with Precipitation
+  - themeName: Weather phenomena with precipitation
     words:
     - Snowfall
     - Downpour
     - Drizzle
     - Hail
     themeIcon: {fileID: 0}
-  - themeName: Sports Apparatus
+  - themeName: Sports apparatus
     words:
-    - Parallel Bars
+    - Parallel bars
     - Dumbbell
-    - Horizontal Bar
+    - Horizontal bar
     - Trampoline
     themeIcon: {fileID: 0}

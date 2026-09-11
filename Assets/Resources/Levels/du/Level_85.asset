@@ -30,19 +30,19 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Meeresbewohner
     words:
-    - Krake
+    - Oktopus
     - Qualle
     - Krabbe
-    - Kalmar
+    - Tintenfisch
     themeIcon: {fileID: 0}
-  - themeName: Geometrische Formen
+  - themeName: Geometrische Figuren
     words:
     - Quadrat
     - Dreieck
     - Oval
     - Raute
     themeIcon: {fileID: 0}
-  - themeName: Arten von Kleidung
+  - themeName: Kleidungsarten
     words:
     - Pullover
     - Jacke

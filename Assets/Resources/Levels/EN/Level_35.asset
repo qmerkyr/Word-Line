@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 35
   themeGroup:
-  - themeName: Cat Breed Groups (Longhaired)
+  - themeName: Cat breed groups (long-haired)
     words:
     - Persian
     - Maine Coon
     - Angora
     - Siberian
     themeIcon: {fileID: 0}
-  - themeName: Cat Breed Groups (Shorthaired)
+  - themeName: Cat breed groups (short-haired)
     words:
-    - British Shorthair
+    - British
     - Siamese
     - Bengal
-    - Sphynx
+    - Sphinx
     themeIcon: {fileID: 0}
-  - themeName: Optical Observation Instruments
+  - themeName: Optical observation instruments
     words:
     - Periscope
     - Binoculars
@@ -42,9 +42,9 @@ MonoBehaviour:
     - Operetta
     - Musical
     themeIcon: {fileID: 0}
-  - themeName: Root Vegetables
+  - themeName: Garden root vegetables
     words:
-    - Beetroot
+    - Beet
     - Turnip
     - Rutabaga
     - Radish

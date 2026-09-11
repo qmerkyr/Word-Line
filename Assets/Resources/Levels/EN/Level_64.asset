@@ -21,31 +21,31 @@ MonoBehaviour:
     - Zucchini
     - Eggplant
     themeIcon: {fileID: 0}
-  - themeName: Keyboard Instruments
+  - themeName: Musical keyboard instruments
     words:
     - Piano
     - Organ
     - Accordion
     - Harpsichord
     themeIcon: {fileID: 0}
-  - themeName: Landscape Relief Elements
+  - themeName: Elements of landscape relief
     words:
     - Hill
     - Plain
     - Ravine
     - Gorge
     themeIcon: {fileID: 0}
-  - themeName: Office Supplies for Fastening
+  - themeName: Office supplies for fastening
     words:
-    - Paperclip
+    - Paper clip
     - Stapler
     - Glue
-    - Tape
+    - Scotch tape
     themeIcon: {fileID: 0}
-  - themeName: Types of Footwear
+  - themeName: Types of footwear
     words:
     - Sneakers
     - Boots
-    - Shoes
+    - Boots
     - Sandals
     themeIcon: {fileID: 0}

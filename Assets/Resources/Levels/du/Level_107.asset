@@ -28,21 +28,21 @@ MonoBehaviour:
     - Kastanie
     - Linde
     themeIcon: {fileID: 0}
-  - themeName: "K\xFCchenger\xE4te"
+  - themeName: "K\xFCchentechnik"
     words:
     - Mixer
     - Mikrowelle
     - Toaster
     - Multikocher
     themeIcon: {fileID: 0}
-  - themeName: Malerei-Genres
+  - themeName: Malereigenres
     words:
     - Stillleben
     - Landschaft
     - "Portr\xE4t"
-    - Marinemalerei
+    - Marina
     themeIcon: {fileID: 0}
-  - themeName: "Schl\xE4gersportarten"
+  - themeName: Racketsportarten
     words:
     - Badminton
     - Squash

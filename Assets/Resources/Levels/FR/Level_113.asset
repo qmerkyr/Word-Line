@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 113
   themeGroup:
-  - themeName: Confiseries
+  - themeName: Confiserie
     words:
     - "Pain d'\xE9pices"
     - "P\xE2te de fruits"
-    - "Chou \xE0 la cr\xE8me"
+    - "P\xE2te \xE0 choux"
     - Guimauve
     themeIcon: {fileID: 0}
-  - themeName: Types de combustibles
+  - themeName: Types de carburant
     words:
     - Essence
     - Tourbe

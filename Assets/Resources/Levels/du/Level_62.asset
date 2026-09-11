@@ -14,28 +14,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 62
   themeGroup:
-  - themeName: Bestandteile eines Bestecks
+  - themeName: Bestandteile des Essbestecks
     words:
     - Gabel
     - "L\xF6ffel"
-    - Tafelmesser
+    - Tischmesser
     - "Sch\xF6pfkelle"
     themeIcon: {fileID: 0}
-  - themeName: Arten von Kopfbedeckungen
+  - themeName: Kopfbedeckungsarten
     words:
     - "M\xFCtze"
-    - Kappe
+    - "M\xFCtze"
     - Hut
-    - Barett
+    - "Baskenm\xFCtze"
     themeIcon: {fileID: 0}
   - themeName: Meerestiere
     words:
     - Delfin
-    - Krake
+    - Oktopus
     - Hai
     - Pottwal
     themeIcon: {fileID: 0}
-  - themeName: Wohnungsbeleuchtung
+  - themeName: "Beleuchtungsger\xE4te in der Wohnung"
     words:
     - Kronleuchter
     - Stehlampe

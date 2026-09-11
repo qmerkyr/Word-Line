@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 59
   themeGroup:
-  - themeName: Russian Folk Dances
+  - themeName: Russian folk dances
     words:
     - Kalinka
     - Barynya
     - Quadrille
     - Trepak
     themeIcon: {fileID: 0}
-  - themeName: Latin Ballroom Dances
+  - themeName: Latin ballroom dances
     words:
     - Samba
     - Rumba
-    - Cha-Cha-Cha
-    - Paso Doble
+    - Cha-cha-cha
+    - Paso doble
     themeIcon: {fileID: 0}
-  - themeName: Types of Winds and Air Currents
+  - themeName: Types of wind and air currents
     words:
     - Breeze
     - Monsoon
-    - Trade Wind
+    - Trade wind
     - Squall
     themeIcon: {fileID: 0}
-  - themeName: Types of Long Pasta
+  - themeName: Types of long pasta
     words:
     - Spaghetti
     - Bucatini
     - Capellini
     - Fettuccine
     themeIcon: {fileID: 0}
-  - themeName: Personal Protective Equipment in Construction
+  - themeName: Personal protective equipment in construction
     words:
-    - Hard Hat
+    - Helmet
     - Respirator
-    - Safety Goggles
+    - Glasses
     - Earplugs
     themeIcon: {fileID: 0}

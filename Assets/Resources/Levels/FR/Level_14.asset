@@ -40,7 +40,7 @@ MonoBehaviour:
     - Coriandre
     - Cardamome
     - Cumin
-    - Clou de girofle
+    - "\u0152illet"
     themeIcon: {fileID: 0}
   - themeName: "Types de corps c\xE9lestes"
     words:

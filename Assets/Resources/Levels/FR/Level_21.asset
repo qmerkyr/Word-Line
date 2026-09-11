@@ -26,7 +26,7 @@ MonoBehaviour:
     - Canneberge
     - Airelle rouge
     - Fraise des bois
-    - "M\xFBre arctique"
+    - "Plaquebi\xE8re"
     themeIcon: {fileID: 0}
   - themeName: "Instruments \xE0 cordes frott\xE9es"
     words:
@@ -39,13 +39,13 @@ MonoBehaviour:
     words:
     - "Balala\xEFka"
     - Harpe
-    - Gousli
+    - Gusli
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments sanitaires"
+  - themeName: "\xC9l\xE9ments de plomberie"
     words:
     - Mitigeur
     - Siphon
+    - "\xC9vier"
     - Lavabo
-    - Vasque
     themeIcon: {fileID: 0}

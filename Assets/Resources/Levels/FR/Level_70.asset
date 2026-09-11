@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 70
   themeGroup:
-  - themeName: Organes internes (digestion)
+  - themeName: Organes internes humains (digestion)
     words:
     - Estomac
     - "\u0152sophage"
     - Foie
     - Intestin
     themeIcon: {fileID: 0}
-  - themeName: Organes internes (respiration et circulation)
+  - themeName: Organes internes humains (respiration et circulation)
     words:
     - Poumons
     - "C\u0153ur"
@@ -30,7 +30,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "Sports d'\xE9quipe sur glace"
     words:
-    - Hockey sur glace
+    - Hockey
     - Curling
     - Bandy
     - Eisstock
@@ -40,12 +40,12 @@ MonoBehaviour:
     - Rugby
     - Football
     - Cricket
-    - Crosse
+    - Crosse canadienne
     themeIcon: {fileID: 0}
   - themeName: Outils de menuiserie
     words:
     - "Ciseau \xE0 bois"
-    - "B\xE9dane"
+    - Ciseau
     - Rabot
     - Burin
     themeIcon: {fileID: 0}

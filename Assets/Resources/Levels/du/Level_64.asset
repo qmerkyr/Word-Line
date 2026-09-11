@@ -21,28 +21,28 @@ MonoBehaviour:
     - Zucchini
     - Aubergine
     themeIcon: {fileID: 0}
-  - themeName: Tasteninstrumente
+  - themeName: Musikalische Tasteninstrumente
     words:
     - Klavier
     - Orgel
     - Akkordeon
     - Cembalo
     themeIcon: {fileID: 0}
-  - themeName: Landschaftsreliefelemente
+  - themeName: Elemente des Landschaftsreliefs
     words:
     - "H\xFCgel"
     - Ebene
-    - Graben
+    - Schlucht
     - Schlucht
     themeIcon: {fileID: 0}
   - themeName: "B\xFCrobedarf zum Heften"
     words:
     - "B\xFCroklammer"
     - Hefter
-    - Kleber
+    - Klebstoff
     - Klebeband
     themeIcon: {fileID: 0}
-  - themeName: Arten von Schuhen
+  - themeName: Schuharten
     words:
     - Turnschuhe
     - Stiefel

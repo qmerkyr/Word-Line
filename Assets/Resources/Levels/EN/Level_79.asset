@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 79
   themeGroup:
-  - themeName: Volcanoes of the World
+  - themeName: Volcanoes of Earth
     words:
     - Vesuvius
     - Etna
     - Mount Fuji
     - Krakatoa
     themeIcon: {fileID: 0}
-  - themeName: Mountain Peaks
+  - themeName: Mountain peaks
     words:
     - Everest
     - Elbrus
     - Mont Blanc
     - Kilimanjaro
     themeIcon: {fileID: 0}
-  - themeName: Traditional Japanese Dishes
+  - themeName: Traditional Japanese dishes
     words:
     - Ramen
     - Sushi
     - Tempura
     - Takoyaki
     themeIcon: {fileID: 0}
-  - themeName: Traditional Mexican Dishes
+  - themeName: Traditional Mexican dishes
     words:
     - Taco
     - Burrito
     - Guacamole
     - Quesadilla
     themeIcon: {fileID: 0}
-  - themeName: Types of Office Sharpeners and Clips
+  - themeName: Types of pencil sharpeners and clips
     words:
     - Binder
-    - Paperclip
+    - Paper clip
     - Sharpener
     - Hole Punch
     themeIcon: {fileID: 0}

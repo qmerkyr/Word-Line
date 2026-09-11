@@ -28,21 +28,21 @@ MonoBehaviour:
     - Eggplant
     - Radish
     themeIcon: {fileID: 0}
-  - themeName: Household Appliances
+  - themeName: Household appliances
     words:
     - Refrigerator
-    - Vacuum Cleaner
+    - Vacuum cleaner
     - Television
     - Iron
     themeIcon: {fileID: 0}
   - themeName: Famous Rivers
     words:
     - Volga
-    - Amazon
+    - Amazon River
     - Nile
     - Danube
     themeIcon: {fileID: 0}
-  - themeName: Clothing Items
+  - themeName: Clothing items
     words:
     - Coat
     - Shirt

@@ -19,7 +19,7 @@ MonoBehaviour:
     - Plume
     - Rapidographe
     - Marqueur
-    - Feutre fin
+    - Avion de ligne
     themeIcon: {fileID: 0}
   - themeName: Fournitures pour corriger et marquer le texte
     words:
@@ -31,21 +31,21 @@ MonoBehaviour:
   - themeName: "Courants oc\xE9aniques (chauds)"
     words:
     - Gulf Stream
-    - Kuroshio
-    - "Courant du Br\xE9sil"
-    - Courant des Aiguilles
+    - Courant de Kuroshio
+    - "Br\xE9silien"
+    - Chas de l'aiguille
     themeIcon: {fileID: 0}
   - themeName: "Courants oc\xE9aniques (froids)"
     words:
     - Courant du Labrador
-    - "Courant du P\xE9rou"
-    - Courant de Californie
+    - "P\xE9ruvien"
+    - Californien
     - Courant de Benguela
     themeIcon: {fileID: 0}
-  - themeName: Appareils de cuisine pour hacher
+  - themeName: Ustensiles de cuisine pour hacher
     words:
     - Mixeur
-    - Hachoir
+    - "Hachoir \xE0 viande"
     - "R\xE2pe"
-    - "Hachoir \xE9lectrique"
+    - Chopper
     themeIcon: {fileID: 0}

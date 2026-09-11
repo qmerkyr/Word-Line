@@ -14,17 +14,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 66
   themeGroup:
-  - themeName: Window Elements
+  - themeName: Window parts
     words:
     - Windowsill
-    - Double-Glazed Window
+    - Double-glazed window
     - Frame
-    - Curtain Rod
+    - Curtain rod
     themeIcon: {fileID: 0}
-  - themeName: Herbs and Spices
+  - themeName: Herbs and spices
     words:
     - Cinnamon
-    - Clove
+    - Carnation
     - Vanilla
     - Pepper
     themeIcon: {fileID: 0}
@@ -33,16 +33,16 @@ MonoBehaviour:
     - Wolf
     - Bear
     - Fox
-    - Wild Boar
+    - Wild boar
     themeIcon: {fileID: 0}
-  - themeName: Percussion Instruments
+  - themeName: Musical percussion instruments
     words:
     - Drum
     - Tambourine
     - Cymbals
     - Xylophone
     themeIcon: {fileID: 0}
-  - themeName: Types of Fog and Cloud Cover
+  - themeName: Types of fog and cloud weather
     words:
     - Fog
     - Haze

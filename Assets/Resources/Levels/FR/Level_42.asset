@@ -21,7 +21,7 @@ MonoBehaviour:
     - "Velours c\xF4tel\xE9"
     - Tricot
     themeIcon: {fileID: 0}
-  - themeName: "Herbes potag\xE8res"
+  - themeName: Herbes du jardin
     words:
     - Persil
     - Aneth
@@ -35,17 +35,17 @@ MonoBehaviour:
     - Ring
     - Piste
     themeIcon: {fileID: 0}
-  - themeName: "Syst\xE8mes d'\xE9criture anciens"
+  - themeName: "\xC9critures anciennes"
     words:
     - "Hi\xE9roglyphe"
     - Rune
     - Pictogramme
-    - "Cun\xE9iforme"
+    - "\xC9criture cun\xE9iforme"
     themeIcon: {fileID: 0}
   - themeName: Champignons
     words:
     - Bolet jaune
     - Bolet des bouleaux
-    - Chanterelle
+    - Girolle
     - Armillaire
     themeIcon: {fileID: 0}

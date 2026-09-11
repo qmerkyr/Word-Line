@@ -35,7 +35,7 @@ MonoBehaviour:
     - Mikrometer
     - Wasserwaage
     themeIcon: {fileID: 0}
-  - themeName: "Zeitmessger\xE4te"
+  - themeName: "Ger\xE4te zur Zeitmessung"
     words:
     - Chronometer
     - Stoppuhr
@@ -44,7 +44,7 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Arten von Kopfbedeckungen
     words:
-    - Barett
+    - "Baskenm\xFCtze"
     - "Schirmm\xFCtze"
     - Panamahut
     - Sombrero

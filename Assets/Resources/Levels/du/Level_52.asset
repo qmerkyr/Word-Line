@@ -28,24 +28,24 @@ MonoBehaviour:
     - Barsoi
     - Vorstehhund
     themeIcon: {fileID: 0}
-  - themeName: Blankwaffen (Stichwaffen)
+  - themeName: Stichwaffen
     words:
     - Florett
     - Degen
     - Stilett
     - Kontschar
     themeIcon: {fileID: 0}
-  - themeName: Blankwaffen (Hiebwaffen)
+  - themeName: Hieb- und Schneidwaffen
     words:
     - "S\xE4bel"
     - Schaschka
     - Jatagan
     - Pallasch
     themeIcon: {fileID: 0}
-  - themeName: Teilgebiete der Sprachwissenschaft
+  - themeName: Bereiche der Sprachwissenschaft
     words:
     - Phonetik
     - Syntax
     - Morphologie
-    - Lexikologie
+    - Wortschatz
     themeIcon: {fileID: 0}

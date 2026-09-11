@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_149
+  m_EditorClassIdentifier: 
+  levelID: 149
+  themeGroup:
+  - themeName: "Fl\xFCsse Europas"
+    words:
+    - Donau
+    - Rhein
+    - Elbe
+    - Oder
+    themeIcon: {fileID: 0}
+  - themeName: Meere des Pazifischen Ozeans
+    words:
+    - Japanisches Meer
+    - Gelbes Meer
+    - "S\xFCdchinesisches Meer"
+    - Beringmeer
+    themeIcon: {fileID: 0}
+  - themeName: "Ber\xFChmte Nationalparks"
+    words:
+    - Yellowstone
+    - Serengeti
+    - Kruger
+    - Banff
+    themeIcon: {fileID: 0}
+  - themeName: "Hauptst\xE4dte Nordamerikas"
+    words:
+    - Washington
+    - Ottawa
+    - Mexiko-Stadt
+    - Havanna
+    themeIcon: {fileID: 0}
+  - themeName: "Gr\xF6\xDFte Megast\xE4dte"
+    words:
+    - Tokio
+    - Shanghai
+    - Delhi
+    - Mexiko-Stadt
+    themeIcon: {fileID: 0}

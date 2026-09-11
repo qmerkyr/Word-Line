@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 69
   themeGroup:
-  - themeName: Milk-Based Drinks
+  - themeName: Milk-based drinks
     words:
     - Kefir
     - Ryazhenka
     - Yogurt
     - Cocoa
     themeIcon: {fileID: 0}
-  - themeName: Types of Winter Sports
+  - themeName: Types of winter sports
     words:
     - Biathlon
     - Freestyle
-    - Snowboarding
+    - Snowboard
     - Curling
     themeIcon: {fileID: 0}
-  - themeName: Upper Body Garments
+  - themeName: Upper body clothing items
     words:
     - Sweater
     - Shirt
-    - T-Shirt
-    - Blazer
+    - T-shirt
+    - Jacket
     themeIcon: {fileID: 0}
-  - themeName: Garden Tool Elements
+  - themeName: Elements of garden tools
     words:
     - Shovel
     - Rake
-    - Watering Can
+    - Watering can
     - Hoe
     themeIcon: {fileID: 0}
-  - themeName: Astronomical Objects
+  - themeName: Astronomical objects
     words:
     - Planet
     - Star

@@ -31,7 +31,7 @@ MonoBehaviour:
   - themeName: "W\xE4hrungen europ\xE4ischer L\xE4nder"
     words:
     - Euro
-    - Krone
+    - Baumkrone
     - Franken
     - Forint
     themeIcon: {fileID: 0}
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "Arten von Turnger\xE4ten"
     words:
     - Barren
-    - Schwebebalken
+    - Baumstamm
     - Ringe
     - Reck
     themeIcon: {fileID: 0}

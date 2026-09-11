@@ -28,10 +28,10 @@ MonoBehaviour:
     - Ricotta
     - Gorgonzola
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de structure d'un voilier"
+  - themeName: "\xC9l\xE9ments des structures d'un voilier"
     words:
     - "M\xE2t"
-    - "Barre \xE0 roue"
+    - Roue de gouvernail
     - Quille
     - Pont
     themeIcon: {fileID: 0}
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - Short
     - Leggings
-    - "D\xE9bardeur court"
-    - Collants
+    - "D\xE9bardeur"
+    - Leggings
     themeIcon: {fileID: 0}

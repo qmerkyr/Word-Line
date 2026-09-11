@@ -17,20 +17,20 @@ MonoBehaviour:
   - themeName: Zimmerpflanzen
     words:
     - Kaktus
-    - Gummibaum
+    - Ficus
     - Begonie
-    - Aloe
+    - Scharlachrot
     themeIcon: {fileID: 0}
-  - themeName: Medizinische Berufe
+  - themeName: Berufe in der Medizin
     words:
     - Chirurg
     - Hausarzt
     - Kinderarzt
     - Augenarzt
     themeIcon: {fileID: 0}
-  - themeName: Fahrradelemente
+  - themeName: Fahrradteile
     words:
-    - Lenker
+    - Lenkrad
     - Sattel
     - Pedal
     - Kette

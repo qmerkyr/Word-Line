@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23e36450d82b5414aa5d49e2b192f768, type: 3}
+  m_Name: Level_162
+  m_EditorClassIdentifier: 
+  levelID: 162
+  themeGroup:
+  - themeName: Fleischfressende Pflanzen
+    words:
+    - Venusfliegenfalle
+    - Sonnentau
+    - Kannenpflanze
+    - Wasserschlauch
+    themeIcon: {fileID: 0}
+  - themeName: Algenarten
+    words:
+    - Kelp
+    - Spirulina
+    - Chlorella
+    - Blasentang
+    themeIcon: {fileID: 0}
+  - themeName: Arten von Moosen und Flechten
+    words:
+    - Torfmoos
+    - Frauenhaarmoos
+    - Rentierflechte
+    - "Isl\xE4ndisch Moos"
+    themeIcon: {fileID: 0}
+  - themeName: Farnarten
+    words:
+    - Adlerfarn
+    - Wurmfarn
+    - "Strau\xDFenfarn"
+    - Asplenium
+    themeIcon: {fileID: 0}
+  - themeName: Teile eines Blattes
+    words:
+    - Blattstiel
+    - Ader
+    - Schallplatte
+    - Blattrand
+    themeIcon: {fileID: 0}

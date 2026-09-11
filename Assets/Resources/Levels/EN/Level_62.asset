@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 62
   themeGroup:
-  - themeName: Components of a Table Setting
+  - themeName: Cutlery components
     words:
     - Fork
     - Spoon
-    - Table Knife
+    - Table knife
     - Ladle
     themeIcon: {fileID: 0}
-  - themeName: Types of Headwear
+  - themeName: Types of headwear
     words:
-    - Beanie
+    - Hat
     - Cap
     - Hat
     - Beret
     themeIcon: {fileID: 0}
-  - themeName: Sea Animals
+  - themeName: Marine animals
     words:
     - Dolphin
     - Octopus
     - Shark
-    - Sperm Whale
+    - Sperm whale
     themeIcon: {fileID: 0}
-  - themeName: Home Lighting Fixtures
+  - themeName: Lighting fixtures in an apartment
     words:
     - Chandelier
-    - Floor Lamp
-    - Wall Sconce
+    - Floor lamp
+    - Wall lamp
     - Lamp
     themeIcon: {fileID: 0}
-  - themeName: Types of Transport
+  - themeName: Types of transport
     words:
     - Tram
     - Trolleybus

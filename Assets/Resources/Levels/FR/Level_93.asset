@@ -21,7 +21,7 @@ MonoBehaviour:
     - Gorgonzola
     - Gouda
     themeIcon: {fileID: 0}
-  - themeName: Types de saucisses et charcuteries
+  - themeName: Types de saucisses et de charcuterie
     words:
     - Salami
     - Prosciutto
@@ -33,16 +33,16 @@ MonoBehaviour:
     - Pesto
     - "B\xE9chamel"
     - Mayonnaise
-    - Sauce tartare
+    - Tartare
     themeIcon: {fileID: 0}
   - themeName: "Types de p\xE2tes"
     words:
     - Fettuccine
     - Penne
     - Farfalle
-    - Spaghettis
+    - Spaghetti
     themeIcon: {fileID: 0}
-  - themeName: "Types de pain et de viennoiseries sal\xE9es"
+  - themeName: "Types de pain et de p\xE2tisseries sal\xE9es"
     words:
     - Ciabatta
     - Baguette

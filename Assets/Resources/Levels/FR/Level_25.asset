@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 25
   themeGroup:
-  - themeName: Rapaces chassant le jour
+  - themeName: Oiseaux de proie diurnes
     words:
     - Faucon
     - "\xC9pervier"
     - Aigle royal
     - "Faucon cr\xE9cerelle"
     themeIcon: {fileID: 0}
-  - themeName: Rapaces chassant la nuit
+  - themeName: Oiseaux de proie nocturnes
     words:
-    - Grand-duc
-    - Chouette effraie
-    - "Chouette chev\xEAche"
+    - Hibou grand-duc
+    - Effraie des clochers
+    - "Chev\xEAche"
     - Chouette hulotte
     themeIcon: {fileID: 0}
-  - themeName: "\xC9pices de fruits ou de graines s\xE9ch\xE9s"
+  - themeName: "\xC9pices \xE0 base de fruits ou de graines s\xE9ch\xE9s"
     words:
     - Coriandre
     - Cumin
     - Cardamome
     - Anis
     themeIcon: {fileID: 0}
-  - themeName: "\xC9pices d'\xE9corce ou de racines s\xE9ch\xE9es"
+  - themeName: "\xC9pices \xE0 base d'\xE9corce ou de racines s\xE9ch\xE9es"
     words:
     - Cannelle
     - Gingembre
     - Curcuma
     - Raifort
     themeIcon: {fileID: 0}
-  - themeName: Ustensiles de cuisson pour frire
+  - themeName: Ustensiles de cuisine pour frire
     words:
     - "Po\xEAle"
     - Wok
     - Sauteuse
-    - "R\xF4tissoire"
+    - Brasero
     themeIcon: {fileID: 0}

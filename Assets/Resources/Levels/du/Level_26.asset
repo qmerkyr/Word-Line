@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 26
   themeGroup:
-  - themeName: "K\xFCchenger\xE4te"
+  - themeName: "K\xFCchenutensilien"
     words:
     - "Sch\xF6pfkelle"
     - Sieb
     - Pfanne
-    - Kochtopf
+    - Topf
     themeIcon: {fileID: 0}
   - themeName: Wettererscheinungen
     words:
@@ -39,7 +39,7 @@ MonoBehaviour:
     words:
     - Hefter
     - Locher
-    - Spitzer
+    - Anspitzer
     - Radiergummi
     themeIcon: {fileID: 0}
   - themeName: Musikinstrumente

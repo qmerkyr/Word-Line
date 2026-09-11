@@ -21,7 +21,7 @@ MonoBehaviour:
     - Swallow
     - Woodpecker
     themeIcon: {fileID: 0}
-  - themeName: Geographical Features
+  - themeName: Geographic features
     words:
     - Island
     - Peninsula
@@ -31,18 +31,18 @@ MonoBehaviour:
   - themeName: Tableware
     words:
     - Plate
-    - Salt Shaker
-    - Piala
-    - Salad Bowl
+    - Salt shaker
+    - Piala bowl
+    - Salad bowl
     themeIcon: {fileID: 0}
-  - themeName: Types of Footwear
+  - themeName: Types of footwear
     words:
-    - Valenki
+    - Felt boots
     - Sandals
     - Boots
     - Sneakers
     themeIcon: {fileID: 0}
-  - themeName: Printed Publications
+  - themeName: Printed publications
     words:
     - Newspaper
     - Magazine

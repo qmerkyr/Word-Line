@@ -14,26 +14,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 7
   themeGroup:
-  - themeName: Bowed String Instruments
+  - themeName: Bowed string instruments
     words:
     - Violin
     - Cello
-    - Double Bass
+    - Double bass
     - Viola
     themeIcon: {fileID: 0}
-  - themeName: Plucked String Instruments
+  - themeName: Plucked string instruments
     words:
     - Balalaika
     - Harp
     - Gusli
     - Mandolin
     themeIcon: {fileID: 0}
-  - themeName: Conifers
+  - themeName: Coniferous trees
     words:
     - Pine
     - Spruce
     - Larch
-    - Fir
+    - Fir tree
     themeIcon: {fileID: 0}
   - themeName: Cutlery
     words:

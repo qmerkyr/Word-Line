@@ -19,32 +19,32 @@ MonoBehaviour:
     - Falcon
     - Hawk
     - Eagle
-    - Golden Eagle
+    - Golden eagle
     themeIcon: {fileID: 0}
-  - themeName: Nocturnal Birds of Prey
+  - themeName: Nocturnal birds of prey
     words:
     - Owl
-    - Eagle Owl
-    - Barn Owl
-    - Little Owl
+    - Eagle owl
+    - Barn owl
+    - Little owl
     themeIcon: {fileID: 0}
-  - themeName: Types of Bowed String Instruments
+  - themeName: Types of bowed string instruments
     words:
     - Violin
     - Viola
     - Cello
-    - Double Bass
+    - Double bass
     themeIcon: {fileID: 0}
-  - themeName: Types of Plucked String Instruments
+  - themeName: Types of plucked string instruments
     words:
     - Balalaika
     - Gusli
     - Domra
     - Ukulele
     themeIcon: {fileID: 0}
-  - themeName: Types of Plumbing Equipment
+  - themeName: Types of plumbing equipment
     words:
-    - Faucet
+    - Mixer tap
     - Sink
     - Toilet
     - Siphon

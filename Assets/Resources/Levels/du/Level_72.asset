@@ -26,16 +26,16 @@ MonoBehaviour:
     - Perlgraupen
     - Hirse
     - "Gerstengr\xFCtze"
-    - Tlokno
+    - Faser
     themeIcon: {fileID: 0}
-  - themeName: Streichinstrumente
+  - themeName: Streich-Musikinstrumente
     words:
     - Geige
     - Cello
     - Bratsche
     - Kontrabass
     themeIcon: {fileID: 0}
-  - themeName: Zupfinstrumente
+  - themeName: Gezupfte Musikinstrumente
     words:
     - Bandura
     - Balalaika
@@ -46,6 +46,6 @@ MonoBehaviour:
     words:
     - Torf
     - Anthrazit
-    - "\xD6lschiefer"
-    - "Heiz\xF6l"
+    - Schiefer
+    - Masut
     themeIcon: {fileID: 0}

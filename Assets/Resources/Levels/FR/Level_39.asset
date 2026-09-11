@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 39
   themeGroup:
-  - themeName: "Boissons gazeuses sucr\xE9es"
+  - themeName: "Boissons gazeuses sucr\xE9es sans alcool"
     words:
     - Limonade
-    - Sitro
-    - Tarragon (boisson)
-    - Duchesse
+    - Soda citron
+    - Estragon
+    - Poire Duchesse
     themeIcon: {fileID: 0}
-  - themeName: Boissons chaudes traditionnelles russes
+  - themeName: Boissons chaudes russes traditionnelles
     words:
     - Sbiten
     - Ouzvar
-    - Mors (boisson)
+    - Mors
     - Kissel
     themeIcon: {fileID: 0}
-  - themeName: "Types de g\xE9om\xE9trie et de formes"
+  - themeName: "Types de g\xE9om\xE9trie et formes"
     words:
     - Ellipse
     - Parabole
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Paysage
     - Portrait
     - Nature morte
-    - Marine
+    - Marina
     themeIcon: {fileID: 0}

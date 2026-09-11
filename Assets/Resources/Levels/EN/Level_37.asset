@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 37
   themeGroup:
-  - themeName: Construction Binding Materials
+  - themeName: Construction binding materials
     words:
     - Cement
     - Gypsum
     - Alabaster
     - Lime
     themeIcon: {fileID: 0}
-  - themeName: Loose Construction Materials
+  - themeName: Loose construction materials
     words:
     - Sand
     - Gravel
-    - Crushed Stone
-    - Expanded Clay
+    - Gravel
+    - Expanded clay
     themeIcon: {fileID: 0}
-  - themeName: Large Wild Cats
+  - themeName: Large predatory cats
     words:
     - Tiger
     - Cheetah
     - Panther
     - Jaguar
     themeIcon: {fileID: 0}
-  - themeName: Types of Winter Footwear
+  - themeName: Types of winter footwear
     words:
-    - Valenki
-    - Unty
-    - Puffer Boots
+    - Felt boots
+    - Fur boots
+    - Snow Boots
     - Uggs
     themeIcon: {fileID: 0}
-  - themeName: Confectionery Creams and Glazes
+  - themeName: Pastry creams and icings
     words:
     - Ganache
-    - Fondant Icing
+    - Fudge
     - Caramel
     - Meringue
     themeIcon: {fileID: 0}

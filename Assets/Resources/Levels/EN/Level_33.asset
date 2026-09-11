@@ -14,25 +14,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 33
   themeGroup:
-  - themeName: Large Bodies of Water
+  - themeName: Large bodies of water
     words:
     - Ocean
     - Baikal
-    - Caspian Sea
-    - Ladoga
+    - Caspian
+    - Lake Ladoga
     themeIcon: {fileID: 0}
-  - themeName: Types of Soups
+  - themeName: Types of soups
     words:
     - Borscht
     - Rassolnik
     - Solyanka
-    - Ukha
+    - Fish soup
     themeIcon: {fileID: 0}
-  - themeName: Timekeeping Instruments
+  - themeName: Time Measuring Tools
     words:
     - Stopwatch
     - Hourglass
-    - Alarm Clock
+    - Alarm clock
     - Timer
     themeIcon: {fileID: 0}
   - themeName: Poultry
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Helmet
     - Chainmail
     - Shield
-    - Armor
+    - Shell
     themeIcon: {fileID: 0}

@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 120
   themeGroup:
-  - themeName: Bowed Instruments
+  - themeName: Bowed instruments
     words:
     - Cello
     - Viola
-    - Double Bass
+    - Double bass
     - Violin
     themeIcon: {fileID: 0}
-  - themeName: Plucked Instruments
+  - themeName: Plucked instruments
     words:
     - Balalaika
     - Gusli
     - Ukulele
     - Mandolin
     themeIcon: {fileID: 0}
-  - themeName: Geometric Shapes
+  - themeName: Geometric shapes
     words:
     - Trapezoid
     - Square
     - Rhombus
     - Triangle
     themeIcon: {fileID: 0}
-  - themeName: Furniture Items
+  - themeName: Furniture items
     words:
     - Stool
     - Bed
-    - Chest of Drawers
+    - Chest of drawers
     - Sofa
     themeIcon: {fileID: 0}
-  - themeName: Types of Precipitation
+  - themeName: Types of precipitation
     words:
     - Drizzle
     - Hail

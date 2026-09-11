@@ -21,10 +21,10 @@ MonoBehaviour:
     - "T\xE9lescope"
     - "P\xE9riscope"
     themeIcon: {fileID: 0}
-  - themeName: Confiseries
+  - themeName: Confiserie
     words:
     - "\xC9clair"
-    - Beignet
+    - Donut
     - "P\xE2te de fruits"
     - Guimauve
     themeIcon: {fileID: 0}
@@ -38,14 +38,14 @@ MonoBehaviour:
   - themeName: "M\xE9langes de construction"
     words:
     - Ciment
-    - "Cr\xE9pi"
-    - Enduit de lissage
+    - "Pl\xE2tre"
+    - Enduit
     - "Alb\xE2tre"
     themeIcon: {fileID: 0}
-  - themeName: "Cr\xE9atures marines"
+  - themeName: Habitants marins
     words:
     - Poulpe
-    - Calmar
+    - Calamar
     - Dauphin
     - "M\xE9duse"
     themeIcon: {fileID: 0}

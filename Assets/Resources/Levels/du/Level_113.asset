@@ -17,11 +17,11 @@ MonoBehaviour:
   - themeName: "S\xFC\xDFwaren"
     words:
     - Lebkuchen
-    - Fruchtgelee
-    - Windbeutel
-    - Marshmallow
+    - Fruchtgummi
+    - Brandteig
+    - Zefir
     themeIcon: {fileID: 0}
-  - themeName: Arten von Brennstoffen
+  - themeName: Brennstoffarten
     words:
     - Benzin
     - Torf
@@ -38,7 +38,7 @@ MonoBehaviour:
   - themeName: Zimmerpflanzen
     words:
     - Kaktus
-    - Gummibaum
+    - Ficus
     - Begonie
     - Aloe
     themeIcon: {fileID: 0}

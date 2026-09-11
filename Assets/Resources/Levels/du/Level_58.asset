@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 58
   themeGroup:
-  - themeName: Gebirge Europas
+  - themeName: Gebirgssysteme Europas
     words:
     - Alpen
     - "Pyren\xE4en"
     - Karpaten
     - Apennin
     themeIcon: {fileID: 0}
-  - themeName: Gebirge Asiens
+  - themeName: Gebirgssysteme Asiens
     words:
     - Himalaya
     - Pamir
@@ -35,14 +35,14 @@ MonoBehaviour:
     - Kronleuchter
     - Leuchte
     themeIcon: {fileID: 0}
-  - themeName: "Computer-Geh\xE4usekomponenten"
+  - themeName: "Komponenten des Computergeh\xE4uses"
     words:
     - Prozessor
     - Grafikkarte
-    - "L\xFCfter"
-    - Mainboard
+    - Wasserspender
+    - Oregano
     themeIcon: {fileID: 0}
-  - themeName: Grundlegende Baumteile
+  - themeName: Hauptstrukturteile eines Baumes
     words:
     - Rinde
     - Wurzel

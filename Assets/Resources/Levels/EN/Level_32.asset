@@ -16,36 +16,36 @@ MonoBehaviour:
   themeGroup:
   - themeName: Mushrooms
     words:
-    - Slippery Jack
-    - Birch Bolete
+    - Slippery jack mushroom
+    - Birch bolete
     - Chanterelle
-    - Honey Fungus
+    - Honey fungus
     themeIcon: {fileID: 0}
-  - themeName: Building Structure Elements
+  - themeName: Building structural elements
     words:
     - Foundation
     - Roofing
-    - "Fa\xE7ade"
+    - Facade
     - Balcony
     themeIcon: {fileID: 0}
-  - themeName: Hygiene Items
+  - themeName: Hygiene items
     words:
-    - Bath Sponge
+    - Washcloth
     - Comb
     - Toothbrush
     - Towel
     themeIcon: {fileID: 0}
-  - themeName: Board Games
+  - themeName: Board games
     words:
     - Dominoes
     - Backgammon
     - Checkers
     - Lotto
     themeIcon: {fileID: 0}
-  - themeName: Stage Lighting Equipment
+  - themeName: Stage lighting equipment
     words:
     - Spotlight
-    - Border Light
-    - Strobe Light
+    - Stage light
+    - Stroboscope
     - Laser
     themeIcon: {fileID: 0}

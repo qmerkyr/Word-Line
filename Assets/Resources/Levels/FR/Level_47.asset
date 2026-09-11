@@ -26,12 +26,12 @@ MonoBehaviour:
     - Fleuret
     - "\xC9p\xE9e"
     - Sabre
-    - Arc
+    - Oignon
     themeIcon: {fileID: 0}
   - themeName: Couvre-chefs
     words:
     - "B\xE9ret"
-    - Panama
+    - Chapeau panama
     - Casquette
     - Sombrero
     themeIcon: {fileID: 0}
@@ -45,7 +45,7 @@ MonoBehaviour:
   - themeName: "\xC9pices et aromates"
     words:
     - Cannelle
-    - Clou de girofle
+    - "\u0152illet"
     - Vanille
     - Safran
     themeIcon: {fileID: 0}

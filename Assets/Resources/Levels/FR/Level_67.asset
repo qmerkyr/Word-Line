@@ -19,18 +19,18 @@ MonoBehaviour:
     - Cactus
     - Ficus
     - "B\xE9gonia"
-    - "Alo\xE8s"
+    - "\xC9carlate"
     themeIcon: {fileID: 0}
-  - themeName: "Professions m\xE9dicales"
+  - themeName: "M\xE9tiers de la m\xE9decine"
     words:
     - Chirurgien
-    - "G\xE9n\xE9raliste"
+    - "M\xE9decin g\xE9n\xE9raliste"
     - "P\xE9diatre"
-    - Ophtalmologiste
+    - Ophtalmologue
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de v\xE9lo"
+  - themeName: "\xC9l\xE9ments d'un v\xE9lo"
     words:
-    - Guidon
+    - Volant
     - Selle
     - "P\xE9dale"
     - "Cha\xEEne"

@@ -21,14 +21,14 @@ MonoBehaviour:
     - "M\xE9l\xE8ze"
     - "C\xE8dre"
     themeIcon: {fileID: 0}
-  - themeName: Arbres feuillus
+  - themeName: "Arbres \xE0 feuilles caduques"
     words:
     - "Fr\xEAne"
     - Peuplier
     - "Ch\xE2taigne"
     - Tilleul
     themeIcon: {fileID: 0}
-  - themeName: Appareils de cuisine
+  - themeName: "\xC9quipement de cuisine"
     words:
     - Mixeur
     - Micro-ondes
@@ -40,9 +40,9 @@ MonoBehaviour:
     - Nature morte
     - Paysage
     - Portrait
-    - Marine
+    - Marina
     themeIcon: {fileID: 0}
-  - themeName: Sports de raquette
+  - themeName: Types de sports de raquette
     words:
     - Badminton
     - Squash

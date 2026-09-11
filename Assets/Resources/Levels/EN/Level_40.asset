@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 40
   themeGroup:
-  - themeName: Bones of the Human Skull
+  - themeName: Bones of the human skull
     words:
-    - Sphenoid
-    - Ethmoid
+    - Wedge-shaped
+    - Lattice-shaped
     - Parietal
     - Occipital
     themeIcon: {fileID: 0}
   - themeName: Endocrine Glands
     words:
-    - Pituitary Gland
-    - Pineal Gland
+    - Pituitary gland
+    - Pineal gland
     - Thyroid
-    - Adrenal Glands
+    - Adrenal glands
     themeIcon: {fileID: 0}
-  - themeName: Brain Structures
+  - themeName: Structures of the brain
     words:
     - Cerebellum
     - Thalamus
     - Hypothalamus
-    - Pons
+    - Bridge
     themeIcon: {fileID: 0}
-  - themeName: Elements of Eye Anatomy
+  - themeName: Elements of eye structure
     words:
     - Sclera
     - Cornea
-    - Lens
+    - Eye lens
     - Retina
     themeIcon: {fileID: 0}
-  - themeName: Major Human Arteries
+  - themeName: Major human arteries
     words:
     - Aorta
-    - Carotid
+    - Carotid artery
     - Femoral
     - Subclavian
     themeIcon: {fileID: 0}

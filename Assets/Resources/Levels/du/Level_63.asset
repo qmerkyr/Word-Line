@@ -26,7 +26,7 @@ MonoBehaviour:
     - Ziegel
     - Beton
     - Sperrholz
-    - Dachschiefer
+    - Schiefer
     themeIcon: {fileID: 0}
   - themeName: "Bodenbel\xE4ge"
     words:

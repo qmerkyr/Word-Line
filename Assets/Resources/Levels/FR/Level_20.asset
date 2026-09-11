@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 20
   themeGroup:
-  - themeName: Outils de jardinage
+  - themeName: Outils de jardin
     words:
     - "S\xE9cateur"
     - "R\xE2teau"
@@ -28,18 +28,18 @@ MonoBehaviour:
     - Platine
     - Palladium
     themeIcon: {fileID: 0}
-  - themeName: "Genres litt\xE9raires"
+  - themeName: "Genres de litt\xE9rature"
     words:
-    - Policier
+    - Roman policier
     - Roman
-    - "R\xE9cit"
+    - Nouvelle
     - Fable
     themeIcon: {fileID: 0}
-  - themeName: Appareils de cuisine
+  - themeName: Ustensiles de cuisine
     words:
     - Grille-pain
     - Mixeur
-    - Batteur
+    - Mixeur
     - Cuiseur vapeur
     themeIcon: {fileID: 0}
   - themeName: "Ph\xE9nom\xE8nes atmosph\xE9riques"
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Arc-en-ciel
     - Lueur
     - "Temp\xEAte de neige"
-    - "Gel\xE9es"
+    - "Gel\xE9e"
     themeIcon: {fileID: 0}

@@ -24,20 +24,20 @@ MonoBehaviour:
   - themeName: "Instruments \xE0 cordes pinc\xE9es"
     words:
     - "Balala\xEFka"
-    - Gousli
+    - Gusli
     - "Ukul\xE9l\xE9"
     - Mandoline
     themeIcon: {fileID: 0}
-  - themeName: "Ph\xE9nom\xE8nes cosmiques"
+  - themeName: "Ph\xE9nom\xE8nes spatiaux"
     words:
     - "\xC9clipse"
     - Supernova
-    - "Pluie d'\xE9toiles filantes"
-    - Aurore
+    - "Pluie de m\xE9t\xE9ores"
+    - "\xC9clat"
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de vaisselle"
+  - themeName: "\xC9l\xE9ments de la vaisselle"
     words:
-    - Piala
+    - Bol piala
     - Saladier
     - Soucoupe
     - Cruche

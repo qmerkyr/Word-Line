@@ -28,11 +28,11 @@ MonoBehaviour:
     - Tokyo
     - "Hano\xEF"
     themeIcon: {fileID: 0}
-  - themeName: Ustensiles de cuisson pour bouillir
+  - themeName: Ustensiles de cuisine pour la cuisson
     words:
     - Casserole
-    - Marmite (kazan)
-    - "Casserole \xE0 manche"
+    - Chaudron
+    - Louche
     - Autocuiseur
     themeIcon: {fileID: 0}
   - themeName: Types d'artistes de cirque
@@ -42,7 +42,7 @@ MonoBehaviour:
     - Magicien
     - Clown
     themeIcon: {fileID: 0}
-  - themeName: "Pinnip\xE8des"
+  - themeName: "Pinnip\xE8des marins"
     words:
     - Phoque
     - Morse

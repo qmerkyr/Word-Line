@@ -14,37 +14,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 100
   themeGroup:
-  - themeName: Nightshade Vegetables
+  - themeName: Nightshade family vegetable crops
     words:
     - Tomato
     - Eggplant
     - Potato
     - Pepper
     themeIcon: {fileID: 0}
-  - themeName: Cucurbit Vegetables
+  - themeName: Cucurbit family vegetable crops
     words:
     - Cucumber
     - Zucchini
     - Pumpkin
-    - Pattypan Squash
+    - Pattypan squash
     themeIcon: {fileID: 0}
-  - themeName: Bowed String Musical Instruments
+  - themeName: Bowed string musical instruments
     words:
     - Violin
     - Viola
     - Cello
-    - Double Bass
+    - Double bass
     themeIcon: {fileID: 0}
-  - themeName: Plucked String Musical Instruments
+  - themeName: Plucked string musical instruments
     words:
     - Balalaika
     - Gusli
     - Domra
     - Ukulele
     themeIcon: {fileID: 0}
-  - themeName: Types of Plumbing Equipment
+  - themeName: Types of plumbing equipment
     words:
-    - Faucet
+    - Mixer tap
     - Sink
     - Toilet
     - Siphon

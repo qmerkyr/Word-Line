@@ -21,28 +21,28 @@ MonoBehaviour:
     - Peach
     - Apricot
     themeIcon: {fileID: 0}
-  - themeName: Furniture Items
+  - themeName: Furniture items
     words:
     - Sofa
-    - Wardrobe
+    - Cabinet
     - Bed
     - Stool
     themeIcon: {fileID: 0}
-  - themeName: Sea Creatures
+  - themeName: Sea creatures
     words:
     - Octopus
     - Jellyfish
     - Crab
     - Squid
     themeIcon: {fileID: 0}
-  - themeName: Geometric Shapes
+  - themeName: Geometric shapes
     words:
     - Square
     - Triangle
     - Oval
     - Rhombus
     themeIcon: {fileID: 0}
-  - themeName: Types of Clothing
+  - themeName: Types of clothing
     words:
     - Sweater
     - Jacket

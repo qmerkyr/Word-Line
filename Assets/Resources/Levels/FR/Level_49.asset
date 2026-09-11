@@ -30,14 +30,14 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: "\xC9l\xE9ments architecturaux de fa\xE7ade"
     words:
-    - Corniche
+    - "Tringle \xE0 rideau"
     - Colonne
     - Pilastre
     - Fronton
     themeIcon: {fileID: 0}
   - themeName: "\xC9l\xE9ments architecturaux du toit"
     words:
-    - "Fa\xEEtage"
+    - Patin
     - "D\xF4me"
     - "Fl\xE8che"
     - Mezzanine

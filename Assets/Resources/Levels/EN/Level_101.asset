@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 101
   themeGroup:
-  - themeName: Kitchen Accessories
+  - themeName: Kitchen accessories
     words:
     - Ladle
     - Colander
-    - Rolling Pin
+    - Rolling pin
     - Grater
     themeIcon: {fileID: 0}
-  - themeName: Weather Phenomena
+  - themeName: Weather phenomena
     words:
     - Snowfall
     - Hail
     - Rainbow
     - Fog
     themeIcon: {fileID: 0}
-  - themeName: Musical Instruments
+  - themeName: Musical instruments
     words:
     - Drum
     - Violin
     - Flute
     - Piano
     themeIcon: {fileID: 0}
-  - themeName: Types of Sports
+  - themeName: Types of sports
     words:
     - Basketball
     - Swimming
     - Fencing
     - Tennis
     themeIcon: {fileID: 0}
-  - themeName: Office Supplies
+  - themeName: Office supplies
     words:
     - Pencil
     - Eraser

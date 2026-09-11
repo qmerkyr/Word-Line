@@ -19,32 +19,32 @@ MonoBehaviour:
     - Hammer
     - Screwdriver
     - Pliers
-    - Tape Measure
+    - Tape measure
     themeIcon: {fileID: 0}
-  - themeName: Marine Mammals
+  - themeName: Marine mammals
     words:
     - Dolphin
-    - Sperm Whale
+    - Sperm whale
     - Seal
     - Walrus
     themeIcon: {fileID: 0}
-  - themeName: Kitchen Appliances
+  - themeName: Kitchen utensils
     words:
     - Mixer
     - Toaster
     - Blender
     - Kettle
     themeIcon: {fileID: 0}
-  - themeName: Sports Equipment
+  - themeName: Sports equipment
     words:
     - Dumbbell
-    - Jump Rope
+    - Jump rope
     - Racket
     - Ball
     themeIcon: {fileID: 0}
-  - themeName: School Supplies
+  - themeName: School supplies
     words:
-    - Pencil Case
+    - Pencil case
     - Notebook
     - Compass
     - Marker

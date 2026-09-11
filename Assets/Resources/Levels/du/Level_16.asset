@@ -42,7 +42,7 @@ MonoBehaviour:
     - Kamin
     - "Heizl\xFCfter"
     themeIcon: {fileID: 0}
-  - themeName: "\xD6ffentlicher Landverkehr"
+  - themeName: "\xD6ffentlicher Nahverkehr"
     words:
     - "Stra\xDFenbahn"
     - Oberleitungsbus

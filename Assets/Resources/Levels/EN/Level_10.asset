@@ -14,35 +14,35 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 10
   themeGroup:
-  - themeName: School Supplies
+  - themeName: School supplies
     words:
     - Notebook
-    - Pencil Case
+    - Pencil case
     - Compass
     - Sharpener
     themeIcon: {fileID: 0}
-  - themeName: Sea Creatures
+  - themeName: Sea creatures
     words:
     - Dolphin
     - Octopus
     - Squid
     - Jellyfish
     themeIcon: {fileID: 0}
-  - themeName: Optics and Instruments
+  - themeName: Optics and instruments
     words:
     - Microscope
     - Binoculars
     - Telescope
-    - Magnifying Glass
+    - Magnifying glass
     themeIcon: {fileID: 0}
   - themeName: Confectionery
     words:
-    - "\xC9clair"
+    - Eclair
     - Donut
-    - Fruit Jelly
+    - Fruit jelly candy
     - Marshmallow
     themeIcon: {fileID: 0}
-  - themeName: Types of Fuel
+  - themeName: Types of fuel
     words:
     - Gasoline
     - Peat

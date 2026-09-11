@@ -14,14 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 46
   themeGroup:
-  - themeName: River Channel Elements
+  - themeName: Elements of a riverbed
     words:
     - Source
-    - River Mouth
+    - River mouth
     - Tributary
-    - Rapids
+    - Threshold
     themeIcon: {fileID: 0}
-  - themeName: Racket Sports
+  - themeName: Racket sports
     words:
     - Badminton
     - Tennis
@@ -32,20 +32,20 @@ MonoBehaviour:
     words:
     - Bracelet
     - Pendant
-    - Ring
+    - Signet ring
     - Brooch
     themeIcon: {fileID: 0}
-  - themeName: Heating Appliances
+  - themeName: Heating appliances
     words:
     - Radiator
-    - Convector
+    - Convector heater
     - Fireplace
-    - Fan Heater
+    - Heater
     themeIcon: {fileID: 0}
-  - themeName: Types of Confectionery
+  - themeName: Types of confectionery
     words:
     - Marshmallow
-    - Fruit Jelly
+    - Fruit jelly candy
     - Pastila
     - Halva
     themeIcon: {fileID: 0}

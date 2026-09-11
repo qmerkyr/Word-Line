@@ -26,12 +26,12 @@ MonoBehaviour:
     - Gurke
     - Zucchini
     - "K\xFCrbis"
-    - Patisson
+    - "Zierk\xFCrbis"
     themeIcon: {fileID: 0}
-  - themeName: "Turnger\xE4te f\xFCr Kunstturnen"
+  - themeName: "Turnger\xE4te"
     words:
     - Barren
-    - Schwebebalken
+    - Baumstamm
     - Ringe
     - Reck
     themeIcon: {fileID: 0}
@@ -42,10 +42,10 @@ MonoBehaviour:
     - Apollo
     - Ares
     themeIcon: {fileID: 0}
-  - themeName: "Elemente der Sanit\xE4rausstattung"
+  - themeName: "Elemente der Sanit\xE4ranlagen"
     words:
     - Mischbatterie
     - Waschbecken
-    - WC
+    - Toilette
     - Siphon
     themeIcon: {fileID: 0}

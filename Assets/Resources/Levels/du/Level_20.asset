@@ -28,21 +28,21 @@ MonoBehaviour:
     - Platin
     - Palladium
     themeIcon: {fileID: 0}
-  - themeName: Literaturgattungen
+  - themeName: Genres der Belletristik
     words:
     - Krimi
     - Roman
-    - "Erz\xE4hlung"
+    - Novelle
     - Fabel
     themeIcon: {fileID: 0}
   - themeName: "K\xFCchenger\xE4te"
     words:
     - Toaster
     - Mixer
-    - Handmixer
+    - Mixer
     - Dampfgarer
     themeIcon: {fileID: 0}
-  - themeName: "Atmosph\xE4rische Erscheinungen"
+  - themeName: "Atmosph\xE4rische Ph\xE4nomene"
     words:
     - Regenbogen
     - Feuerschein

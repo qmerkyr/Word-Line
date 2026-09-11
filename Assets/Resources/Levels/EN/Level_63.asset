@@ -21,7 +21,7 @@ MonoBehaviour:
     - Peach
     - Apricot
     themeIcon: {fileID: 0}
-  - themeName: Construction Materials
+  - themeName: Building materials
     words:
     - Brick
     - Concrete
@@ -30,22 +30,22 @@ MonoBehaviour:
     themeIcon: {fileID: 0}
   - themeName: Flooring
     words:
-    - Laminate Flooring
+    - Laminate flooring
     - Parquet
     - Linoleum
-    - Wall-to-Wall Carpet
+    - Wall-to-wall carpet
     themeIcon: {fileID: 0}
   - themeName: Punctuation Marks
     words:
     - Comma
-    - Period
+    - Dot
     - Colon
     - Dash
     themeIcon: {fileID: 0}
   - themeName: Film Genres
     words:
     - Comedy
-    - Detective Story
-    - Action Film
+    - Detective novel
+    - Action movie
     - Western
     themeIcon: {fileID: 0}

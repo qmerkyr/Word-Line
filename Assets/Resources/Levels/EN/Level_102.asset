@@ -21,17 +21,17 @@ MonoBehaviour:
     - Dog
     - Parrot
     themeIcon: {fileID: 0}
-  - themeName: Geometric Shapes
+  - themeName: Geometric shapes
     words:
     - Triangle
     - Square
     - Circle
     - Rhombus
     themeIcon: {fileID: 0}
-  - themeName: Furniture Items
+  - themeName: Furniture items
     words:
     - Sofa
-    - Wardrobe
+    - Cabinet
     - Stool
     - Bed
     themeIcon: {fileID: 0}

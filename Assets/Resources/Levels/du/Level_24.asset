@@ -21,19 +21,19 @@ MonoBehaviour:
     - Tanne
     - Zeder
     themeIcon: {fileID: 0}
-  - themeName: "Laubabwerfende Nadelb\xE4ume und Str\xE4ucher"
+  - themeName: "Laubabwerfende Nadelb\xE4ume und -str\xE4ucher"
     words:
     - "L\xE4rche"
-    - Urweltmammutbaum
+    - Metasequoie
     - Sumpfzypresse
-    - "Goldl\xE4rche"
+    - Douglasie
     themeIcon: {fileID: 0}
   - themeName: "L\xE4ngen- und Entfernungseinheiten"
     words:
     - Meile
     - Yard
     - Zoll
-    - Saschen
+    - Sashen
     themeIcon: {fileID: 0}
   - themeName: Masse- und Gewichtseinheiten
     words:
@@ -47,5 +47,5 @@ MonoBehaviour:
     - Gewitter
     - Blitz
     - Wetterleuchten
-    - Blitzschein
+    - Aufleuchten
     themeIcon: {fileID: 0}

@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 55
   themeGroup:
-  - themeName: Oceans of the World
+  - themeName: Oceans of the Earth
     words:
     - Pacific
     - Atlantic
     - Indian
     - Arctic Ocean
     themeIcon: {fileID: 0}
-  - themeName: Seas of the Atlantic Basin
+  - themeName: Seas of the Atlantic Ocean basin
     words:
-    - Black Sea
+    - Black
     - Baltic Sea
-    - Mediterranean Sea
+    - Mediterranean
     - Sea of Azov
     themeIcon: {fileID: 0}
-  - themeName: Classic Shoe Styles
+  - themeName: Classic shoe styles
     words:
     - Loafers
     - Oxfords
     - Derby
-    - Slip-Ons
+    - Slip-ons
     themeIcon: {fileID: 0}
-  - themeName: 3D Geometric Solids
+  - themeName: 3D geometric solids
     words:
     - Pyramid
     - Cylinder
     - Cone
     - Parallelepiped
     themeIcon: {fileID: 0}
-  - themeName: Garden Berries and Shrub Fruits
+  - themeName: Garden berries and shrub fruits
     words:
     - Serviceberry
-    - Cherry Plum
+    - Cherry plum
     - Honeysuckle
     - Mulberry
     themeIcon: {fileID: 0}

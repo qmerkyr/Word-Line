@@ -28,7 +28,7 @@ MonoBehaviour:
     - Cor d'harmonie
     - Trompette
     themeIcon: {fileID: 0}
-  - themeName: Agrumes
+  - themeName: Fruits d'agrumes
     words:
     - Pomelo
     - Citron vert
@@ -40,12 +40,12 @@ MonoBehaviour:
     - Radiateur
     - Convecteur
     - "Chemin\xE9e"
-    - "A\xE9rotherme"
+    - Radiateur soufflant
     themeIcon: {fileID: 0}
-  - themeName: Transports publics terrestres
+  - themeName: Transports en commun terrestres
     words:
     - Tramway
     - Trolleybus
-    - Autobus
+    - Bus
     - Funiculaire
     themeIcon: {fileID: 0}

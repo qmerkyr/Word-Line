@@ -21,14 +21,14 @@ MonoBehaviour:
     - Courgette
     - Aubergine
     themeIcon: {fileID: 0}
-  - themeName: "Instruments \xE0 clavier"
+  - themeName: "Instruments de musique \xE0 clavier"
     words:
     - Piano
     - Orgue
     - "Accord\xE9on"
     - Clavecin
     themeIcon: {fileID: 0}
-  - themeName: "\xC9l\xE9ments de relief du paysage"
+  - themeName: "\xC9l\xE9ments du relief paysager"
     words:
     - Colline
     - Plaine
@@ -40,7 +40,7 @@ MonoBehaviour:
     - Trombone
     - Agrafeuse
     - Colle
-    - "Ruban adh\xE9sif"
+    - Scotch
     themeIcon: {fileID: 0}
   - themeName: Types de chaussures
     words:

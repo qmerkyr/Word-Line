@@ -16,7 +16,7 @@ MonoBehaviour:
   themeGroup:
   - themeName: "Satellites naturels des plan\xE8tes"
     words:
-    - Titan
+    - Titane
     - Phobos
     - Europe
     - "D\xE9imos"
@@ -33,19 +33,19 @@ MonoBehaviour:
     - Fleuret
     - "\xC9p\xE9e"
     - Sabre
-    - Arc
+    - Oignon
     themeIcon: {fileID: 0}
   - themeName: "\xC9pices et herbes de cuisine"
     words:
     - Basilic
     - Origan
     - Marjolaine
-    - Tarragon (boisson)
+    - Estragon
     themeIcon: {fileID: 0}
   - themeName: "Mobilier de bureau rembourr\xE9"
     words:
     - Pouf
     - Fauteuil
-    - Sofa
+    - "Canap\xE9"
     - "Canap\xE9"
     themeIcon: {fileID: 0}

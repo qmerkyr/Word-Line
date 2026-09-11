@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   levelID: 100
   themeGroup:
-  - themeName: "Nachtschattengew\xE4chse"
+  - themeName: "Nachtschattengew\xE4chse als Kulturpflanzen"
     words:
     - Tomate
     - Aubergine
     - Kartoffel
     - Pfeffer
     themeIcon: {fileID: 0}
-  - themeName: "K\xFCrbisgew\xE4chse"
+  - themeName: "K\xFCrbisgew\xE4chse als Kulturpflanzen"
     words:
     - Gurke
     - Zucchini
     - "K\xFCrbis"
-    - Patisson
+    - "Zierk\xFCrbis"
     themeIcon: {fileID: 0}
-  - themeName: Streichinstrumente
+  - themeName: Streich-Musikinstrumente
     words:
     - Geige
     - Bratsche
     - Cello
     - Kontrabass
     themeIcon: {fileID: 0}
-  - themeName: Zupfinstrumente
+  - themeName: Gezupfte Musikinstrumente
     words:
     - Balalaika
     - Gusli
     - Domra
     - Ukulele
     themeIcon: {fileID: 0}
-  - themeName: "Arten von Sanit\xE4rausstattung"
+  - themeName: "Arten von Sanit\xE4rausr\xFCstung"
     words:
     - Mischbatterie
     - Waschbecken
-    - WC
+    - Toilette
     - Siphon
     themeIcon: {fileID: 0}

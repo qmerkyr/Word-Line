@@ -21,7 +21,7 @@ MonoBehaviour:
     - Operette
     - Musical
     themeIcon: {fileID: 0}
-  - themeName: "Wurzelgem\xFCse"
+  - themeName: "Gartenwurzelgem\xFCse"
     words:
     - Rote Bete
     - "R\xFCbe"
@@ -33,19 +33,19 @@ MonoBehaviour:
     - Filzstiefel
     - Pelzstiefel
     - Winterstiefel
-    - Ugg-Boots
+    - Uggs
     themeIcon: {fileID: 0}
-  - themeName: Landwirtschaftliche Maschinen
+  - themeName: Landmaschinen
     words:
     - Traktor
     - "M\xE4hdrescher"
     - "S\xE4maschine"
     - Egge
     themeIcon: {fileID: 0}
-  - themeName: Malerei-Genres
+  - themeName: Malereigenres
     words:
     - Landschaft
     - "Portr\xE4t"
     - Stillleben
-    - Marinemalerei
+    - Marina
     themeIcon: {fileID: 0}
