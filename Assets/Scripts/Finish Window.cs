@@ -12,13 +12,18 @@ public class FinishWindow : MonoBehaviour
     [SerializeField] private TMP_Text trophyText;
     [SerializeField] private Button nextButton;
 
+    [Header("Interstitial ads")]
+    [Tooltip("Реклама перед каждым N-м уровнем (3 → перед 3, 6, 9...). 0 — выключить.")]
+    [SerializeField] private int adEveryNLevels = 3;
+    [SerializeField] private string interstitialPlacement = "level_start";
+
     private void Awake()
     {
         darkImage.color = new Color32(0, 0, 0, 0);
         trophyImage.transform.localScale = new Vector3(0, 0, 0);
         trophyText.transform.localScale = new Vector3(0, 0, 0);
         nextButton.transform.localScale = new Vector3(0, 0, 0);
-        
+
         nextButton.onClick.AddListener(NextLevel);
     }
 
@@ -42,6 +47,25 @@ public class FinishWindow : MonoBehaviour
     }
 
     private void NextLevel()
+    {
+        // Защита от двойного нажатия, пока грузится реклама
+        nextButton.interactable = false;
+
+        // SaveManager.CompleteLevel() уже вызван в GameManager.CheckCompleteLevel(),
+        // поэтому здесь GetLevel() возвращает номер СЛЕДУЮЩЕГО уровня
+        int nextLevel = SaveManager.Instance.GetLevel();
+
+        if (adEveryNLevels > 0 && nextLevel % adEveryNLevels == 0)
+        {
+            InterstitialAd.Show(interstitialPlacement, LoadNextLevel);
+        }
+        else
+        {
+            LoadNextLevel();
+        }
+    }
+
+    private void LoadNextLevel()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
